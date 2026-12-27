@@ -1,9 +1,9 @@
 {
   "id": "/",
-  "name": "Intipati — Metafizik, Primbon & Pati Rahsia",
-  "short_name": "Intipati",
-  "description": "Kalkulator dan sistem analisis potensi diri, kewangan, kerjaya, rumah, kenderaan, telefon, Kitab Pati Rahsia, Primbon Nusantara, Matrix Destiny dan Zodiak secara 100% luar talian dalam Bahasa Melayu.",
-  "lang": "ms",
+  "name": "Taut Hadis — Perpustakaan Al-Quran & Al-Hadis",
+  "short_name": "Taut Hadis",
+  "description": "Aplikasi PWA & luar talian TautHadisAi dengan 110+ kitab muktabar merentas 10 modul termasuk 19 Kitab Hadis, Al-Quran, Tafsir, Sirah, Tauhid, Mazhab Fiqah, Perawi (Rijal), Darjat Hadis, Asbab al-Nuzul, dan Hadis Da'if & Maudu'.",
+  "lang": "ms-MY",
   "dir": "ltr",
   "start_url": "/",
   "scope": "/",
@@ -16,26 +16,41 @@
   ],
   "tab_strip": {
     "home_tab": {
-      "scope_patterns": [
-        {
-          "pathname": "/"
-        }
-      ]
+      "url": "/"
     },
     "new_tab_button": {
-      "url": "/?tab=baharu"
+      "url": "/?tab=soalan-baru"
     }
   },
   "orientation": "any",
-  "theme_color": "#0B172A",
-  "background_color": "#FAF9F6",
+  "theme_color": "#e8f3eb",
+  "background_color": "#e8f3eb",
   "categories": [
-    "lifestyle",
-    "books",
     "education",
-    "utilities"
+    "books",
+    "reference"
   ],
-  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4f43b7",
+  "iarc_rating_id": "e58c174a-81d2-5c3c-32cc-34b8de43c02c",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "/manifest.json"
+    },
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=my.tauthadis.app",
+      "id": "my.tauthadis.app"
+    }
+  ],
+  "scope_extensions": [
+    {
+      "origin": "https://app.turath.io"
+    },
+    {
+      "origin": "https://files.turath.io"
+    }
+  ],
   "launch_handler": {
     "client_mode": [
       "focus-existing",
@@ -45,94 +60,46 @@
   "edge_side_panel": {
     "preferred_width": 420
   },
-  "scope_extensions": [
-    {
-      "origin": "https://ais-pre-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app"
-    },
-    {
-      "origin": "https://ais-dev-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app"
-    }
-  ],
-  "prefer_related_applications": false,
-  "related_applications": [
-    {
-      "platform": "webapp",
-      "url": "https://ais-pre-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app/manifest.json",
-      "id": "/"
-    },
-    {
-      "platform": "play",
-      "url": "https://play.google.com/store/apps/details?id=my.intipati.app",
-      "id": "my.intipati.app"
-    }
-  ],
+  "note_taking": {
+    "new_note_url": "/?tab=soalan-baru&mode=nota"
+  },
   "file_handlers": [
     {
-      "action": "/?action=open-file",
-      "name": "Fail Profil & Sandaran Intipati",
+      "action": "/?action=import-kitab",
       "accept": {
         "application/json": [
           ".json",
-          ".intipati"
+          ".jsonl"
+        ],
+        "text/plain": [
+          ".txt"
         ]
-      },
-      "icons": [
-        {
-          "src": "/pwa-192x192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ],
-      "launch_type": "single-client"
+      }
     }
   ],
   "protocol_handlers": [
     {
-      "protocol": "web+intipati",
-      "url": "/?protocol=%s"
+      "protocol": "web+tauthadis",
+      "url": "/?soalan=%s"
+    },
+    {
+      "protocol": "web+hadis",
+      "url": "/?rujukan=%s"
     }
   ],
   "share_target": {
     "action": "/?action=share",
     "method": "GET",
-    "enctype": "application/x-www-form-urlencoded",
     "params": {
-      "title": "title",
-      "text": "text",
-      "url": "url"
+      "title": "tajuk",
+      "text": "soalan",
+      "url": "pautan"
     }
-  },
-  "note_taking": {
-    "new_note_url": "/?action=new-note"
   },
   "icons": [
     {
-      "src": "/icons/icon-96x96.png",
-      "sizes": "96x96",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-144x144.png",
-      "sizes": "144x144",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
       "src": "/pwa-192x192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-256x256.png",
-      "sizes": "256x256",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icons/icon-384x384.png",
-      "sizes": "384x384",
       "type": "image/png",
       "purpose": "any"
     },
@@ -147,122 +114,54 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ],
   "screenshots": [
     {
-      "src": "/screenshots/intipati-mobile.png",
-      "sizes": "720x1280",
-      "type": "image/png",
+      "src": "/screenshots/screen-mobile-1.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
       "form_factor": "narrow",
-      "label": "Paparan mudah alih Intipati — Semakan Profil Luar Talian"
+      "label": "Antaramuka Utama TautHadisAi — Soal Taut Hadis"
     },
     {
-      "src": "/screenshots/intipati-desktop.png",
+      "src": "/screenshots/screen-mobile-2.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Sejarah Perbualan & Mod Luar Talian IndexedDB"
+    },
+    {
+      "src": "/screenshots/screen-wide-1.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Paparan desktop Intipati — Analisis Potensi & Warisan Nusantara"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Semakan Seorang",
-      "short_name": "Seorang",
-      "description": "Buka analisis profil individu luar talian",
-      "url": "/?mode=seorang",
-      "icons": [
-        {
-          "src": "/icons/icon-96x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Keserasian Pasangan",
-      "short_name": "Pasangan",
-      "description": "Semak keserasian Primbon, Metafizik & Matrix Destiny",
-      "url": "/?mode=pasangan",
-      "icons": [
-        {
-          "src": "/icons/icon-96x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Semakan Peristiwa",
-      "short_name": "Peristiwa",
-      "description": "Semak tarikh Hijri, Weton & arah Rijalul Ghaib",
-      "url": "/?mode=peristiwa",
-      "icons": [
-        {
-          "src": "/icons/icon-96x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Nota Baharu",
-      "short_name": "Nota",
-      "description": "Catat refleksi atau nota profil secara luar talian",
-      "url": "/?action=new-note",
-      "icons": [
-        {
-          "src": "/icons/icon-96x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Perpustakaan",
-      "short_name": "Pustaka",
-      "description": "Baca 5 rak buku rujukan dalam Bahasa Melayu",
-      "url": "/?view=perpustakaan",
-      "icons": [
-        {
-          "src": "/icons/icon-96x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
+      "label": "Taut Hadis — Mencari Sinar Nur Ilahi"
     }
   ],
   "widgets": [
     {
-      "name": "Intipati Ringkasan Harian",
-      "short_name": "Intipati",
-      "description": "Kad ringkasan luar talian untuk semakan profil, Weton, Metafizik & Matrix Destiny.",
-      "tag": "intipati-daily-card",
-      "template": "intipati-card",
-      "ms_ac_template": "/widgets/intipati-card.json",
-      "data": "/widgets/intipati-data.json",
+      "name": "Hadis & Rujukan Harian Taut Hadis",
+      "short_name": "Taut Hadis",
+      "description": "Papar ringkasan hadis sahih harian dan akses pantas soalan ke TautHadisAi secara dalam atau luar talian.",
+      "tag": "tauthadis-daily-widget",
+      "template": "tauthadis-daily-template",
+      "ms_ac_template": "/widgets/taut-hadis-widget.json",
+      "data": "/widgets/taut-hadis-widget-data.json",
       "type": "application/json",
       "screenshots": [
         {
-          "src": "/screenshots/widget-preview.png",
-          "sizes": "400x300",
-          "label": "Pratonton Widget Intipati"
+          "src": "/screenshots/screen-wide-1.png",
+          "sizes": "1280x720",
+          "label": "Pratonton Widget Taut Hadis"
         }
       ],
       "icons": [
         {
           "src": "/pwa-192x192.png",
-          "sizes": "192x192",
-          "type": "image/png"
+          "sizes": "192x192"
         }
       ],
-      "auth": false,
       "update": 86400
     }
   ]
