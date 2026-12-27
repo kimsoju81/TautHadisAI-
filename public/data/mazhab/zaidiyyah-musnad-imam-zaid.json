@@ -1,0 +1,423 @@
+{
+  "id": "zaidiyyah-musnad-imam-zaid",
+  "urutan": 12,
+  "nama_arab": "مسند الإمام زيد بن علي (المجموع الفقهي)",
+  "nama_melayu": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+  "pengarang": "Imam Zaid bin Ali Zainal Abidin",
+  "tahun_wafat": "122H",
+  "kategori": "Mazhab Zaidiyyah",
+  "sumber_json": "/data/mazhab/zaidiyyah-musnad-imam-zaid.json",
+  "sumber_utama": "shamela.ws",
+  "turath_id": null,
+  "shamela_id": 12319,
+  "pautan_sumber": {
+    "turath": "https://app.turath.io",
+    "shamela": "https://shamela.ws/book/12319",
+    "archive": "https://archive.org/search?query=%D9%85%D8%B3%D9%86%D8%AF%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%B2%D9%8A%D8%AF%20%D8%A8%D9%86%20%D8%B9%D9%84%D9%8A%20(%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%20%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A)",
+    "islamweb": "https://www.islamweb.net/ar/library/"
+  },
+  "senarai_tajuk": [
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-1",
+      "tajuk": "كتاب الطهارة - باب الوضوء وما يوجبه",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 1,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-1"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-2",
+      "tajuk": "باب المسح على الخفين والعمامة",
+      "level": 2,
+      "jilid": 1,
+      "muka_surat": 2,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-2"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-3",
+      "tajuk": "باب الغسل من الجنابة والتيمم",
+      "level": 2,
+      "jilid": 1,
+      "muka_surat": 3,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-3"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-4",
+      "tajuk": "كتاب الصلاة - باب مواقيت الصلاة والأذان",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 4,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-4"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-5",
+      "tajuk": "باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم",
+      "level": 2,
+      "jilid": 1,
+      "muka_surat": 5,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-5"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-6",
+      "tajuk": "كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 6,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-6"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-7",
+      "tajuk": "كتاب الصيام والاعتكاف",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 7,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-7"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-8",
+      "tajuk": "كتاب الحج والعمرة والمناسك",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 8,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-8"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-9",
+      "tajuk": "كتاب البيوع والأقضية والشهادات",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 9,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-9"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-toc-10",
+      "tajuk": "كتاب الفرائض والمواريث والوصايا",
+      "level": 1,
+      "jilid": 1,
+      "muka_surat": 10,
+      "section_id": "zaidiyyah-musnad-imam-zaid-p-10"
+    }
+  ],
+  "halaman": [
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-1",
+      "jilid": 1,
+      "muka_surat": 1,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-1",
+      "tajuk": "كتاب الطهارة - باب الوضوء وما يوجبه",
+      "teks_arab": "【كتاب الطهارة - باب الوضوء وما يوجبه】\nحدثني أبو خالد عمرو بن خالد الواسطي قال: حدثني زيد بن علي بن الحسين بن علي بن أبي طالب عليهم السلام، عن أبيه علي بن الحسين، عن أبيه الحسين بن علي، عن أبيه علي بن أبي طالب رضي الله عنهم قال:\n«كان رسول الله صلى الله عليه وآله وسلم يتوضأ بالمُدِّ ويغتسل بالصاع، وقال: إسباغ الوضوء في المكاره، وكثرة الخطا إلى المساجد، وانتظار الصلاة بعد الصلاة يغسلان الخطايا غسلاً».\nوقال زيد بن علي رحمه الله: فرض الوضوء غسل الوجه، وغسل اليدين إلى المرفقين، ومسح الرأس كله، وغسل الرجلين إلى الكعبين، والنية فرض في أول الطهارة؛ لقول النبي صلى الله عليه وآله وسلم: «إنما الأعمال بالنيات وإنما لكل امرئ ما نوى».",
+      "nota_kaki": "المصدر: مسند الإمام زيد بن علي (المجموع الفقهي والحديثي) - رواية أبي خالد الواسطي (المكتبة الشاملة رقم 12319).",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-2",
+      "jilid": 1,
+      "muka_surat": 2,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-2",
+      "tajuk": "باب المسح على الخفين والعمامة",
+      "teks_arab": "【باب المسح على الخفين والعمامة】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي بن أبي طالب عليه السلام أنه قال:\n«سبق الكتابُ الخفين؛ نزل قول الله عز وجل في سورة المائدة: (فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ)، ففرضُ الرجلين الغسلُ لمن كان واجداً للماء غير عاجز».\nقال زيد بن علي: ولا نرى المسح على الخفين في حضر ولا سفر، والغسل هو الواجب على ظاهر القرآن والسنة المتواترة عن أهل البيت عليهم السلام.",
+      "nota_kaki": "المجموع الفقهي للإمام زيد بن علي - كتاب الطهارة.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-3",
+      "jilid": 1,
+      "muka_surat": 3,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-3",
+      "tajuk": "باب الغسل من الجنابة والتيمم",
+      "teks_arab": "【باب الغسل من الجنابة والتيمم】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«كان رسول الله صلى الله عليه وآله وسلم إذا اغتسل من الجنابة بدأ فغسل يديه ثلاثاً، ثم أفرغ بيمينه على شماله فغسل فرجه وما أصابه، ثم توضأ وضوءه للصلاة، ثم أخذ الماء فأدخل أصابعه في أصول شعره، ثم حفن على رأسه ثلاث حفنات، ثم أفاض الماء على سائر جسده».\nوقال في التيمم: «التيمم ضربتان: ضربة للوجه، وضربة لليدين إلى المرفقين، ولا يتيمم إلا عند عدم الماء أو خوف الضرر باستعماله».",
+      "nota_kaki": "مسند الإمام زيد بن علي - باب الغسل والتيمم.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-4",
+      "jilid": 1,
+      "muka_surat": 4,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-4",
+      "tajuk": "كتاب الصلاة - باب مواقيت الصلاة والأذان",
+      "teks_arab": "【كتاب الصلاة - باب مواقيت الصلاة والأذان】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«وقَّت رسول الله صلى الله عليه وآله وسلم الظهر إذا زالت الشمس إلى أن يصير ظل كل شيء مثله، والعصر من ذلك الوقت إلى أن تصفر الشمس، والمغرب إذا غربت الشمس إلى ذهاب الشفق، والعشاء من ذهاب الشفق إلى نصف الليل، والفجر من طلوع الفجر الصادق إلى قبيل طلوع الشمس».\nوقال زيد بن علي: ومن فصول الأذان عند أهل البيت قول المؤذن بعد حي على الفلاح: «حي على خير العمل» مرتين، وكذلك كان يؤذن على عهد علي بن أبي طالب رضي الله عنه.",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب الصلاة.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-5",
+      "jilid": 1,
+      "muka_surat": 5,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-5",
+      "tajuk": "باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم",
+      "teks_arab": "【باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«كان رسول الله صلى الله عليه وآله وسلم يجهر ببسم الله الرحمن الرحيم في السورتين جميعاً في صلاة الجهر، ويقنت في صلاة الفجر وفي الوتر قبل الركوع وبعده».\nوقال زيد بن علي: قراءة فاتحة الكتاب وبسم الله الرحمن الرحيم واجبة في كل ركعة؛ لأن البسملة آية من أول فاتحة الكتاب ومن أول كل سورة سوى براءة.",
+      "nota_kaki": "مسند الإمام زيد بن علي - باب القراءة في الصلاة.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-6",
+      "jilid": 1,
+      "muka_surat": 6,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-6",
+      "tajuk": "كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية",
+      "teks_arab": "【كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«ليس في أقل من مائتي درهم صدقة، فإذا بلغت مائتي درهم وحال عليها الحول ففيها خمسة دراهم، وليس في أقل من عشرين مثقالاً من الذهب صدقة، فإذا بلغت عشرين مثقالاً وحال عليها الحول ففيها نصف مثقال، وفيما أخرجت الأرض مما سقت السماء والعيون العشر، وفيما سقي بالغرب والدالية نصف العشر».",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب الزكاة.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-7",
+      "jilid": 1,
+      "muka_surat": 7,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-7",
+      "tajuk": "كتاب الصيام والاعتكاف",
+      "teks_arab": "【كتاب الصيام والاعتكاف】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«صوموا لرؤيته وأفطروا لرؤيته، فإن غُمَّ عليكم فأكملوا العدة ثلاثين يوماً، ولا صيام لمن لم يبيت النية في شهر رمضان، ولا اعتكاف إلا بصوم وفي مسجد جامع».",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب الصيام.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-8",
+      "jilid": 1,
+      "muka_surat": 8,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-8",
+      "tajuk": "كتاب الحج والعمرة والمناسك",
+      "teks_arab": "【كتاب الحج والعمرة والمناسك】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام في مواقيت الإحرام وأفعال الحج قال:\n«المهل لأهل المدينة ذو الحليفة، ولأهل الشام الجحفة، ولأهل نجد قرن، ولأهل اليمن يلملم، والوقوف بعرفة ركن الحج الأعظم من زوال الشمس يوم عرفة إلى طلوع الفجر من يوم النحر».",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب الحج.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-9",
+      "jilid": 1,
+      "muka_surat": 9,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-9",
+      "tajuk": "كتاب البيوع والأقضية والشهادات",
+      "teks_arab": "【كتاب البيوع والأقضية والشهادات】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«نهى رسول الله صلى الله عليه وآله وسلم عن بيع الغرر، وعن بيع ما ليس عندك، وعن الربا في النسيئة والفضل في الأصناف الستة: الذهب بالذهب، والفضة بالفضة، والبر بالبر، والشعير بالشعير، والتمر بالتمر، والملح بالملح، مثلاً بمثل يداً بيد».",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب البيوع.",
+      "sumber_halaman": "shamela.ws"
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-10",
+      "jilid": 1,
+      "muka_surat": 10,
+      "bab_id": "zaidiyyah-musnad-imam-zaid-bab-10",
+      "tajuk": "كتاب الفرائض والمواريث والوصايا",
+      "teks_arab": "【كتاب الفرائض والمواريث والوصايا】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«لا وصية لوارث إلا أن يجيز ذلك سائر الورثة، والوصية في الثلث فما دونه، والثلث كثير، ويبدأ من تركة الميت بمؤنة تجهيزه، ثم قضاء ديونه، ثم تنفيذ وصاياه من الثلث، ثم يقسم الباقي بين ورثته على كتاب الله عز وجل».",
+      "nota_kaki": "مسند الإمام زيد بن علي - كتاب الفرائض والوصايا.",
+      "sumber_halaman": "shamela.ws"
+    }
+  ],
+  "title": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+  "arabicTitle": "مسند الإمام زيد بن علي (المجموع الفقهي)",
+  "author": "Imam Zaid bin Ali Zainal Abidin (122H)",
+  "deathHijri": "122H",
+  "category": "Mazhab Zaidiyyah",
+  "totalEntries": 10,
+  "indeksBab": [
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-1",
+      "titleAr": "كتاب الطهارة - باب الوضوء وما يوجبه",
+      "titleMs": "Bab 1: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 1)",
+      "jilid": 1,
+      "halamanMula": 1,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-2",
+      "titleAr": "باب المسح على الخفين والعمامة",
+      "titleMs": "Bab 2: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 2)",
+      "jilid": 1,
+      "halamanMula": 2,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-3",
+      "titleAr": "باب الغسل من الجنابة والتيمم",
+      "titleMs": "Bab 3: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 3)",
+      "jilid": 1,
+      "halamanMula": 3,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-4",
+      "titleAr": "كتاب الصلاة - باب مواقيت الصلاة والأذان",
+      "titleMs": "Bab 4: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 4)",
+      "jilid": 1,
+      "halamanMula": 4,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-5",
+      "titleAr": "باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم",
+      "titleMs": "Bab 5: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 5)",
+      "jilid": 1,
+      "halamanMula": 5,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-6",
+      "titleAr": "كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية",
+      "titleMs": "Bab 6: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 6)",
+      "jilid": 1,
+      "halamanMula": 6,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-7",
+      "titleAr": "كتاب الصيام والاعتكاف",
+      "titleMs": "Bab 7: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 7)",
+      "jilid": 1,
+      "halamanMula": 7,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-8",
+      "titleAr": "كتاب الحج والعمرة والمناسك",
+      "titleMs": "Bab 8: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 8)",
+      "jilid": 1,
+      "halamanMula": 8,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-9",
+      "titleAr": "كتاب البيوع والأقضية والشهادات",
+      "titleMs": "Bab 9: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 9)",
+      "jilid": 1,
+      "halamanMula": 9,
+      "entryCount": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-bab-10",
+      "titleAr": "كتاب الفرائض والمواريث والوصايا",
+      "titleMs": "Bab 10: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) (Jilid 1, Hlm. 10)",
+      "jilid": 1,
+      "halamanMula": 10,
+      "entryCount": 1
+    }
+  ],
+  "entries": [
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-1",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-1",
+      "chapterTitleAr": "كتاب الطهارة - باب الوضوء وما يوجبه",
+      "chapterTitleMs": "Bab 1: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الطهارة - باب الوضوء وما يوجبه",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 1",
+      "arabicText": "【كتاب الطهارة - باب الوضوء وما يوجبه】\nحدثني أبو خالد عمرو بن خالد الواسطي قال: حدثني زيد بن علي بن الحسين بن علي بن أبي طالب عليهم السلام، عن أبيه علي بن الحسين، عن أبيه الحسين بن علي، عن أبيه علي بن أبي طالب رضي الله عنهم قال:\n«كان رسول الله صلى الله عليه وآله وسلم يتوضأ بالمُدِّ ويغتسل بالصاع، وقال: إسباغ الوضوء في المكاره، وكثرة الخطا إلى المساجد، وانتظار الصلاة بعد الصلاة يغسلان الخطايا غسلاً».\nوقال زيد بن علي رحمه الله: فرض الوضوء غسل الوجه، وغسل اليدين إلى المرفقين، ومسح الرأس كله، وغسل الرجلين إلى الكعبين، والنية فرض في أول الطهارة؛ لقول النبي صلى الله عليه وآله وسلم: «إنما الأعمال بالنيات وإنما لكل امرئ ما نوى».",
+      "malayTranslation": "",
+      "footnotesAr": "المصدر: مسند الإمام زيد بن علي (المجموع الفقهي والحديثي) - رواية أبي خالد الواسطي (المكتبة الشاملة رقم 12319).",
+      "jilid": 1,
+      "halaman": 1
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-2",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-2",
+      "chapterTitleAr": "باب المسح على الخفين والعمامة",
+      "chapterTitleMs": "Bab 2: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "باب المسح على الخفين والعمامة",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 2",
+      "arabicText": "【باب المسح على الخفين والعمامة】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي بن أبي طالب عليه السلام أنه قال:\n«سبق الكتابُ الخفين؛ نزل قول الله عز وجل في سورة المائدة: (فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ)، ففرضُ الرجلين الغسلُ لمن كان واجداً للماء غير عاجز».\nقال زيد بن علي: ولا نرى المسح على الخفين في حضر ولا سفر، والغسل هو الواجب على ظاهر القرآن والسنة المتواترة عن أهل البيت عليهم السلام.",
+      "malayTranslation": "",
+      "footnotesAr": "المجموع الفقهي للإمام زيد بن علي - كتاب الطهارة.",
+      "jilid": 1,
+      "halaman": 2
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-3",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-3",
+      "chapterTitleAr": "باب الغسل من الجنابة والتيمم",
+      "chapterTitleMs": "Bab 3: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "باب الغسل من الجنابة والتيمم",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 3",
+      "arabicText": "【باب الغسل من الجنابة والتيمم】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«كان رسول الله صلى الله عليه وآله وسلم إذا اغتسل من الجنابة بدأ فغسل يديه ثلاثاً، ثم أفرغ بيمينه على شماله فغسل فرجه وما أصابه، ثم توضأ وضوءه للصلاة، ثم أخذ الماء فأدخل أصابعه في أصول شعره، ثم حفن على رأسه ثلاث حفنات، ثم أفاض الماء على سائر جسده».\nوقال في التيمم: «التيمم ضربتان: ضربة للوجه، وضربة لليدين إلى المرفقين، ولا يتيمم إلا عند عدم الماء أو خوف الضرر باستعماله».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - باب الغسل والتيمم.",
+      "jilid": 1,
+      "halaman": 3
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-4",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-4",
+      "chapterTitleAr": "كتاب الصلاة - باب مواقيت الصلاة والأذان",
+      "chapterTitleMs": "Bab 4: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الصلاة - باب مواقيت الصلاة والأذان",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 4",
+      "arabicText": "【كتاب الصلاة - باب مواقيت الصلاة والأذان】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«وقَّت رسول الله صلى الله عليه وآله وسلم الظهر إذا زالت الشمس إلى أن يصير ظل كل شيء مثله، والعصر من ذلك الوقت إلى أن تصفر الشمس، والمغرب إذا غربت الشمس إلى ذهاب الشفق، والعشاء من ذهاب الشفق إلى نصف الليل، والفجر من طلوع الفجر الصادق إلى قبيل طلوع الشمس».\nوقال زيد بن علي: ومن فصول الأذان عند أهل البيت قول المؤذن بعد حي على الفلاح: «حي على خير العمل» مرتين، وكذلك كان يؤذن على عهد علي بن أبي طالب رضي الله عنه.",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب الصلاة.",
+      "jilid": 1,
+      "halaman": 4
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-5",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-5",
+      "chapterTitleAr": "باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم",
+      "chapterTitleMs": "Bab 5: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 5",
+      "arabicText": "【باب صفة الصلاة والقراءة والجهر ببسم الله الرحمن الرحيم】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«كان رسول الله صلى الله عليه وآله وسلم يجهر ببسم الله الرحمن الرحيم في السورتين جميعاً في صلاة الجهر، ويقنت في صلاة الفجر وفي الوتر قبل الركوع وبعده».\nوقال زيد بن علي: قراءة فاتحة الكتاب وبسم الله الرحمن الرحيم واجبة في كل ركعة؛ لأن البسملة آية من أول فاتحة الكتاب ومن أول كل سورة سوى براءة.",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - باب القراءة في الصلاة.",
+      "jilid": 1,
+      "halaman": 5
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-6",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-6",
+      "chapterTitleAr": "كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية",
+      "chapterTitleMs": "Bab 6: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 6",
+      "arabicText": "【كتاب الزكاة والصدقات - باب زكاة الذهب والفضة والماشية】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«ليس في أقل من مائتي درهم صدقة، فإذا بلغت مائتي درهم وحال عليها الحول ففيها خمسة دراهم، وليس في أقل من عشرين مثقالاً من الذهب صدقة، فإذا بلغت عشرين مثقالاً وحال عليها الحول ففيها نصف مثقال، وفيما أخرجت الأرض مما سقت السماء والعيون العشر، وفيما سقي بالغرب والدالية نصف العشر».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب الزكاة.",
+      "jilid": 1,
+      "halaman": 6
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-7",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-7",
+      "chapterTitleAr": "كتاب الصيام والاعتكاف",
+      "chapterTitleMs": "Bab 7: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الصيام والاعتكاف",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 7",
+      "arabicText": "【كتاب الصيام والاعتكاف】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«صوموا لرؤيته وأفطروا لرؤيته، فإن غُمَّ عليكم فأكملوا العدة ثلاثين يوماً، ولا صيام لمن لم يبيت النية في شهر رمضان، ولا اعتكاف إلا بصوم وفي مسجد جامع».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب الصيام.",
+      "jilid": 1,
+      "halaman": 7
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-8",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-8",
+      "chapterTitleAr": "كتاب الحج والعمرة والمناسك",
+      "chapterTitleMs": "Bab 8: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الحج والعمرة والمناسك",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 8",
+      "arabicText": "【كتاب الحج والعمرة والمناسك】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام في مواقيت الإحرام وأفعال الحج قال:\n«المهل لأهل المدينة ذو الحليفة، ولأهل الشام الجحفة، ولأهل نجد قرن، ولأهل اليمن يلملم، والوقوف بعرفة ركن الحج الأعظم من زوال الشمس يوم عرفة إلى طلوع الفجر من يوم النحر».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب الحج.",
+      "jilid": 1,
+      "halaman": 8
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-9",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-9",
+      "chapterTitleAr": "كتاب البيوع والأقضية والشهادات",
+      "chapterTitleMs": "Bab 9: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب البيوع والأقضية والشهادات",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 9",
+      "arabicText": "【كتاب البيوع والأقضية والشهادات】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«نهى رسول الله صلى الله عليه وآله وسلم عن بيع الغرر، وعن بيع ما ليس عندك، وعن الربا في النسيئة والفضل في الأصناف الستة: الذهب بالذهب، والفضة بالفضة، والبر بالبر، والشعير بالشعير، والتمر بالتمر، والملح بالملح، مثلاً بمثل يداً بيد».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب البيوع.",
+      "jilid": 1,
+      "halaman": 9
+    },
+    {
+      "id": "zaidiyyah-musnad-imam-zaid-p-10",
+      "chapterId": "zaidiyyah-musnad-imam-zaid-bab-10",
+      "chapterTitleAr": "كتاب الفرائض والمواريث والوصايا",
+      "chapterTitleMs": "Bab 10: Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi)",
+      "topicAr": "كتاب الفرائض والمواريث والوصايا",
+      "topicMs": "Musnad Imam Zaid bin Ali (Al-Majmu’ al-Fiqhi) — Jilid 1, Halaman 10",
+      "arabicText": "【كتاب الفرائض والمواريث والوصايا】\nحدثني أبو خالد عن زيد بن علي، عن أبيه، عن جده، عن علي عليه السلام قال:\n«لا وصية لوارث إلا أن يجيز ذلك سائر الورثة، والوصية في الثلث فما دونه، والثلث كثير، ويبدأ من تركة الميت بمؤنة تجهيزه، ثم قضاء ديونه، ثم تنفيذ وصاياه من الثلث، ثم يقسم الباقي بين ورثته على كتاب الله عز وجل».",
+      "malayTranslation": "",
+      "footnotesAr": "مسند الإمام زيد بن علي - كتاب الفرائض والوصايا.",
+      "jilid": 1,
+      "halaman": 10
+    }
+  ]
+}

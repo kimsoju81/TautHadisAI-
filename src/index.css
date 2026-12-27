@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@source not "../public";
+@source not "../.aistudio";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+
+  --color-mint-50: #F4FAF7;
+  --color-mint-100: #EEF7F2;
+  --color-mint-200: #E2F1E8;
+  --color-sage-100: #D8EDE1;
+  --color-sage-200: #B8DEC8;
+  --color-moss-500: #68A684;
+  --color-emerald-soft: #4E8F6C;
+  --color-forest-800: #244B37;
+  --color-forest-900: #183627;
+  --color-cream-card: #FAFDFB;
+  --color-cream-warm: #FFF8E7;
+  --color-sky-pastel: #E3F2FD;
+  --color-gold-pastel: #F7E6C4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #183627;
+    background-color: #EEF7F2;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(155deg, #EEF7F2 0%, #E7F4EC 52%, #E2F1E8 100%);
+    color: #183627;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+/* Custom subtle scrollbars in pastel sage */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #EAF4EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8DEC8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8CC3A4;
+}
+
+/* 3D Book perspective styling */
+.book-stage {
+  perspective: 900px;
+}
+
+.book-3d {
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.book-3d:hover {
+  transform: translateY(-6px) rotateY(-10deg);
+}
+
+.book-3d.book-active {
+  transform: translateY(-5px) rotateY(-8deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-3d:hover,
+  .book-3d.book-active {
+    transform: translateY(-2px);
+  }
+}

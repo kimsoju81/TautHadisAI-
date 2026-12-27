@@ -1,0 +1,1963 @@
+{
+  "generatedAt": "2026-11-30T16:42:35.804Z",
+  "kitab18": {
+    "bukhari": {
+      "bookId": "bukhari",
+      "kitabName": "Sahih Al-Bukhari",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 7580,
+      "totalAfter": 7271,
+      "removedExcessCount": 309,
+      "excessRemovedNosSample": [
+        "273",
+        "300",
+        "301",
+        "330",
+        "396",
+        "409",
+        "411",
+        "436",
+        "455",
+        "479",
+        "521",
+        "534",
+        "537",
+        "571",
+        "583",
+        "623",
+        "653",
+        "654",
+        "656",
+        "721",
+        "819",
+        "833",
+        "840",
+        "850",
+        "897",
+        "950",
+        "959",
+        "960",
+        "961",
+        "988"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 137,
+      "missingNumbersTotal": 317,
+      "missingNumberRangesSample": [
+        "273",
+        "300–301",
+        "330",
+        "396",
+        "409",
+        "411",
+        "436",
+        "455",
+        "479",
+        "521",
+        "534",
+        "537",
+        "571",
+        "583",
+        "623",
+        "653–654",
+        "656",
+        "721",
+        "819",
+        "833",
+        "840",
+        "850",
+        "897",
+        "950",
+        "959–961",
+        "988",
+        "1009",
+        "1050",
+        "1056",
+        "1066",
+        "1092",
+        "1122",
+        "1157–1158",
+        "1173",
+        "1181",
+        "1186",
+        "1192",
+        "1242",
+        "1250",
+        "1259"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "272",
+          "keptId": "bukhari-272",
+          "removedNos": [
+            "273"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَن"
+        },
+        {
+          "keptNo": "299",
+          "keptId": "bukhari-299",
+          "removedNos": [
+            "300",
+            "301"
+          ],
+          "removedCount": 2,
+          "matanSnippet": "حَدَّثَنَا قَبِيصَةُ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ"
+        },
+        {
+          "keptNo": "329",
+          "keptId": "bukhari-329",
+          "removedNos": [
+            "330"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "فِي أَوَّلِ أَمْرِهِ إِنَّهَا لاَ تَنْفِرُ. ثُمَّ سَمِعْتُهُ يَقُولُ تَنْفِرُ إِنَّ رَسُولَ اللَّهِ "
+        },
+        {
+          "keptNo": "395",
+          "keptId": "bukhari-395",
+          "removedNos": [
+            "396"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا سُفْيَانُ، قَالَ حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، قَالَ سَأَلْنَا ابْنَ عُمَرَ عَنْ رَجُ"
+        },
+        {
+          "keptNo": "408",
+          "keptId": "bukhari-408",
+          "removedNos": [
+            "409"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "إِذَا تَنَخَّمَ أَحَدُكُمْ فَلاَ يَتَنَخَّمَنَّ قِبَلَ وَجْهِهِ وَلاَ عَنْ يَمِينِهِ، وَلْيَبْصُقْ ع"
+        },
+        {
+          "keptNo": "410",
+          "keptId": "bukhari-410",
+          "removedNos": [
+            "411"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "إِذَا تَنَخَّمَ أَحَدُكُمْ فَلاَ يَتَنَخَّمْ قِبَلَ وَجْهِهِ وَلاَ عَنْ يَمِينِهِ، وَلْيَبْصُقْ عَنْ"
+        },
+        {
+          "keptNo": "435",
+          "keptId": "bukhari-435",
+          "removedNos": [
+            "436"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "لَعْنَةُ اللَّهِ عَلَى الْيَهُودِ وَالنَّصَارَى اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ \". يُحَ"
+        },
+        {
+          "keptNo": "454",
+          "keptId": "bukhari-454",
+          "removedNos": [
+            "455"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ صَالِحٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي عُرْوَةُ بْ"
+        },
+        {
+          "keptNo": "478",
+          "keptId": "bukhari-478",
+          "removedNos": [
+            "479"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا حَامِدُ بْنُ عُمَرَ، عَنْ بِشْرٍ، حَدَّثَنَا عَاصِمٌ، حَدَّثَنَا وَاقِدٌ، عَنْ أَبِيهِ، ع"
+        },
+        {
+          "keptNo": "522",
+          "keptId": "bukhari-522",
+          "removedNos": [
+            "521"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "بِهَذَا أُمِرْتُ \". فَقَالَ عُمَرُ لِعُرْوَةَ اعْلَمْ مَا تُحَدِّثُ أَوَإِنَّ جِبْرِيلَ هُوَ أَقَامَ"
+        },
+        {
+          "keptNo": "533",
+          "keptId": "bukhari-533",
+          "removedNos": [
+            "534"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "إِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا عَنِ الصَّلاَةِ، فَإِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ"
+        },
+        {
+          "keptNo": "536",
+          "keptId": "bukhari-536",
+          "removedNos": [
+            "537"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "إِذَا اشْتَدَّ الْحَرُّ فَأَبْرِدُوا بِالصَّلاَةِ، فَإِنَّ شِدَّةَ الْحَرِّ مِنْ فَيْحِ جَهَنَّمَ \"."
+        },
+        {
+          "keptNo": "570",
+          "keptId": "bukhari-570",
+          "removedNos": [
+            "571"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "لَيْسَ أَحَدٌ مِنْ أَهْلِ الأَرْضِ يَنْتَظِرُ الصَّلاَةَ غَيْرُكُمْ \". وَكَانَ ابْنُ عُمَرَ لاَ يُبَ"
+        },
+        {
+          "keptNo": "582",
+          "keptId": "bukhari-582",
+          "removedNos": [
+            "583"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "لاَ تَحَرَّوْا بِصَلاَتِكُمْ طُلُوعَ الشَّمْسِ وَلاَ غُرُوبَهَا \". وَقَالَ حَدَّثَنِي ابْنُ عُمَرَ، "
+        },
+        {
+          "keptNo": "622",
+          "keptId": "bukhari-622",
+          "removedNos": [
+            "623"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "إِنَّ بِلاَلاً يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ \"."
+        }
+      ]
+    },
+    "muslim": {
+      "bookId": "muslim",
+      "kitabName": "Sahih Muslim",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 7398,
+      "totalAfter": 7329,
+      "removedExcessCount": 69,
+      "excessRemovedNosSample": [
+        "2046",
+        "2058",
+        "902.01",
+        "2101",
+        "2105",
+        "961.02",
+        "963.02",
+        "969.02",
+        "2893",
+        "2979",
+        "3029",
+        "3093",
+        "3109",
+        "1475.02",
+        "3726",
+        "3727",
+        "1489",
+        "1488.02",
+        "1508.03",
+        "4252",
+        "4505",
+        "4522",
+        "4681",
+        "4726",
+        "4748",
+        "4781",
+        "4820",
+        "4906",
+        "5113",
+        "5519"
+      ],
+      "overlappingNosFixedSample": [
+        "223 → 223.2",
+        "248 → 248.2",
+        "1220 → 1220.2",
+        "1222 → 1222.2",
+        "1332 → 1332.2",
+        "1354 → 1354.2",
+        "1366 → 1366.2",
+        "2149 → 2149.2",
+        "2150 → 2150.2",
+        "2339 → 2339.2",
+        "2892 → 2892.2",
+        "3028 → 3028.2"
+      ],
+      "overlappingNosFixedCount": 12,
+      "sameMatanDifferentSanadCount": 100,
+      "missingNumbersTotal": 4506,
+      "missingNumberRangesSample": [
+        "6",
+        "65",
+        "275",
+        "387",
+        "598",
+        "604",
+        "630",
+        "928",
+        "961",
+        "969",
+        "1030",
+        "1247",
+        "1256",
+        "1287",
+        "1487",
+        "1489",
+        "1697–1698",
+        "1809",
+        "1824",
+        "2110–2112",
+        "2124",
+        "2214",
+        "2273",
+        "2290",
+        "2292",
+        "2303–2305",
+        "2386",
+        "2395",
+        "2483",
+        "2502",
+        "2506",
+        "2622",
+        "2635",
+        "2693",
+        "2700",
+        "2728",
+        "2733",
+        "2759",
+        "2827",
+        "2830"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "2045",
+          "keptId": "muslim-2045",
+          "removedNos": [
+            "2046"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "لَصَلَّى قَبْلَ الْخُطْبَةِ - قَالَ - ثُمَّ خَطَبَ فَرَأَى أَنَّهُ لَمْ يُسْمِعِ النِّسَاءَ فَأَتَاه"
+        },
+        {
+          "keptNo": "2057",
+          "keptId": "muslim-2057",
+          "removedNos": [
+            "2058"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "خَرَجَ يَوْمَ أَضْحَى أَوْ فِطْرٍ فَصَلَّى رَكْعَتَيْنِ لَمْ يُصَلِّ قَبْلَهَا وَلاَ بَعْدَهَا ثُمَّ"
+        },
+        {
+          "keptNo": "2093",
+          "keptId": "muslim-2093",
+          "removedNos": [
+            "902.01"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "جَهَرَ فِي صَلاَةِ الْخُسُوفِ بِقِرَاءَتِهِ فَصَلَّى أَرْبَعَ رَكَعَاتٍ فِي رَكْعَتَيْنِ وَأَرْبَعَ "
+        },
+        {
+          "keptNo": "2100",
+          "keptId": "muslim-2100",
+          "removedNos": [
+            "2101"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ إِنَّهُ عُرِضَ عَلَىَّ كُلُّ شَىْءٍ تُولَجُونَهُ فَعُرِضَتْ عَلَىَّ الْجَنَّةُ حَتَّى لَوْ تَنَاوَ"
+        },
+        {
+          "keptNo": "2104",
+          "keptId": "muslim-2104",
+          "removedNos": [
+            "2105"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ قَالاَ حَدَّثَنَا أَبُو أُسَامَةَ، عَن"
+        },
+        {
+          "keptNo": "2225",
+          "keptId": "muslim-2225",
+          "removedNos": [
+            "961.02"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ أَلَيْسَتْ نَفْسًا ‏\"‏ ‏.‏ وَحَدَّثَنِيهِ الْقَاسِمُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا عُبَيْدُ اللَّه"
+        },
+        {
+          "keptNo": "2232",
+          "keptId": "muslim-2232",
+          "removedNos": [
+            "963.02"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَل"
+        },
+        {
+          "keptNo": "2243",
+          "keptId": "muslim-2243",
+          "removedNos": [
+            "969.02"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَنْ لاَ تَدَعَ تِمْثَالاً إِلاَّ طَمَسْتَهُ وَلاَ قَبْرًا مُشْرِفًا إِلاَّ سَوَّيْتَهُ ‏.‏ وَحَدَّث"
+        },
+        {
+          "keptNo": "2892",
+          "keptId": "muslim-2892",
+          "removedNos": [
+            "2893"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ وَكَفِّنُوهُ فِي ثَوْبَيْنِ وَلاَ تُحَنِّطُوهُ وَلاَ تُخَمِّرُوا رَأْس"
+        },
+        {
+          "keptNo": "2978",
+          "keptId": "muslim-2978",
+          "removedNos": [
+            "2979"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "وَلَمْ يَنْزِلْ فِيهِ الْقُرْآنُ ‏.‏ قَالَ رَجُلٌ بِرَأْيِهِ مَا شَاءَ ‏.‏ وَحَدَّثَنِيهِ حَجَّاجُ ب"
+        },
+        {
+          "keptNo": "3028",
+          "keptId": "muslim-3028",
+          "removedNos": [
+            "3029"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ لَبَّيْكَ عُمْرَةً وَحَجًّا لَبَّيْكَ عُمْرَةً وَحَجًّا ‏\"‏ ‏.‏ وَحَدَّثَنِيهِ عَلِيُّ بْنُ حُجْرٍ"
+        },
+        {
+          "keptNo": "3092",
+          "keptId": "muslim-3092",
+          "removedNos": [
+            "3093"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ ‏\"‏ ‏. وَحَدَّثَنَاهُ حَسَنٌ الْحُلْوَانِيُّ، حَدَّثَنَا يَحْيَى بْ"
+        },
+        {
+          "keptNo": "3108",
+          "keptId": "muslim-3108",
+          "removedNos": [
+            "3109"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "فِي حَجَّةِ الْوَدَاعِ الْمَغْرِبَ وَالْعِشَاءَ بِالْمُزْدَلِفَةِ ‏.‏ وَحَدَّثَنَاهُ قُتَيْبَةُ، وَا"
+        },
+        {
+          "keptNo": "3695",
+          "keptId": "muslim-3695",
+          "removedNos": [
+            "1475.02"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ لاَ ‏\"‏ ‏.‏ فَقُلْتُ اللَّهُ أَكْبَرُ لَوْ رَأَيْتَنَا يَا رَسُولَ اللَّهِ وَكُنَّا مَعْشَرَ قُرَي"
+        },
+        {
+          "keptNo": "3725",
+          "keptId": "muslim-3725",
+          "removedNos": [
+            "3726",
+            "3727",
+            "1489"
+          ],
+          "removedCount": 3,
+          "matanSnippet": "‏ لاَ يَحِلُّ لاِمْرَأَةٍ تُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ تُحِدُّ عَلَى مَيِّتٍ فَوْقَ ثَلاَث"
+        }
+      ]
+    },
+    "abu-daud": {
+      "bookId": "abu-daud",
+      "kitabName": "Sunan Abu Daud",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 5273,
+      "totalAfter": 5268,
+      "removedExcessCount": 5,
+      "excessRemovedNosSample": [
+        "618",
+        "5269",
+        "4300",
+        "4466",
+        "4589"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 19,
+      "missingNumbersTotal": 6,
+      "missingNumberRangesSample": [
+        "618",
+        "907",
+        "4300",
+        "4466",
+        "4589",
+        "5269"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "61",
+          "keptId": "abu-daud-61",
+          "removedNos": [
+            "618"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ مِفْتَاحُ الصَّلاَةِ الطُّهُورُ وَتَحْرِيمُهَا التَّكْبِيرُ وَتَحْلِيلُهَا التَّسْلِيمُ ‏\"‏ ‏.‏"
+        },
+        {
+          "keptNo": "3871",
+          "keptId": "abu-daud-3871",
+          "removedNos": [
+            "5269"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "عَنْ ضِفْدَعٍ يَجْعَلُهَا فِي دَوَاءٍ فَنَهَاهُ النَّبِيُّ صلى الله عليه وسلم عَنْ قَتْلِهَا ‏.‏"
+        },
+        {
+          "keptNo": "4251",
+          "keptId": "abu-daud-4251",
+          "removedNos": [
+            "4300"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا أَحْمَدُ بْنُ صَالِحٍ، عَنْ عَنْبَسَةَ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، قَالَ وَسَلاَحُ "
+        },
+        {
+          "keptNo": "4437",
+          "keptId": "abu-daud-4437",
+          "removedNos": [
+            "4466"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَنَّ رَجُلاً أَتَاهُ فَأَقَرَّ عِنْدَهُ أَنَّهُ زَنَى بِامْرَأَةٍ سَمَّاهَا لَهُ فَبَعَثَ رَسُولُ ا"
+        },
+        {
+          "keptNo": "4548",
+          "keptId": "abu-daud-4548",
+          "removedNos": [
+            "4589"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، عَنْ خَالِدٍ، بِهَذَا الإِسْنَادِ نَحْوَ م"
+        }
+      ]
+    },
+    "tirmidzi": {
+      "bookId": "tirmidzi",
+      "kitabName": "Jami' At-Tirmidzi",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3977,
+      "totalAfter": 3972,
+      "removedExcessCount": 5,
+      "excessRemovedNosSample": [
+        "957",
+        "2815.2",
+        "2824.2",
+        "2824.3",
+        "2824.4"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 7,
+      "missingNumbersTotal": 18,
+      "missingNumberRangesSample": [
+        "391",
+        "455",
+        "457–458",
+        "945",
+        "957",
+        "1322",
+        "1365",
+        "1553",
+        "1558",
+        "1560–1561",
+        "1579",
+        "1770",
+        "1820",
+        "2089",
+        "2392",
+        "3799"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "3088",
+          "keptId": "tirmidzi-3088",
+          "removedNos": [
+            "957"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "‏ يَوْمُ النَّحْرِ ‏\"‏ ‏.‏"
+        },
+        {
+          "keptNo": "2815",
+          "keptId": "tirmidzi-2815",
+          "removedNos": [
+            "2815.2"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "عَنِ التَّزَعْفُرِ لِلرِّجَالِ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَرَوَى شُعْب"
+        },
+        {
+          "keptNo": "2824",
+          "keptId": "tirmidzi-2824",
+          "removedNos": [
+            "2824.2",
+            "2824.3",
+            "2824.4"
+          ],
+          "removedCount": 3,
+          "matanSnippet": "‏ الشُّؤْمُ فِي ثَلاَثَةٍ فِي الْمَرْأَةِ وَالْمَسْكَنِ وَالدَّابَّةِ ‏\". ‏ قَالَ أَبُو عِيسَى هَذَا"
+        }
+      ]
+    },
+    "nasai": {
+      "bookId": "nasai",
+      "kitabName": "Sunan An-Nasa'i",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 5765,
+      "totalAfter": 5756,
+      "removedExcessCount": 9,
+      "excessRemovedNosSample": [
+        "330",
+        "392",
+        "285",
+        "374",
+        "353",
+        "1602",
+        "4939",
+        "5275",
+        "5278"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 202,
+      "missingNumbersTotal": 9,
+      "missingNumberRangesSample": [
+        "285",
+        "330",
+        "353",
+        "374",
+        "392",
+        "1602",
+        "4939",
+        "5275",
+        "5278"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "56",
+          "keptId": "nasai-56",
+          "removedNos": [
+            "330"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" دَعُوهُ وَأَهْرِيقُوا عَلَى بَوْلِهِ دَلْوًا مِنْ مَاءٍ فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ وَلَمْ "
+        },
+        {
+          "keptNo": "214",
+          "keptId": "nasai-214",
+          "removedNos": [
+            "392"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" مُرْهَا أَنْ تَغْتَسِلَ وَتُهِلَّ \" ."
+        },
+        {
+          "keptNo": "373",
+          "keptId": "nasai-373",
+          "removedNos": [
+            "285"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ ش"
+        },
+        {
+          "keptNo": "286",
+          "keptId": "nasai-286",
+          "removedNos": [
+            "374"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ أَنْبَأَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيم"
+        },
+        {
+          "keptNo": "352",
+          "keptId": "nasai-352",
+          "removedNos": [
+            "353"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" امْكُثِي قَدْرَ مَا كَانَتْ تَحْبِسُكِ حِيضَتُكِ ثُمَّ اغْتَسِلِي \" .وَأَخْبَرَنَا بِهِ قُتَيْبَةُ"
+        },
+        {
+          "keptNo": "2199",
+          "keptId": "nasai-2199",
+          "removedNos": [
+            "1602"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ \" ."
+        },
+        {
+          "keptNo": "4938",
+          "keptId": "nasai-4938",
+          "removedNos": [
+            "4939"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي الْمِجَنِّ أَوْ ثَمَنِهِ \" . وَزَعَمَ أَنَّ عُرْوَةَ قَالَ الْمِجَ"
+        },
+        {
+          "keptNo": "5164",
+          "keptId": "nasai-5164",
+          "removedNos": [
+            "5275"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "\" إِنِّي كُنْتُ أَلْبَسُ هَذَا الْخَاتَمَ وَإِنِّي لَنْ أَلْبَسَهُ أَبَدًا \" . فَنَبَذَهُ فَنَبَذَ ا"
+        },
+        {
+          "keptNo": "5201",
+          "keptId": "nasai-5201",
+          "removedNos": [
+            "5278"
+          ],
+          "removedCount": 1,
+          "matanSnippet": ". فَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ كَأَنِّي أَنْظُرُ إِلَى بَيَاضِهِ فِي يَدِهِ وَنُقِشَ فِيهِ مُحَم"
+        }
+      ]
+    },
+    "ibnu-majah": {
+      "bookId": "ibnu-majah",
+      "kitabName": "Sunan Ibnu Majah",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 4343,
+      "totalAfter": 4343,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 75,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "ahmad": {
+      "bookId": "ahmad",
+      "kitabName": "Musnad Ahmad",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3,
+      "totalAfter": 3,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 23486,
+      "missingNumberRangesSample": [
+        "1–8951",
+        "8953–17150",
+        "17152–23488"
+      ],
+      "duplicateGroupsSample": []
+    },
+    "malik": {
+      "bookId": "malik",
+      "kitabName": "Muwatta' Malik",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 1858,
+      "totalAfter": 1858,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 11,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "darimi": {
+      "bookId": "darimi",
+      "kitabName": "Sunan Ad-Darimi",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3367,
+      "totalAfter": 3363,
+      "removedExcessCount": 4,
+      "excessRemovedNosSample": [
+        "2590",
+        "1579",
+        "1608",
+        "1956"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 9,
+      "missingNumbersTotal": 4,
+      "missingNumberRangesSample": [
+        "1579",
+        "1608",
+        "1956",
+        "2590"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "227",
+          "keptId": "darimi-227",
+          "removedNos": [
+            "2590"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "مَنْ يُرِدْ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ"
+        },
+        {
+          "keptNo": "1572",
+          "keptId": "darimi-1572",
+          "removedNos": [
+            "1579"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا الْحَكَمُ بْنُ مُوسَى حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ عَنْ سُلَيْمَانَ بْنِ دَاوُدَ الْ"
+        },
+        {
+          "keptNo": "2272",
+          "keptId": "darimi-2272",
+          "removedNos": [
+            "1608"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "جُرْحُ الْعَجْمَاءِ جُبَارٌ وَالْبِئْرُ جُبَارٌ وَالْمَعْدِنُ جُبَارٌ وَفِي الرِّكَازِ الْخُمُسُ"
+        },
+        {
+          "keptNo": "1934",
+          "keptId": "darimi-1934",
+          "removedNos": [
+            "1956"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا خَالِدُ بْنُ مَخْلَدٍ حَدَّثَنَا مَالِكٌ عَنْ وَهْبِ بْنِ كَيْسَانَ عَنْ عُمَرَ بْنِ أَب"
+        }
+      ]
+    },
+    "ibnu-hibban": {
+      "bookId": "ibnu-hibban",
+      "kitabName": "Sahih Ibnu Hibban",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 7488,
+      "totalAfter": 7479,
+      "removedExcessCount": 9,
+      "excessRemovedNosSample": [
+        "3431",
+        "464",
+        "1812",
+        "1048",
+        "2316",
+        "3182",
+        "2689",
+        "4557",
+        "5693"
+      ],
+      "overlappingNosFixedSample": [
+        "297 → 297.2",
+        "297 → 297.3",
+        "1052 → 1052.2",
+        "1130 → 1130.2",
+        "1130 → 1130.3",
+        "1132 → 1132.2",
+        "1132 → 1132.3",
+        "1135 → 1135.2",
+        "1135 → 1135.3",
+        "1136 → 1136.2",
+        "1136 → 1136.3",
+        "1139 → 1139.2",
+        "1139 → 1139.3",
+        "1928 → 1928.2",
+        "2454 → 2454.2",
+        "2473 → 2473.2",
+        "2479 → 2479.2",
+        "2551 → 2551.2",
+        "2555 → 2555.2",
+        "2642 → 2642.2",
+        "2772 → 2772.2",
+        "2772 → 2772.3",
+        "2892 → 2892.2",
+        "3013 → 3013.2",
+        "3136 → 3136.2",
+        "3136 → 3136.3",
+        "3761 → 3761.2",
+        "3781 → 3781.2",
+        "3782 → 3782.2",
+        "3782 → 3782.3"
+      ],
+      "overlappingNosFixedCount": 53,
+      "sameMatanDifferentSanadCount": 121,
+      "missingNumbersTotal": 65,
+      "missingNumberRangesSample": [
+        "102",
+        "116",
+        "256",
+        "300",
+        "464",
+        "500",
+        "697",
+        "757",
+        "1048",
+        "1204",
+        "1354",
+        "1551",
+        "1665",
+        "1671",
+        "1712",
+        "1812",
+        "1817",
+        "1836",
+        "1929",
+        "2015",
+        "2057",
+        "2077",
+        "2110",
+        "2316",
+        "2548",
+        "2689",
+        "2741",
+        "2886",
+        "3182",
+        "3336",
+        "3431",
+        "3640",
+        "3735",
+        "3981",
+        "3988",
+        "4058",
+        "4086",
+        "4099",
+        "4209",
+        "4272"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "325",
+          "keptId": "ibnu-hibban-325",
+          "removedNos": [
+            "3431"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«شهرا عيد لا ينقصان: رمضان وذو الحجة»."
+        },
+        {
+          "keptNo": "458",
+          "keptId": "ibnu-hibban-458",
+          "removedNos": [
+            "464"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«ليس منا من لم يوقر الكبير، ويرحم الصغير، ويأمر بالمعروف، وينه عن المنكر»."
+        },
+        {
+          "keptNo": "836",
+          "keptId": "ibnu-hibban-836",
+          "removedNos": [
+            "1812"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«خير الكلام أربع، لا يضرك بأيهن بدأت: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر»."
+        },
+        {
+          "keptNo": "7243",
+          "keptId": "ibnu-hibban-7243",
+          "removedNos": [
+            "1048"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«تردون غرا محجلين من الوضوء سيما أمتي ليس لأحد غيرها»"
+        },
+        {
+          "keptNo": "1699",
+          "keptId": "ibnu-hibban-1699",
+          "removedNos": [
+            "2316"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«الأرض كلها مسجد إلا الحمام والمقبرة». [3: 29]"
+        },
+        {
+          "keptNo": "2327",
+          "keptId": "ibnu-hibban-2327",
+          "removedNos": [
+            "3182"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«لعن الله قوما اتخذوا قبور أنبيائهم مساجد»."
+        },
+        {
+          "keptNo": "2655",
+          "keptId": "ibnu-hibban-2655",
+          "removedNos": [
+            "2689"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«أن النبي صلى الله عليه وسلم سمى سجدتي السهو: المرغمتين»"
+        },
+        {
+          "keptNo": "4548",
+          "keptId": "ibnu-hibban-4548",
+          "removedNos": [
+            "4557"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«كنا إذا بايعنا رسول الله صلى الله عليه وسلم على السمع والطاعة، يقول لنا:» فيما استطعتم «"
+        },
+        {
+          "keptNo": "5695",
+          "keptId": "ibnu-hibban-5695",
+          "removedNos": [
+            "5693"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«إن أثقل ما وضع في ميزان المؤمن يوم القيامة خلق حسن، وإن الله يبغض الفاحش البذيء» *"
+        }
+      ]
+    },
+    "al-hakim": {
+      "bookId": "al-hakim",
+      "kitabName": "Al-Mustadrak Ala As-Sahihain",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 8776,
+      "totalAfter": 8775,
+      "removedExcessCount": 1,
+      "excessRemovedNosSample": [
+        "4920"
+      ],
+      "overlappingNosFixedSample": [
+        "264 → 264.2",
+        "622 → 622.2",
+        "1260 → 1260.2",
+        "1347 → 1347.2",
+        "1650 → 1650.2",
+        "1974 → 1974.2",
+        "2078 → 2078.2",
+        "2166 → 2166.2",
+        "2191 → 2191.2",
+        "2591 → 2591.2",
+        "3169 → 3169.2",
+        "3874 → 3874.2",
+        "4105 → 4105.2",
+        "4330 → 4330.2",
+        "4338 → 4338.2",
+        "4645 → 4645.2",
+        "4740 → 4740.2",
+        "4830 → 4830.2",
+        "4945 → 4945.2",
+        "5247 → 5247.2",
+        "5796 → 5796.2",
+        "6179 → 6179.2",
+        "7178 → 7178.2",
+        "7178 → 7178.3",
+        "7178 → 7178.4",
+        "7178 → 7178.5",
+        "7207 → 7207.2",
+        "7465 → 7465.2",
+        "7864 → 7864.2",
+        "8163 → 8163.2"
+      ],
+      "overlappingNosFixedCount": 34,
+      "sameMatanDifferentSanadCount": 642,
+      "missingNumbersTotal": 62,
+      "missingNumberRangesSample": [
+        "13",
+        "147",
+        "175",
+        "222",
+        "287",
+        "391–392",
+        "395",
+        "427",
+        "680",
+        "694",
+        "905",
+        "909",
+        "994",
+        "1194",
+        "1316",
+        "1358",
+        "1365",
+        "1442",
+        "1484",
+        "1505",
+        "1544",
+        "1562",
+        "1915",
+        "2173",
+        "2215",
+        "2316",
+        "2385",
+        "2440",
+        "2519",
+        "2567",
+        "2590",
+        "2608",
+        "2642",
+        "2656",
+        "2988",
+        "3381",
+        "3811",
+        "4156",
+        "4787",
+        "4810"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "4919",
+          "keptId": "al-hakim-4919",
+          "removedNos": [
+            "4920"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "حدثنا بذلك أبو عبد الله الأصبهاني، ثنا الحسن بن الجهم، ثنا الحسين بن الفرج، ثنا محمد بن عمر، عن شيوخ"
+        }
+      ]
+    },
+    "ibnu-khuzaimah": {
+      "bookId": "ibnu-khuzaimah",
+      "kitabName": "Sahih Ibnu Khuzaimah",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3051,
+      "totalAfter": 3051,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [
+        "1693 → 1693.2"
+      ],
+      "overlappingNosFixedCount": 1,
+      "sameMatanDifferentSanadCount": 25,
+      "missingNumbersTotal": 29,
+      "missingNumberRangesSample": [
+        "510",
+        "527",
+        "611",
+        "652",
+        "739",
+        "927",
+        "1069",
+        "1183",
+        "1248",
+        "1738",
+        "1791",
+        "1895",
+        "2099",
+        "2107",
+        "2209",
+        "2212",
+        "2228",
+        "2264",
+        "2402",
+        "2476",
+        "2497",
+        "2661",
+        "2685",
+        "2785",
+        "2820",
+        "2861",
+        "2887",
+        "2983",
+        "2991"
+      ],
+      "duplicateGroupsSample": []
+    },
+    "daraquthni": {
+      "bookId": "daraquthni",
+      "kitabName": "Sunan Ad-Daraquthni",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 4832,
+      "totalAfter": 4827,
+      "removedExcessCount": 5,
+      "excessRemovedNosSample": [
+        "1842",
+        "2094",
+        "3383",
+        "4145",
+        "4146"
+      ],
+      "overlappingNosFixedSample": [
+        "142 → 142.2",
+        "148 → 148.2",
+        "216 → 216.2",
+        "470 → 470.2",
+        "491 → 491.2",
+        "651 → 651.2",
+        "700 → 700.2",
+        "1136 → 1136.2",
+        "1498 → 1498.2",
+        "1882 → 1882.2",
+        "2026 → 2026.2",
+        "2689 → 2689.2",
+        "2720 → 2720.2",
+        "2804 → 2804.2",
+        "2957 → 2957.2",
+        "2961 → 2961.2",
+        "2961 → 2961.3",
+        "2961 → 2961.4",
+        "2961 → 2961.5",
+        "3011 → 3011.2",
+        "3120 → 3120.2",
+        "4100 → 4100.2"
+      ],
+      "overlappingNosFixedCount": 22,
+      "sameMatanDifferentSanadCount": 244,
+      "missingNumbersTotal": 31,
+      "missingNumberRangesSample": [
+        "217",
+        "366",
+        "698",
+        "924",
+        "1017",
+        "1371",
+        "1842",
+        "2094",
+        "2207",
+        "2269",
+        "2331",
+        "2625",
+        "2737",
+        "2776",
+        "2910",
+        "2958",
+        "3020",
+        "3383",
+        "3510",
+        "3577",
+        "3666",
+        "3741",
+        "3985",
+        "4119",
+        "4145–4146",
+        "4282",
+        "4343",
+        "4498",
+        "4560",
+        "4771"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "1817",
+          "keptId": "daraquthni-1817",
+          "removedNos": [
+            "1842"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«صلى على جنازة فكبر عليها أربعا , وسلم تسليمة واحدة»"
+        },
+        {
+          "keptNo": "2410",
+          "keptId": "daraquthni-2410",
+          "removedNos": [
+            "2094"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«أمر رسول الله صلى الله عليه وسلم عمرو بن حزم في زكاة الفطر نصف صاع من حنطة , أو صاع من تمر»"
+        },
+        {
+          "keptNo": "3305",
+          "keptId": "daraquthni-3305",
+          "removedNos": [
+            "3383"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«الرجل جبار»."
+        },
+        {
+          "keptNo": "4575",
+          "keptId": "daraquthni-4575",
+          "removedNos": [
+            "4145"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "وعن سفيان , عن ليث , عن طاوس , عن ابن عباس , عن النبي صلى الله عليه وسلم , نحوه"
+        },
+        {
+          "keptNo": "4572",
+          "keptId": "daraquthni-4572",
+          "removedNos": [
+            "4146"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«ليس لقاتل ميراث»"
+        }
+      ]
+    },
+    "baihaqi": {
+      "bookId": "baihaqi",
+      "kitabName": "Sunan Al-Baihaqi Al-Kubra",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3,
+      "totalAfter": 3,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 21298,
+      "missingNumberRangesSample": [
+        "1–2062",
+        "2064–7451",
+        "7453–21300"
+      ],
+      "duplicateGroupsSample": []
+    },
+    "ibnu-abi-syaibah": {
+      "bookId": "ibnu-abi-syaibah",
+      "kitabName": "Mushannaf Ibnu Abi Syaibah",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3,
+      "totalAfter": 3,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 34307,
+      "missingNumberRangesSample": [
+        "1–25319",
+        "25321–29163",
+        "29165–34309"
+      ],
+      "duplicateGroupsSample": []
+    },
+    "syafii": {
+      "bookId": "syafii",
+      "kitabName": "Musnad Asy-Syafi'i",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 1800,
+      "totalAfter": 1792,
+      "removedExcessCount": 8,
+      "excessRemovedNosSample": [
+        "198",
+        "349",
+        "1540",
+        "701",
+        "842",
+        "1779",
+        "1319",
+        "1496"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 24,
+      "missingNumbersTotal": 8,
+      "missingNumberRangesSample": [
+        "198",
+        "349",
+        "701",
+        "842",
+        "1319",
+        "1496",
+        "1540",
+        "1779"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "760",
+          "keptId": "syafii-760",
+          "removedNos": [
+            "198"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«سَافَرَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ مَكَّةَ وَالْمَدِينَةِ آمَنَّا لَا ي"
+        },
+        {
+          "keptNo": "1612",
+          "keptId": "syafii-1612",
+          "removedNos": [
+            "349"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا"
+        },
+        {
+          "keptNo": "709",
+          "keptId": "syafii-709",
+          "removedNos": [
+            "1540",
+            "701"
+          ],
+          "removedCount": 2,
+          "matanSnippet": "أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ و"
+        },
+        {
+          "keptNo": "838",
+          "keptId": "syafii-838",
+          "removedNos": [
+            "842"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا سُفْيَانُ، عَنْ أَيُّوبَ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَ"
+        },
+        {
+          "keptNo": "849",
+          "keptId": "syafii-849",
+          "removedNos": [
+            "1779"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، مِثْلَهُ"
+        },
+        {
+          "keptNo": "907",
+          "keptId": "syafii-907",
+          "removedNos": [
+            "1319"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "«لَا يَخْطُبُ أَحَدُكُمْ عَلَى خِطْبَةِ أَخِيهِ»"
+        },
+        {
+          "keptNo": "1484",
+          "keptId": "syafii-1484",
+          "removedNos": [
+            "1496"
+          ],
+          "removedCount": 1,
+          "matanSnippet": "أَخْبَرَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْه"
+        }
+      ]
+    },
+    "thabrani": {
+      "bookId": "thabrani",
+      "kitabName": "Al-Mu'jam Al-Kabir",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 3,
+      "totalAfter": 3,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 13643,
+      "missingNumberRangesSample": [
+        "1–7751",
+        "7753–10280",
+        "10282–13645"
+      ],
+      "duplicateGroupsSample": []
+    },
+    "zaid": {
+      "bookId": "zaid",
+      "kitabName": "Musnad Al-Imam Zaid",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": true,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 600,
+      "totalAfter": 61,
+      "removedExcessCount": 539,
+      "excessRemovedNosSample": [
+        "6",
+        "11",
+        "16",
+        "21",
+        "26",
+        "31",
+        "36",
+        "41",
+        "7",
+        "12",
+        "17",
+        "22",
+        "27",
+        "32",
+        "37",
+        "42",
+        "8",
+        "13",
+        "18",
+        "23",
+        "28",
+        "33",
+        "38",
+        "43",
+        "9",
+        "14",
+        "19",
+        "24",
+        "29",
+        "34"
+      ],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 531,
+      "missingNumberRangesSample": [
+        "6–44",
+        "49–92",
+        "96–111",
+        "115–135",
+        "139–168",
+        "172–196",
+        "200–239",
+        "243–274",
+        "278–308",
+        "312–344",
+        "348–372",
+        "375–392",
+        "395–409",
+        "412–428",
+        "431–446",
+        "448–462",
+        "465–484",
+        "487–500",
+        "503–519",
+        "522–540",
+        "542–554",
+        "556–568",
+        "571–580",
+        "583–590"
+      ],
+      "duplicateGroupsSample": [
+        {
+          "keptNo": "1",
+          "keptId": "zaid-1",
+          "removedNos": [
+            "6",
+            "11",
+            "16",
+            "21",
+            "26",
+            "31",
+            "36",
+            "41"
+          ],
+          "removedCount": 8,
+          "matanSnippet": "«هَذَا وُضُوئِي وَوُضُوءُ الْأَنْبِيَاءِ مِنْ قَبْلِي، فَمَنْ تَوَضَّأَ هَكَذَا غُفِرَ لَهُ مَا تَقَ"
+        },
+        {
+          "keptNo": "2",
+          "keptId": "zaid-2",
+          "removedNos": [
+            "7",
+            "12",
+            "17",
+            "22",
+            "27",
+            "32",
+            "37",
+            "42"
+          ],
+          "removedCount": 8,
+          "matanSnippet": "«الْمَاءُ طَهُورٌ لَا يُنَجِّسُهُ شَيْءٌ إِلَّا مَا غَلَبَ عَلَى رِيحِهِ أَوْ طَعْمِهِ أَوْ لَوْنِهِ"
+        },
+        {
+          "keptNo": "3",
+          "keptId": "zaid-3",
+          "removedNos": [
+            "8",
+            "13",
+            "18",
+            "23",
+            "28",
+            "33",
+            "38",
+            "43"
+          ],
+          "removedCount": 8,
+          "matanSnippet": "«لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ عِنْدَ كُلِّ صَلَاةٍ وَمَعَ كُلِّ و"
+        },
+        {
+          "keptNo": "4",
+          "keptId": "zaid-4",
+          "removedNos": [
+            "9",
+            "14",
+            "19",
+            "24",
+            "29",
+            "34",
+            "39",
+            "44"
+          ],
+          "removedCount": 8,
+          "matanSnippet": "«يَمْسَحُ الْمُسَافِرُ عَلَى الْخُفَّيْنِ ثَلَاثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ، وَالْمُقِيمُ يَوْمًا "
+        },
+        {
+          "keptNo": "5",
+          "keptId": "zaid-5",
+          "removedNos": [
+            "10",
+            "15",
+            "20",
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "removedCount": 7,
+          "matanSnippet": "«التَّيَمُّمُ ضَرْبَتَانِ: ضَرْبَةٌ لِلْوَجْهِ وَضَرْبَةٌ لِلْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ بِالصَّ"
+        },
+        {
+          "keptNo": "45",
+          "keptId": "zaid-45",
+          "removedNos": [
+            "49",
+            "53",
+            "57",
+            "61",
+            "65",
+            "69",
+            "73",
+            "77",
+            "81",
+            "85",
+            "89"
+          ],
+          "removedCount": 11,
+          "matanSnippet": "«مِفْتَاحُ الصَّلَاةِ الطُّهُورُ، وَتَحْرِيمُهَا التَّكْبِيرُ، وَتَحْلِيلُهَا التَّسْلِيمُ»"
+        },
+        {
+          "keptNo": "46",
+          "keptId": "zaid-46",
+          "removedNos": [
+            "50",
+            "54",
+            "58",
+            "62",
+            "66",
+            "70",
+            "74",
+            "78",
+            "82",
+            "86",
+            "90"
+          ],
+          "removedCount": 11,
+          "matanSnippet": "«لَا صَلَاةَ إِلَّا بِفَاتِحَةِ الْكِتَابِ، وَبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ آيَةٌ مِنْهَا»"
+        },
+        {
+          "keptNo": "47",
+          "keptId": "zaid-47",
+          "removedNos": [
+            "51",
+            "55",
+            "59",
+            "63",
+            "67",
+            "71",
+            "75",
+            "79",
+            "83",
+            "87",
+            "91"
+          ],
+          "removedCount": 11,
+          "matanSnippet": "«صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً»"
+        },
+        {
+          "keptNo": "48",
+          "keptId": "zaid-48",
+          "removedNos": [
+            "52",
+            "56",
+            "60",
+            "64",
+            "68",
+            "72",
+            "76",
+            "80",
+            "84",
+            "88",
+            "92"
+          ],
+          "removedCount": 11,
+          "matanSnippet": "«إِذَا قُمْتَ إِلَى الصَّلَاةِ فَأَسْبِغِ الْوُضُوءَ ثُمَّ اسْتَقْبِلِ الْقِبْلَةَ فَكَبِّرْ وَارْكَ"
+        },
+        {
+          "keptNo": "93",
+          "keptId": "zaid-93",
+          "removedNos": [
+            "96",
+            "99",
+            "102",
+            "105",
+            "108",
+            "111"
+          ],
+          "removedCount": 6,
+          "matanSnippet": "«الْجُمُعَةُ حَقٌّ وَاجِبٌ عَلَى كُلِّ مُسْلِمٍ فِي جَمَاعَةٍ إِلَّا أَرْبَعَةً: عَبْدٌ مَمْلُوكٌ أَ"
+        },
+        {
+          "keptNo": "94",
+          "keptId": "zaid-94",
+          "removedNos": [
+            "97",
+            "100",
+            "103",
+            "106",
+            "109"
+          ],
+          "removedCount": 5,
+          "matanSnippet": "«غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ، وَأَنْ يَمَسَّ مِنْ طِيبٍ إِنْ وَجَدَ»"
+        },
+        {
+          "keptNo": "95",
+          "keptId": "zaid-95",
+          "removedNos": [
+            "98",
+            "101",
+            "104",
+            "107",
+            "110"
+          ],
+          "removedCount": 5,
+          "matanSnippet": "«يُكَبِّرُ الْإِمَامُ فِي الْعِيدَيْنِ سَبْعًا فِي الْأُولَى وَخَمْسًا فِي الثَّانِيَةِ قَبْلَ الْقِ"
+        },
+        {
+          "keptNo": "112",
+          "keptId": "zaid-112",
+          "removedNos": [
+            "115",
+            "118",
+            "121",
+            "124",
+            "127",
+            "130",
+            "133"
+          ],
+          "removedCount": 7,
+          "matanSnippet": "«أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ، وَإِنْ تَكُ سِو"
+        },
+        {
+          "keptNo": "113",
+          "keptId": "zaid-113",
+          "removedNos": [
+            "116",
+            "119",
+            "122",
+            "125",
+            "128",
+            "131",
+            "134"
+          ],
+          "removedCount": 7,
+          "matanSnippet": "«يُكَبَّرُ عَلَى الْجِنَازَةِ أَرْبَعَ تَكْبِيرَاتٍ، يُقْرَأُ فِي الْأُولَى وَيُصَلَّى عَلَى النَّبِ"
+        },
+        {
+          "keptNo": "114",
+          "keptId": "zaid-114",
+          "removedNos": [
+            "117",
+            "120",
+            "123",
+            "126",
+            "129",
+            "132",
+            "135"
+          ],
+          "removedCount": 7,
+          "matanSnippet": "«الْبِسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ، وَكَفِّنُوا فِيهَا مَوْتَ"
+        }
+      ]
+    }
+  },
+  "darjatDaif5": {
+    "al-mauduat-ibn-al-jawzi": {
+      "bookId": "al-mauduat-ibn-al-jawzi",
+      "kitabName": "Al-Maudu'at — Ibn al-Jawzi",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 1850,
+      "totalAfter": 1850,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "al-laali-al-masnuah-al-suyuti": {
+      "bookId": "al-laali-al-masnuah-al-suyuti",
+      "kitabName": "Al-La'ali' al-Masnu'ah fi al-Ahadith al-Maudu'ah — Imam al-Suyuti",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 1850,
+      "totalAfter": 1850,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "silsilah-al-daifah-al-albani": {
+      "bookId": "silsilah-al-daifah-al-albani",
+      "kitabName": "Silsilah al-Ahadith al-Da'ifah wa al-Maudu'ah — Muhammad Nasiruddin al-Albani",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 7057,
+      "totalAfter": 7057,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 40,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "al-fawaid-al-majmuah-al-syawkani": {
+      "bookId": "al-fawaid-al-majmuah-al-syawkani",
+      "kitabName": "Al-Fawa'id al-Majmu'ah fi al-Ahadith al-Maudu'ah — Imam al-Syawkani",
+      "double_check_matan_sanad": "RALAT DIKESAN & DIBAIKI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": true,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 1414,
+      "totalAfter": 1414,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [
+        "1 → 41 (Bab #1)",
+        "2 → 42 (Bab #2)",
+        "3 → 43 (Bab #3)",
+        "4 → 44 (Bab #4)",
+        "5 → 45 (Bab #5)",
+        "6 → 46 (Bab #6)",
+        "7 → 47 (Bab #7)",
+        "8 → 48 (Bab #8)",
+        "9 → 49 (Bab #9)",
+        "10 → 50 (Bab #10)",
+        "11 → 51 (Bab #11)",
+        "12 → 52 (Bab #12)",
+        "13 → 53 (Bab #13)",
+        "14 → 54 (Bab #14)",
+        "15 → 55 (Bab #15)",
+        "16 → 56 (Bab #16)",
+        "17 → 57 (Bab #17)",
+        "18 → 58 (Bab #18)",
+        "19 → 59 (Bab #19)",
+        "20 → 60 (Bab #20)"
+      ],
+      "overlappingNosFixedCount": 1211,
+      "sameMatanDifferentSanadCount": 1,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    },
+    "al-manar-al-munif-ibn-qayyim": {
+      "bookId": "al-manar-al-munif-ibn-qayyim",
+      "kitabName": "Al-Manar al-Munif fi al-Sahih wa al-Da'if — Ibn Qayyim al-Jawziyyah",
+      "double_check_matan_sanad": "LULUS — TIADA DUPLIKASI",
+      "duplicate_matan_sanad_before": false,
+      "duplicate_matan_sanad_after": false,
+      "duplicate_number_before": false,
+      "duplicate_number_after": false,
+      "unique_hadith_numbers": true,
+      "totalBefore": 350,
+      "totalAfter": 350,
+      "removedExcessCount": 0,
+      "excessRemovedNosSample": [],
+      "overlappingNosFixedSample": [],
+      "overlappingNosFixedCount": 0,
+      "sameMatanDifferentSanadCount": 0,
+      "missingNumbersTotal": 0,
+      "missingNumberRangesSample": [],
+      "duplicateGroupsSample": []
+    }
+  }
+}

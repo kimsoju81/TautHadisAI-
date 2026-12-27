@@ -1,0 +1,8 @@
+{
+  "name": "TautHadis 1.0",
+  "description": "Perpustakaan Al-Quran dan Al-Hadis interaktif Imam muktabar bertema pastel hijau lembut bersama direktori Rijal Al-Hadith, rantaian sanad, fatwa, Tauhid, Sirah, carian pintar, indeks topik, dan perbandingan kitab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

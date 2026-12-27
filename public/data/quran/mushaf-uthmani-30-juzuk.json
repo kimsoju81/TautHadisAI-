@@ -1,0 +1,2276 @@
+{
+  "bookId": "mushaf-uthmani-30-juzuk",
+  "title": "Al-Quran Al-Karim Rasm Uthmani 30 Juzuk & 114 Surah (6,236 Ayat)",
+  "titleArab": "الْمُصْحَفُ الشَّرِيفُ بِالرَّسْمِ الْعُثْمَانِيِّ (٣٠ جُزْءًا · ١١٤ سُورَةً)",
+  "author": "Kalamullah (Rasm Uthmani & Terjemahan Bahasa Melayu)",
+  "totalSurahs": 114,
+  "totalAyahs": 6236,
+  "juzuks": [
+    {
+      "juzuk": 1,
+      "namaArab": "الم",
+      "mulaSurah": 1,
+      "mulaAyat": 1,
+      "labelMula": "Al-Fatihah 1:1"
+    },
+    {
+      "juzuk": 2,
+      "namaArab": "سَيَقُولُ",
+      "mulaSurah": 2,
+      "mulaAyat": 142,
+      "labelMula": "Al-Baqarah 2:142"
+    },
+    {
+      "juzuk": 3,
+      "namaArab": "تِلْكَ الرُّسُلُ",
+      "mulaSurah": 2,
+      "mulaAyat": 253,
+      "labelMula": "Al-Baqarah 2:253"
+    },
+    {
+      "juzuk": 4,
+      "namaArab": "لَنْ تَنَالُوا",
+      "mulaSurah": 3,
+      "mulaAyat": 92,
+      "labelMula": "Ali ‘Imran 3:92"
+    },
+    {
+      "juzuk": 5,
+      "namaArab": "وَالْمُحْصَنَاتُ",
+      "mulaSurah": 4,
+      "mulaAyat": 24,
+      "labelMula": "An-Nisa’ 4:24"
+    },
+    {
+      "juzuk": 6,
+      "namaArab": "لَا يُحِبُّ اللَّهُ",
+      "mulaSurah": 4,
+      "mulaAyat": 148,
+      "labelMula": "An-Nisa’ 4:148"
+    },
+    {
+      "juzuk": 7,
+      "namaArab": "وَإِذَا سَمِعُوا",
+      "mulaSurah": 5,
+      "mulaAyat": 82,
+      "labelMula": "Al-Ma’idah 5:82"
+    },
+    {
+      "juzuk": 8,
+      "namaArab": "وَلَوْ أَنَّنَا",
+      "mulaSurah": 6,
+      "mulaAyat": 111,
+      "labelMula": "Al-An’am 6:111"
+    },
+    {
+      "juzuk": 9,
+      "namaArab": "قَالَ الْمَلَأُ",
+      "mulaSurah": 7,
+      "mulaAyat": 88,
+      "labelMula": "Al-A’raf 7:88"
+    },
+    {
+      "juzuk": 10,
+      "namaArab": "وَاعْلَمُوا",
+      "mulaSurah": 8,
+      "mulaAyat": 41,
+      "labelMula": "Al-Anfal 8:41"
+    },
+    {
+      "juzuk": 11,
+      "namaArab": "يَعْتَذِرُونَ",
+      "mulaSurah": 9,
+      "mulaAyat": 93,
+      "labelMula": "At-Taubah 9:93"
+    },
+    {
+      "juzuk": 12,
+      "namaArab": "وَمَا مِنْ دَابَّةٍ",
+      "mulaSurah": 11,
+      "mulaAyat": 6,
+      "labelMula": "Hud 11:6"
+    },
+    {
+      "juzuk": 13,
+      "namaArab": "وَمَا أُبَرِّئُ",
+      "mulaSurah": 12,
+      "mulaAyat": 53,
+      "labelMula": "Yusuf 12:53"
+    },
+    {
+      "juzuk": 14,
+      "namaArab": "رُبَمَا",
+      "mulaSurah": 15,
+      "mulaAyat": 1,
+      "labelMula": "Al-Hijr 15:1"
+    },
+    {
+      "juzuk": 15,
+      "namaArab": "سُبْحَانَ الَّذِي",
+      "mulaSurah": 17,
+      "mulaAyat": 1,
+      "labelMula": "Al-Isra’ 17:1"
+    },
+    {
+      "juzuk": 16,
+      "namaArab": "قَالَ أَلَمْ",
+      "mulaSurah": 18,
+      "mulaAyat": 75,
+      "labelMula": "Al-Kahfi 18:75"
+    },
+    {
+      "juzuk": 17,
+      "namaArab": "اقْتَرَبَ",
+      "mulaSurah": 21,
+      "mulaAyat": 1,
+      "labelMula": "Al-Anbiya’ 21:1"
+    },
+    {
+      "juzuk": 18,
+      "namaArab": "قَدْ أَفْلَحَ",
+      "mulaSurah": 23,
+      "mulaAyat": 1,
+      "labelMula": "Al-Mu’minun 23:1"
+    },
+    {
+      "juzuk": 19,
+      "namaArab": "وَقَالَ الَّذِينَ",
+      "mulaSurah": 25,
+      "mulaAyat": 21,
+      "labelMula": "Al-Furqan 25:21"
+    },
+    {
+      "juzuk": 20,
+      "namaArab": "أَمَّنْ خَلَقَ",
+      "mulaSurah": 27,
+      "mulaAyat": 56,
+      "labelMula": "An-Naml 27:56"
+    },
+    {
+      "juzuk": 21,
+      "namaArab": "اتْلُ مَا أُوحِيَ",
+      "mulaSurah": 29,
+      "mulaAyat": 45,
+      "labelMula": "Al-‘Ankabut 29:45"
+    },
+    {
+      "juzuk": 22,
+      "namaArab": "وَمَنْ يَقْنُتْ",
+      "mulaSurah": 33,
+      "mulaAyat": 31,
+      "labelMula": "Al-Ahzab 33:31"
+    },
+    {
+      "juzuk": 23,
+      "namaArab": "وَمَا لِيَ",
+      "mulaSurah": 36,
+      "mulaAyat": 28,
+      "labelMula": "Yasin 36:28"
+    },
+    {
+      "juzuk": 24,
+      "namaArab": "فَمَنْ أَظْلَمُ",
+      "mulaSurah": 39,
+      "mulaAyat": 32,
+      "labelMula": "Az-Zumar 39:32"
+    },
+    {
+      "juzuk": 25,
+      "namaArab": "إِلَيْهِ يُرَدُّ",
+      "mulaSurah": 41,
+      "mulaAyat": 47,
+      "labelMula": "Fussilat 41:47"
+    },
+    {
+      "juzuk": 26,
+      "namaArab": "حم",
+      "mulaSurah": 46,
+      "mulaAyat": 1,
+      "labelMula": "Al-Ahqaf 46:1"
+    },
+    {
+      "juzuk": 27,
+      "namaArab": "قَالَ فَمَا خَطْبُكُمْ",
+      "mulaSurah": 51,
+      "mulaAyat": 31,
+      "labelMula": "Adz-Dzariyat 51:31"
+    },
+    {
+      "juzuk": 28,
+      "namaArab": "قَدْ سَمِعَ اللَّهُ",
+      "mulaSurah": 58,
+      "mulaAyat": 1,
+      "labelMula": "Al-Mujadalah 58:1"
+    },
+    {
+      "juzuk": 29,
+      "namaArab": "تَبَارَكَ الَّذِي",
+      "mulaSurah": 67,
+      "mulaAyat": 1,
+      "labelMula": "Al-Mulk 67:1"
+    },
+    {
+      "juzuk": 30,
+      "namaArab": "عَمَّ",
+      "mulaSurah": 78,
+      "mulaAyat": 1,
+      "labelMula": "An-Naba’ 78:1"
+    }
+  ],
+  "surahs": [
+    {
+      "number": 1,
+      "nameArab": "الفاتحة",
+      "nameMelayu": "Al-Fatihah",
+      "meaningMelayu": "Pembukaan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 7,
+      "juzukStart": 1,
+      "juzukEnd": 1
+    },
+    {
+      "number": 2,
+      "nameArab": "البقرة",
+      "nameMelayu": "Al-Baqarah",
+      "meaningMelayu": "Lembu Betina",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 286,
+      "juzukStart": 1,
+      "juzukEnd": 3
+    },
+    {
+      "number": 3,
+      "nameArab": "آل عمران",
+      "nameMelayu": "Ali ‘Imran",
+      "meaningMelayu": "Keluarga Imran",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 200,
+      "juzukStart": 3,
+      "juzukEnd": 4
+    },
+    {
+      "number": 4,
+      "nameArab": "النساء",
+      "nameMelayu": "An-Nisa’",
+      "meaningMelayu": "Wanita",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 176,
+      "juzukStart": 4,
+      "juzukEnd": 6
+    },
+    {
+      "number": 5,
+      "nameArab": "المائدة",
+      "nameMelayu": "Al-Ma’idah",
+      "meaningMelayu": "Hidangan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 120,
+      "juzukStart": 6,
+      "juzukEnd": 7
+    },
+    {
+      "number": 6,
+      "nameArab": "الأنعام",
+      "nameMelayu": "Al-An’am",
+      "meaningMelayu": "Binatang Ternak",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 165,
+      "juzukStart": 7,
+      "juzukEnd": 8
+    },
+    {
+      "number": 7,
+      "nameArab": "الأعراف",
+      "nameMelayu": "Al-A’raf",
+      "meaningMelayu": "Tempat Tertinggi",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 206,
+      "juzukStart": 8,
+      "juzukEnd": 9
+    },
+    {
+      "number": 8,
+      "nameArab": "الأنفال",
+      "nameMelayu": "Al-Anfal",
+      "meaningMelayu": "Harta Rampasan Perang",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 75,
+      "juzukStart": 9,
+      "juzukEnd": 10
+    },
+    {
+      "number": 9,
+      "nameArab": "التوبة",
+      "nameMelayu": "At-Taubah",
+      "meaningMelayu": "Pengampunan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 129,
+      "juzukStart": 10,
+      "juzukEnd": 11
+    },
+    {
+      "number": 10,
+      "nameArab": "يونس",
+      "nameMelayu": "Yunus",
+      "meaningMelayu": "Nabi Yunus",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 109,
+      "juzukStart": 11,
+      "juzukEnd": 11
+    },
+    {
+      "number": 11,
+      "nameArab": "هود",
+      "nameMelayu": "Hud",
+      "meaningMelayu": "Nabi Hud",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 123,
+      "juzukStart": 11,
+      "juzukEnd": 12
+    },
+    {
+      "number": 12,
+      "nameArab": "يوسف",
+      "nameMelayu": "Yusuf",
+      "meaningMelayu": "Nabi Yusuf",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 111,
+      "juzukStart": 12,
+      "juzukEnd": 13
+    },
+    {
+      "number": 13,
+      "nameArab": "الرعد",
+      "nameMelayu": "Ar-Ra’d",
+      "meaningMelayu": "Guruh",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 43,
+      "juzukStart": 13,
+      "juzukEnd": 13
+    },
+    {
+      "number": 14,
+      "nameArab": "إبراهيم",
+      "nameMelayu": "Ibrahim",
+      "meaningMelayu": "Nabi Ibrahim",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 52,
+      "juzukStart": 13,
+      "juzukEnd": 13
+    },
+    {
+      "number": 15,
+      "nameArab": "الحجر",
+      "nameMelayu": "Al-Hijr",
+      "meaningMelayu": "Kawasan Berbatu",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 99,
+      "juzukStart": 14,
+      "juzukEnd": 14
+    },
+    {
+      "number": 16,
+      "nameArab": "النحل",
+      "nameMelayu": "An-Nahl",
+      "meaningMelayu": "Lebah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 128,
+      "juzukStart": 14,
+      "juzukEnd": 14
+    },
+    {
+      "number": 17,
+      "nameArab": "الإسراء",
+      "nameMelayu": "Al-Isra’",
+      "meaningMelayu": "Perjalanan Malam",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 111,
+      "juzukStart": 15,
+      "juzukEnd": 15
+    },
+    {
+      "number": 18,
+      "nameArab": "الكهف",
+      "nameMelayu": "Al-Kahfi",
+      "meaningMelayu": "Gua",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 110,
+      "juzukStart": 15,
+      "juzukEnd": 16
+    },
+    {
+      "number": 19,
+      "nameArab": "مريم",
+      "nameMelayu": "Maryam",
+      "meaningMelayu": "Maryam",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 98,
+      "juzukStart": 16,
+      "juzukEnd": 16
+    },
+    {
+      "number": 20,
+      "nameArab": "طه",
+      "nameMelayu": "Taha",
+      "meaningMelayu": "Taha",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 135,
+      "juzukStart": 16,
+      "juzukEnd": 16
+    },
+    {
+      "number": 21,
+      "nameArab": "الأنبياء",
+      "nameMelayu": "Al-Anbiya’",
+      "meaningMelayu": "Para Nabi",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 112,
+      "juzukStart": 17,
+      "juzukEnd": 17
+    },
+    {
+      "number": 22,
+      "nameArab": "الحج",
+      "nameMelayu": "Al-Hajj",
+      "meaningMelayu": "Haji",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 78,
+      "juzukStart": 17,
+      "juzukEnd": 17
+    },
+    {
+      "number": 23,
+      "nameArab": "المؤمنون",
+      "nameMelayu": "Al-Mu’minun",
+      "meaningMelayu": "Orang-Orang Beriman",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 118,
+      "juzukStart": 18,
+      "juzukEnd": 18
+    },
+    {
+      "number": 24,
+      "nameArab": "النور",
+      "nameMelayu": "An-Nur",
+      "meaningMelayu": "Cahaya",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 64,
+      "juzukStart": 18,
+      "juzukEnd": 18
+    },
+    {
+      "number": 25,
+      "nameArab": "الفرقان",
+      "nameMelayu": "Al-Furqan",
+      "meaningMelayu": "Pembeza",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 77,
+      "juzukStart": 18,
+      "juzukEnd": 19
+    },
+    {
+      "number": 26,
+      "nameArab": "الشعراء",
+      "nameMelayu": "Asy-Syu’ara’",
+      "meaningMelayu": "Para Penyair",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 227,
+      "juzukStart": 19,
+      "juzukEnd": 19
+    },
+    {
+      "number": 27,
+      "nameArab": "النمل",
+      "nameMelayu": "An-Naml",
+      "meaningMelayu": "Semut",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 93,
+      "juzukStart": 19,
+      "juzukEnd": 20
+    },
+    {
+      "number": 28,
+      "nameArab": "القصص",
+      "nameMelayu": "Al-Qasas",
+      "meaningMelayu": "Kisah-Kisah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 88,
+      "juzukStart": 20,
+      "juzukEnd": 20
+    },
+    {
+      "number": 29,
+      "nameArab": "العنكبوت",
+      "nameMelayu": "Al-‘Ankabut",
+      "meaningMelayu": "Labah-Labah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 69,
+      "juzukStart": 20,
+      "juzukEnd": 21
+    },
+    {
+      "number": 30,
+      "nameArab": "الروم",
+      "nameMelayu": "Ar-Rum",
+      "meaningMelayu": "Bangsa Rom",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 60,
+      "juzukStart": 21,
+      "juzukEnd": 21
+    },
+    {
+      "number": 31,
+      "nameArab": "لقمان",
+      "nameMelayu": "Luqman",
+      "meaningMelayu": "Luqman",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 34,
+      "juzukStart": 21,
+      "juzukEnd": 21
+    },
+    {
+      "number": 32,
+      "nameArab": "السجدة",
+      "nameMelayu": "As-Sajdah",
+      "meaningMelayu": "Sujud",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 30,
+      "juzukStart": 21,
+      "juzukEnd": 21
+    },
+    {
+      "number": 33,
+      "nameArab": "الأحزاب",
+      "nameMelayu": "Al-Ahzab",
+      "meaningMelayu": "Golongan Bersekutu",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 73,
+      "juzukStart": 21,
+      "juzukEnd": 22
+    },
+    {
+      "number": 34,
+      "nameArab": "سبأ",
+      "nameMelayu": "Saba’",
+      "meaningMelayu": "Kaum Saba’",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 54,
+      "juzukStart": 22,
+      "juzukEnd": 22
+    },
+    {
+      "number": 35,
+      "nameArab": "فاطر",
+      "nameMelayu": "Fatir",
+      "meaningMelayu": "Pencipta",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 45,
+      "juzukStart": 22,
+      "juzukEnd": 22
+    },
+    {
+      "number": 36,
+      "nameArab": "يس",
+      "nameMelayu": "Yasin",
+      "meaningMelayu": "Yasin",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 83,
+      "juzukStart": 22,
+      "juzukEnd": 23
+    },
+    {
+      "number": 37,
+      "nameArab": "الصافات",
+      "nameMelayu": "As-Saffat",
+      "meaningMelayu": "Yang Bersaf-Saf",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 182,
+      "juzukStart": 23,
+      "juzukEnd": 23
+    },
+    {
+      "number": 38,
+      "nameArab": "ص",
+      "nameMelayu": "Sad",
+      "meaningMelayu": "Sad",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 88,
+      "juzukStart": 23,
+      "juzukEnd": 23
+    },
+    {
+      "number": 39,
+      "nameArab": "الزمر",
+      "nameMelayu": "Az-Zumar",
+      "meaningMelayu": "Rombongan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 75,
+      "juzukStart": 23,
+      "juzukEnd": 24
+    },
+    {
+      "number": 40,
+      "nameArab": "غافر",
+      "nameMelayu": "Ghafir",
+      "meaningMelayu": "Yang Mengampuni",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 85,
+      "juzukStart": 24,
+      "juzukEnd": 24
+    },
+    {
+      "number": 41,
+      "nameArab": "فصلت",
+      "nameMelayu": "Fussilat",
+      "meaningMelayu": "Yang Dijelaskan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 54,
+      "juzukStart": 24,
+      "juzukEnd": 25
+    },
+    {
+      "number": 42,
+      "nameArab": "الشورى",
+      "nameMelayu": "Asy-Syura",
+      "meaningMelayu": "Mesyuarat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 53,
+      "juzukStart": 25,
+      "juzukEnd": 25
+    },
+    {
+      "number": 43,
+      "nameArab": "الزخرف",
+      "nameMelayu": "Az-Zukhruf",
+      "meaningMelayu": "Perhiasan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 89,
+      "juzukStart": 25,
+      "juzukEnd": 25
+    },
+    {
+      "number": 44,
+      "nameArab": "الدخان",
+      "nameMelayu": "Ad-Dukhan",
+      "meaningMelayu": "Kabut Asap",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 59,
+      "juzukStart": 25,
+      "juzukEnd": 25
+    },
+    {
+      "number": 45,
+      "nameArab": "الجاثية",
+      "nameMelayu": "Al-Jatsiyah",
+      "meaningMelayu": "Yang Berlutut",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 37,
+      "juzukStart": 25,
+      "juzukEnd": 25
+    },
+    {
+      "number": 46,
+      "nameArab": "الأحقاف",
+      "nameMelayu": "Al-Ahqaf",
+      "meaningMelayu": "Bukit-Bukit Pasir",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 35,
+      "juzukStart": 26,
+      "juzukEnd": 26
+    },
+    {
+      "number": 47,
+      "nameArab": "محمد",
+      "nameMelayu": "Muhammad",
+      "meaningMelayu": "Nabi Muhammad",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 38,
+      "juzukStart": 26,
+      "juzukEnd": 26
+    },
+    {
+      "number": 48,
+      "nameArab": "الفتح",
+      "nameMelayu": "Al-Fath",
+      "meaningMelayu": "Kemenangan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 29,
+      "juzukStart": 26,
+      "juzukEnd": 26
+    },
+    {
+      "number": 49,
+      "nameArab": "الحجرات",
+      "nameMelayu": "Al-Hujurat",
+      "meaningMelayu": "Bilik-Bilik",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 18,
+      "juzukStart": 26,
+      "juzukEnd": 26
+    },
+    {
+      "number": 50,
+      "nameArab": "ق",
+      "nameMelayu": "Qaf",
+      "meaningMelayu": "Qaf",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 45,
+      "juzukStart": 26,
+      "juzukEnd": 26
+    },
+    {
+      "number": 51,
+      "nameArab": "الذاريات",
+      "nameMelayu": "Adz-Dzariyat",
+      "meaningMelayu": "Angin Yang Menerbangkan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 60,
+      "juzukStart": 26,
+      "juzukEnd": 27
+    },
+    {
+      "number": 52,
+      "nameArab": "الطور",
+      "nameMelayu": "At-Tur",
+      "meaningMelayu": "Bukit Tursina",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 49,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 53,
+      "nameArab": "النجم",
+      "nameMelayu": "An-Najm",
+      "meaningMelayu": "Bintang",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 62,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 54,
+      "nameArab": "القمر",
+      "nameMelayu": "Al-Qamar",
+      "meaningMelayu": "Bulan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 55,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 55,
+      "nameArab": "الرحمن",
+      "nameMelayu": "Ar-Rahman",
+      "meaningMelayu": "Yang Maha Pemurah",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 78,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 56,
+      "nameArab": "الواقعة",
+      "nameMelayu": "Al-Waqi’ah",
+      "meaningMelayu": "Hari Kiamat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 96,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 57,
+      "nameArab": "الحديد",
+      "nameMelayu": "Al-Hadid",
+      "meaningMelayu": "Besi",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 29,
+      "juzukStart": 27,
+      "juzukEnd": 27
+    },
+    {
+      "number": 58,
+      "nameArab": "المجادلة",
+      "nameMelayu": "Al-Mujadalah",
+      "meaningMelayu": "Wanita Yang Mengadu",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 22,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 59,
+      "nameArab": "الحشر",
+      "nameMelayu": "Al-Hasyr",
+      "meaningMelayu": "Pengusiran",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 24,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 60,
+      "nameArab": "الممتحنة",
+      "nameMelayu": "Al-Mumtahanah",
+      "meaningMelayu": "Wanita Yang Diuji",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 13,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 61,
+      "nameArab": "الصف",
+      "nameMelayu": "As-Saff",
+      "meaningMelayu": "Barisan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 14,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 62,
+      "nameArab": "الجمعة",
+      "nameMelayu": "Al-Jumu’ah",
+      "meaningMelayu": "Hari Jumaat",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 11,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 63,
+      "nameArab": "المنافقون",
+      "nameMelayu": "Al-Munafiqun",
+      "meaningMelayu": "Orang-Orang Munafik",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 11,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 64,
+      "nameArab": "التغابن",
+      "nameMelayu": "At-Taghabun",
+      "meaningMelayu": "Hari Dinampakkan Kesalahan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 18,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 65,
+      "nameArab": "الطلاق",
+      "nameMelayu": "At-Talaq",
+      "meaningMelayu": "Talak",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 12,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 66,
+      "nameArab": "التحريم",
+      "nameMelayu": "At-Tahrim",
+      "meaningMelayu": "Pengharaman",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 12,
+      "juzukStart": 28,
+      "juzukEnd": 28
+    },
+    {
+      "number": 67,
+      "nameArab": "الملك",
+      "nameMelayu": "Al-Mulk",
+      "meaningMelayu": "Kerajaan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 30,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 68,
+      "nameArab": "القلم",
+      "nameMelayu": "Al-Qalam",
+      "meaningMelayu": "Pena",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 52,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 69,
+      "nameArab": "الحاقة",
+      "nameMelayu": "Al-Haqqah",
+      "meaningMelayu": "Hari Kiamat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 52,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 70,
+      "nameArab": "المعارج",
+      "nameMelayu": "Al-Ma’arij",
+      "meaningMelayu": "Tempat-Tempat Naik",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 44,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 71,
+      "nameArab": "نوح",
+      "nameMelayu": "Nuh",
+      "meaningMelayu": "Nabi Nuh",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 28,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 72,
+      "nameArab": "الجن",
+      "nameMelayu": "Al-Jin",
+      "meaningMelayu": "Jin",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 28,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 73,
+      "nameArab": "المزمل",
+      "nameMelayu": "Al-Muzzammil",
+      "meaningMelayu": "Yang Berselimut",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 20,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 74,
+      "nameArab": "المدثر",
+      "nameMelayu": "Al-Muddatstsir",
+      "meaningMelayu": "Yang Berkemul",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 56,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 75,
+      "nameArab": "القيامة",
+      "nameMelayu": "Al-Qiyamah",
+      "meaningMelayu": "Hari Kiamat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 40,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 76,
+      "nameArab": "الإنسان",
+      "nameMelayu": "Al-Insan",
+      "meaningMelayu": "Manusia",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 31,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 77,
+      "nameArab": "المرسلات",
+      "nameMelayu": "Al-Mursalat",
+      "meaningMelayu": "Malaikat Yang Diutus",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 50,
+      "juzukStart": 29,
+      "juzukEnd": 29
+    },
+    {
+      "number": 78,
+      "nameArab": "النبأ",
+      "nameMelayu": "An-Naba’",
+      "meaningMelayu": "Berita Besar",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 40,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 79,
+      "nameArab": "النازعات",
+      "nameMelayu": "An-Nazi’at",
+      "meaningMelayu": "Malaikat Yang Mencabut",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 46,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 80,
+      "nameArab": "عبس",
+      "nameMelayu": "‘Abasa",
+      "meaningMelayu": "Bermasam Muka",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 42,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 81,
+      "nameArab": "التكوير",
+      "nameMelayu": "At-Takwir",
+      "meaningMelayu": "Menggulung",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 29,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 82,
+      "nameArab": "الانفطار",
+      "nameMelayu": "Al-Infitar",
+      "meaningMelayu": "Terbelah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 19,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 83,
+      "nameArab": "المطففين",
+      "nameMelayu": "Al-Mutaffifin",
+      "meaningMelayu": "Orang Yang Curang",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 36,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 84,
+      "nameArab": "الانشقاق",
+      "nameMelayu": "Al-Insyiqaq",
+      "meaningMelayu": "Terbelah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 25,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 85,
+      "nameArab": "البروج",
+      "nameMelayu": "Al-Buruj",
+      "meaningMelayu": "Gugusan Bintang",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 22,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 86,
+      "nameArab": "الطارق",
+      "nameMelayu": "At-Tariq",
+      "meaningMelayu": "Yang Datang Malam",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 17,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 87,
+      "nameArab": "الأعلى",
+      "nameMelayu": "Al-A’la",
+      "meaningMelayu": "Yang Paling Tinggi",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 19,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 88,
+      "nameArab": "الغاشية",
+      "nameMelayu": "Al-Ghasyiyah",
+      "meaningMelayu": "Hari Pembalasan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 26,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 89,
+      "nameArab": "الفجر",
+      "nameMelayu": "Al-Fajr",
+      "meaningMelayu": "Fajar",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 30,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 90,
+      "nameArab": "البلد",
+      "nameMelayu": "Al-Balad",
+      "meaningMelayu": "Negeri",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 20,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 91,
+      "nameArab": "الشمس",
+      "nameMelayu": "Asy-Syams",
+      "meaningMelayu": "Matahari",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 15,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 92,
+      "nameArab": "الليل",
+      "nameMelayu": "Al-Lail",
+      "meaningMelayu": "Malam",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 21,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 93,
+      "nameArab": "الضحى",
+      "nameMelayu": "Ad-Duha",
+      "meaningMelayu": "Waktu Dhuha",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 11,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 94,
+      "nameArab": "الشرح",
+      "nameMelayu": "Asy-Syarh",
+      "meaningMelayu": "Kelapangan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 8,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 95,
+      "nameArab": "التين",
+      "nameMelayu": "At-Tin",
+      "meaningMelayu": "Buah Tin",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 8,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 96,
+      "nameArab": "العلق",
+      "nameMelayu": "Al-‘Alaq",
+      "meaningMelayu": "Segumpal Darah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 19,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 97,
+      "nameArab": "القدر",
+      "nameMelayu": "Al-Qadr",
+      "meaningMelayu": "Kemuliaan",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 5,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 98,
+      "nameArab": "البينة",
+      "nameMelayu": "Al-Bayyinah",
+      "meaningMelayu": "Bukti Nyata",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 8,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 99,
+      "nameArab": "الزلزلة",
+      "nameMelayu": "Az-Zalzalah",
+      "meaningMelayu": "Gegaran",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 8,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 100,
+      "nameArab": "العاديات",
+      "nameMelayu": "Al-‘Adiyat",
+      "meaningMelayu": "Kuda Perang",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 11,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 101,
+      "nameArab": "القارعة",
+      "nameMelayu": "Al-Qari’ah",
+      "meaningMelayu": "Hari Kiamat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 11,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 102,
+      "nameArab": "التكاثر",
+      "nameMelayu": "At-Takatsur",
+      "meaningMelayu": "Bermegah-Megah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 8,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 103,
+      "nameArab": "العصر",
+      "nameMelayu": "Al-‘Asr",
+      "meaningMelayu": "Masa",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 3,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 104,
+      "nameArab": "الهمزة",
+      "nameMelayu": "Al-Humazah",
+      "meaningMelayu": "Pengumpat",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 9,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 105,
+      "nameArab": "الفيل",
+      "nameMelayu": "Al-Fil",
+      "meaningMelayu": "Gajah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 5,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 106,
+      "nameArab": "قريش",
+      "nameMelayu": "Quraisy",
+      "meaningMelayu": "Kaum Quraisy",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 4,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 107,
+      "nameArab": "الماعون",
+      "nameMelayu": "Al-Ma’un",
+      "meaningMelayu": "Barangan Berguna",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 7,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 108,
+      "nameArab": "الكوثر",
+      "nameMelayu": "Al-Kautsar",
+      "meaningMelayu": "Nikmat Melimpah",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 3,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 109,
+      "nameArab": "الكافرون",
+      "nameMelayu": "Al-Kafirun",
+      "meaningMelayu": "Orang-Orang Kafir",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 6,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 110,
+      "nameArab": "النصر",
+      "nameMelayu": "An-Nasr",
+      "meaningMelayu": "Pertolongan",
+      "revelationType": "Madaniyyah",
+      "ayahCount": 3,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 111,
+      "nameArab": "المسد",
+      "nameMelayu": "Al-Masad",
+      "meaningMelayu": "Tali Sabut",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 5,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 112,
+      "nameArab": "الإخلاص",
+      "nameMelayu": "Al-Ikhlas",
+      "meaningMelayu": "Keikhlasan Tauhid",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 4,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 113,
+      "nameArab": "الفلق",
+      "nameMelayu": "Al-Falaq",
+      "meaningMelayu": "Waktu Subuh",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 5,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    },
+    {
+      "number": 114,
+      "nameArab": "الناس",
+      "nameMelayu": "An-Nas",
+      "meaningMelayu": "Manusia",
+      "revelationType": "Makkiyyah",
+      "ayahCount": 6,
+      "juzukStart": 30,
+      "juzukEnd": 30
+    }
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "noAsal": "Surah 1: Al-Fatihah (7 Ayat)",
+      "bab": "Juzuk 1 · Makkiyyah",
+      "matanArab": "سُورَةُ الفاتحة (7 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Fatihah (\"Pembukaan\") — Makkiyyah, 7 ayat (Juzuk 1–1).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 2,
+      "noAsal": "Surah 2: Al-Baqarah (286 Ayat)",
+      "bab": "Juzuk 1–3 · Madaniyyah",
+      "matanArab": "سُورَةُ البقرة (286 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Baqarah (\"Lembu Betina\") — Madaniyyah, 286 ayat (Juzuk 1–3).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 3,
+      "noAsal": "Surah 3: Ali ‘Imran (200 Ayat)",
+      "bab": "Juzuk 3–4 · Madaniyyah",
+      "matanArab": "سُورَةُ آل عمران (200 آيَةً)",
+      "terjemahanMelayu": "Surah Ali ‘Imran (\"Keluarga Imran\") — Madaniyyah, 200 ayat (Juzuk 3–4).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 4,
+      "noAsal": "Surah 4: An-Nisa’ (176 Ayat)",
+      "bab": "Juzuk 4–6 · Madaniyyah",
+      "matanArab": "سُورَةُ النساء (176 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nisa’ (\"Wanita\") — Madaniyyah, 176 ayat (Juzuk 4–6).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 5,
+      "noAsal": "Surah 5: Al-Ma’idah (120 Ayat)",
+      "bab": "Juzuk 6–7 · Madaniyyah",
+      "matanArab": "سُورَةُ المائدة (120 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ma’idah (\"Hidangan\") — Madaniyyah, 120 ayat (Juzuk 6–7).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 6,
+      "noAsal": "Surah 6: Al-An’am (165 Ayat)",
+      "bab": "Juzuk 7–8 · Makkiyyah",
+      "matanArab": "سُورَةُ الأنعام (165 آيَةً)",
+      "terjemahanMelayu": "Surah Al-An’am (\"Binatang Ternak\") — Makkiyyah, 165 ayat (Juzuk 7–8).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 7,
+      "noAsal": "Surah 7: Al-A’raf (206 Ayat)",
+      "bab": "Juzuk 8–9 · Makkiyyah",
+      "matanArab": "سُورَةُ الأعراف (206 آيَةً)",
+      "terjemahanMelayu": "Surah Al-A’raf (\"Tempat Tertinggi\") — Makkiyyah, 206 ayat (Juzuk 8–9).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 8,
+      "noAsal": "Surah 8: Al-Anfal (75 Ayat)",
+      "bab": "Juzuk 9–10 · Madaniyyah",
+      "matanArab": "سُورَةُ الأنفال (75 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Anfal (\"Harta Rampasan Perang\") — Madaniyyah, 75 ayat (Juzuk 9–10).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 9,
+      "noAsal": "Surah 9: At-Taubah (129 Ayat)",
+      "bab": "Juzuk 10–11 · Madaniyyah",
+      "matanArab": "سُورَةُ التوبة (129 آيَةً)",
+      "terjemahanMelayu": "Surah At-Taubah (\"Pengampunan\") — Madaniyyah, 129 ayat (Juzuk 10–11).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 10,
+      "noAsal": "Surah 10: Yunus (109 Ayat)",
+      "bab": "Juzuk 11 · Makkiyyah",
+      "matanArab": "سُورَةُ يونس (109 آيَةً)",
+      "terjemahanMelayu": "Surah Yunus (\"Nabi Yunus\") — Makkiyyah, 109 ayat (Juzuk 11–11).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 11,
+      "noAsal": "Surah 11: Hud (123 Ayat)",
+      "bab": "Juzuk 11–12 · Makkiyyah",
+      "matanArab": "سُورَةُ هود (123 آيَةً)",
+      "terjemahanMelayu": "Surah Hud (\"Nabi Hud\") — Makkiyyah, 123 ayat (Juzuk 11–12).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 12,
+      "noAsal": "Surah 12: Yusuf (111 Ayat)",
+      "bab": "Juzuk 12–13 · Makkiyyah",
+      "matanArab": "سُورَةُ يوسف (111 آيَةً)",
+      "terjemahanMelayu": "Surah Yusuf (\"Nabi Yusuf\") — Makkiyyah, 111 ayat (Juzuk 12–13).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 13,
+      "noAsal": "Surah 13: Ar-Ra’d (43 Ayat)",
+      "bab": "Juzuk 13 · Madaniyyah",
+      "matanArab": "سُورَةُ الرعد (43 آيَةً)",
+      "terjemahanMelayu": "Surah Ar-Ra’d (\"Guruh\") — Madaniyyah, 43 ayat (Juzuk 13–13).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 14,
+      "noAsal": "Surah 14: Ibrahim (52 Ayat)",
+      "bab": "Juzuk 13 · Makkiyyah",
+      "matanArab": "سُورَةُ إبراهيم (52 آيَةً)",
+      "terjemahanMelayu": "Surah Ibrahim (\"Nabi Ibrahim\") — Makkiyyah, 52 ayat (Juzuk 13–13).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 15,
+      "noAsal": "Surah 15: Al-Hijr (99 Ayat)",
+      "bab": "Juzuk 14 · Makkiyyah",
+      "matanArab": "سُورَةُ الحجر (99 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Hijr (\"Kawasan Berbatu\") — Makkiyyah, 99 ayat (Juzuk 14–14).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 16,
+      "noAsal": "Surah 16: An-Nahl (128 Ayat)",
+      "bab": "Juzuk 14 · Makkiyyah",
+      "matanArab": "سُورَةُ النحل (128 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nahl (\"Lebah\") — Makkiyyah, 128 ayat (Juzuk 14–14).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 17,
+      "noAsal": "Surah 17: Al-Isra’ (111 Ayat)",
+      "bab": "Juzuk 15 · Makkiyyah",
+      "matanArab": "سُورَةُ الإسراء (111 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Isra’ (\"Perjalanan Malam\") — Makkiyyah, 111 ayat (Juzuk 15–15).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 18,
+      "noAsal": "Surah 18: Al-Kahfi (110 Ayat)",
+      "bab": "Juzuk 15–16 · Makkiyyah",
+      "matanArab": "سُورَةُ الكهف (110 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Kahfi (\"Gua\") — Makkiyyah, 110 ayat (Juzuk 15–16).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 19,
+      "noAsal": "Surah 19: Maryam (98 Ayat)",
+      "bab": "Juzuk 16 · Makkiyyah",
+      "matanArab": "سُورَةُ مريم (98 آيَةً)",
+      "terjemahanMelayu": "Surah Maryam (\"Maryam\") — Makkiyyah, 98 ayat (Juzuk 16–16).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 20,
+      "noAsal": "Surah 20: Taha (135 Ayat)",
+      "bab": "Juzuk 16 · Makkiyyah",
+      "matanArab": "سُورَةُ طه (135 آيَةً)",
+      "terjemahanMelayu": "Surah Taha (\"Taha\") — Makkiyyah, 135 ayat (Juzuk 16–16).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 21,
+      "noAsal": "Surah 21: Al-Anbiya’ (112 Ayat)",
+      "bab": "Juzuk 17 · Makkiyyah",
+      "matanArab": "سُورَةُ الأنبياء (112 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Anbiya’ (\"Para Nabi\") — Makkiyyah, 112 ayat (Juzuk 17–17).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 22,
+      "noAsal": "Surah 22: Al-Hajj (78 Ayat)",
+      "bab": "Juzuk 17 · Madaniyyah",
+      "matanArab": "سُورَةُ الحج (78 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Hajj (\"Haji\") — Madaniyyah, 78 ayat (Juzuk 17–17).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 23,
+      "noAsal": "Surah 23: Al-Mu’minun (118 Ayat)",
+      "bab": "Juzuk 18 · Makkiyyah",
+      "matanArab": "سُورَةُ المؤمنون (118 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mu’minun (\"Orang-Orang Beriman\") — Makkiyyah, 118 ayat (Juzuk 18–18).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 24,
+      "noAsal": "Surah 24: An-Nur (64 Ayat)",
+      "bab": "Juzuk 18 · Madaniyyah",
+      "matanArab": "سُورَةُ النور (64 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nur (\"Cahaya\") — Madaniyyah, 64 ayat (Juzuk 18–18).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 25,
+      "noAsal": "Surah 25: Al-Furqan (77 Ayat)",
+      "bab": "Juzuk 18–19 · Makkiyyah",
+      "matanArab": "سُورَةُ الفرقان (77 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Furqan (\"Pembeza\") — Makkiyyah, 77 ayat (Juzuk 18–19).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 26,
+      "noAsal": "Surah 26: Asy-Syu’ara’ (227 Ayat)",
+      "bab": "Juzuk 19 · Makkiyyah",
+      "matanArab": "سُورَةُ الشعراء (227 آيَةً)",
+      "terjemahanMelayu": "Surah Asy-Syu’ara’ (\"Para Penyair\") — Makkiyyah, 227 ayat (Juzuk 19–19).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 27,
+      "noAsal": "Surah 27: An-Naml (93 Ayat)",
+      "bab": "Juzuk 19–20 · Makkiyyah",
+      "matanArab": "سُورَةُ النمل (93 آيَةً)",
+      "terjemahanMelayu": "Surah An-Naml (\"Semut\") — Makkiyyah, 93 ayat (Juzuk 19–20).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 28,
+      "noAsal": "Surah 28: Al-Qasas (88 Ayat)",
+      "bab": "Juzuk 20 · Makkiyyah",
+      "matanArab": "سُورَةُ القصص (88 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qasas (\"Kisah-Kisah\") — Makkiyyah, 88 ayat (Juzuk 20–20).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 29,
+      "noAsal": "Surah 29: Al-‘Ankabut (69 Ayat)",
+      "bab": "Juzuk 20–21 · Makkiyyah",
+      "matanArab": "سُورَةُ العنكبوت (69 آيَةً)",
+      "terjemahanMelayu": "Surah Al-‘Ankabut (\"Labah-Labah\") — Makkiyyah, 69 ayat (Juzuk 20–21).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 30,
+      "noAsal": "Surah 30: Ar-Rum (60 Ayat)",
+      "bab": "Juzuk 21 · Makkiyyah",
+      "matanArab": "سُورَةُ الروم (60 آيَةً)",
+      "terjemahanMelayu": "Surah Ar-Rum (\"Bangsa Rom\") — Makkiyyah, 60 ayat (Juzuk 21–21).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 31,
+      "noAsal": "Surah 31: Luqman (34 Ayat)",
+      "bab": "Juzuk 21 · Makkiyyah",
+      "matanArab": "سُورَةُ لقمان (34 آيَةً)",
+      "terjemahanMelayu": "Surah Luqman (\"Luqman\") — Makkiyyah, 34 ayat (Juzuk 21–21).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 32,
+      "noAsal": "Surah 32: As-Sajdah (30 Ayat)",
+      "bab": "Juzuk 21 · Makkiyyah",
+      "matanArab": "سُورَةُ السجدة (30 آيَةً)",
+      "terjemahanMelayu": "Surah As-Sajdah (\"Sujud\") — Makkiyyah, 30 ayat (Juzuk 21–21).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 33,
+      "noAsal": "Surah 33: Al-Ahzab (73 Ayat)",
+      "bab": "Juzuk 21–22 · Madaniyyah",
+      "matanArab": "سُورَةُ الأحزاب (73 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ahzab (\"Golongan Bersekutu\") — Madaniyyah, 73 ayat (Juzuk 21–22).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 34,
+      "noAsal": "Surah 34: Saba’ (54 Ayat)",
+      "bab": "Juzuk 22 · Makkiyyah",
+      "matanArab": "سُورَةُ سبأ (54 آيَةً)",
+      "terjemahanMelayu": "Surah Saba’ (\"Kaum Saba’\") — Makkiyyah, 54 ayat (Juzuk 22–22).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 35,
+      "noAsal": "Surah 35: Fatir (45 Ayat)",
+      "bab": "Juzuk 22 · Makkiyyah",
+      "matanArab": "سُورَةُ فاطر (45 آيَةً)",
+      "terjemahanMelayu": "Surah Fatir (\"Pencipta\") — Makkiyyah, 45 ayat (Juzuk 22–22).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 36,
+      "noAsal": "Surah 36: Yasin (83 Ayat)",
+      "bab": "Juzuk 22–23 · Makkiyyah",
+      "matanArab": "سُورَةُ يس (83 آيَةً)",
+      "terjemahanMelayu": "Surah Yasin (\"Yasin\") — Makkiyyah, 83 ayat (Juzuk 22–23).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 37,
+      "noAsal": "Surah 37: As-Saffat (182 Ayat)",
+      "bab": "Juzuk 23 · Makkiyyah",
+      "matanArab": "سُورَةُ الصافات (182 آيَةً)",
+      "terjemahanMelayu": "Surah As-Saffat (\"Yang Bersaf-Saf\") — Makkiyyah, 182 ayat (Juzuk 23–23).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 38,
+      "noAsal": "Surah 38: Sad (88 Ayat)",
+      "bab": "Juzuk 23 · Makkiyyah",
+      "matanArab": "سُورَةُ ص (88 آيَةً)",
+      "terjemahanMelayu": "Surah Sad (\"Sad\") — Makkiyyah, 88 ayat (Juzuk 23–23).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 39,
+      "noAsal": "Surah 39: Az-Zumar (75 Ayat)",
+      "bab": "Juzuk 23–24 · Makkiyyah",
+      "matanArab": "سُورَةُ الزمر (75 آيَةً)",
+      "terjemahanMelayu": "Surah Az-Zumar (\"Rombongan\") — Makkiyyah, 75 ayat (Juzuk 23–24).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 40,
+      "noAsal": "Surah 40: Ghafir (85 Ayat)",
+      "bab": "Juzuk 24 · Makkiyyah",
+      "matanArab": "سُورَةُ غافر (85 آيَةً)",
+      "terjemahanMelayu": "Surah Ghafir (\"Yang Mengampuni\") — Makkiyyah, 85 ayat (Juzuk 24–24).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 41,
+      "noAsal": "Surah 41: Fussilat (54 Ayat)",
+      "bab": "Juzuk 24–25 · Makkiyyah",
+      "matanArab": "سُورَةُ فصلت (54 آيَةً)",
+      "terjemahanMelayu": "Surah Fussilat (\"Yang Dijelaskan\") — Makkiyyah, 54 ayat (Juzuk 24–25).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 42,
+      "noAsal": "Surah 42: Asy-Syura (53 Ayat)",
+      "bab": "Juzuk 25 · Makkiyyah",
+      "matanArab": "سُورَةُ الشورى (53 آيَةً)",
+      "terjemahanMelayu": "Surah Asy-Syura (\"Mesyuarat\") — Makkiyyah, 53 ayat (Juzuk 25–25).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 43,
+      "noAsal": "Surah 43: Az-Zukhruf (89 Ayat)",
+      "bab": "Juzuk 25 · Makkiyyah",
+      "matanArab": "سُورَةُ الزخرف (89 آيَةً)",
+      "terjemahanMelayu": "Surah Az-Zukhruf (\"Perhiasan\") — Makkiyyah, 89 ayat (Juzuk 25–25).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 44,
+      "noAsal": "Surah 44: Ad-Dukhan (59 Ayat)",
+      "bab": "Juzuk 25 · Makkiyyah",
+      "matanArab": "سُورَةُ الدخان (59 آيَةً)",
+      "terjemahanMelayu": "Surah Ad-Dukhan (\"Kabut Asap\") — Makkiyyah, 59 ayat (Juzuk 25–25).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 45,
+      "noAsal": "Surah 45: Al-Jatsiyah (37 Ayat)",
+      "bab": "Juzuk 25 · Makkiyyah",
+      "matanArab": "سُورَةُ الجاثية (37 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Jatsiyah (\"Yang Berlutut\") — Makkiyyah, 37 ayat (Juzuk 25–25).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 46,
+      "noAsal": "Surah 46: Al-Ahqaf (35 Ayat)",
+      "bab": "Juzuk 26 · Makkiyyah",
+      "matanArab": "سُورَةُ الأحقاف (35 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ahqaf (\"Bukit-Bukit Pasir\") — Makkiyyah, 35 ayat (Juzuk 26–26).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 47,
+      "noAsal": "Surah 47: Muhammad (38 Ayat)",
+      "bab": "Juzuk 26 · Madaniyyah",
+      "matanArab": "سُورَةُ محمد (38 آيَةً)",
+      "terjemahanMelayu": "Surah Muhammad (\"Nabi Muhammad\") — Madaniyyah, 38 ayat (Juzuk 26–26).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 48,
+      "noAsal": "Surah 48: Al-Fath (29 Ayat)",
+      "bab": "Juzuk 26 · Madaniyyah",
+      "matanArab": "سُورَةُ الفتح (29 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Fath (\"Kemenangan\") — Madaniyyah, 29 ayat (Juzuk 26–26).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 49,
+      "noAsal": "Surah 49: Al-Hujurat (18 Ayat)",
+      "bab": "Juzuk 26 · Madaniyyah",
+      "matanArab": "سُورَةُ الحجرات (18 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Hujurat (\"Bilik-Bilik\") — Madaniyyah, 18 ayat (Juzuk 26–26).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 50,
+      "noAsal": "Surah 50: Qaf (45 Ayat)",
+      "bab": "Juzuk 26 · Makkiyyah",
+      "matanArab": "سُورَةُ ق (45 آيَةً)",
+      "terjemahanMelayu": "Surah Qaf (\"Qaf\") — Makkiyyah, 45 ayat (Juzuk 26–26).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 51,
+      "noAsal": "Surah 51: Adz-Dzariyat (60 Ayat)",
+      "bab": "Juzuk 26–27 · Makkiyyah",
+      "matanArab": "سُورَةُ الذاريات (60 آيَةً)",
+      "terjemahanMelayu": "Surah Adz-Dzariyat (\"Angin Yang Menerbangkan\") — Makkiyyah, 60 ayat (Juzuk 26–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 52,
+      "noAsal": "Surah 52: At-Tur (49 Ayat)",
+      "bab": "Juzuk 27 · Makkiyyah",
+      "matanArab": "سُورَةُ الطور (49 آيَةً)",
+      "terjemahanMelayu": "Surah At-Tur (\"Bukit Tursina\") — Makkiyyah, 49 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 53,
+      "noAsal": "Surah 53: An-Najm (62 Ayat)",
+      "bab": "Juzuk 27 · Makkiyyah",
+      "matanArab": "سُورَةُ النجم (62 آيَةً)",
+      "terjemahanMelayu": "Surah An-Najm (\"Bintang\") — Makkiyyah, 62 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 54,
+      "noAsal": "Surah 54: Al-Qamar (55 Ayat)",
+      "bab": "Juzuk 27 · Makkiyyah",
+      "matanArab": "سُورَةُ القمر (55 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qamar (\"Bulan\") — Makkiyyah, 55 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 55,
+      "noAsal": "Surah 55: Ar-Rahman (78 Ayat)",
+      "bab": "Juzuk 27 · Madaniyyah",
+      "matanArab": "سُورَةُ الرحمن (78 آيَةً)",
+      "terjemahanMelayu": "Surah Ar-Rahman (\"Yang Maha Pemurah\") — Madaniyyah, 78 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 56,
+      "noAsal": "Surah 56: Al-Waqi’ah (96 Ayat)",
+      "bab": "Juzuk 27 · Makkiyyah",
+      "matanArab": "سُورَةُ الواقعة (96 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Waqi’ah (\"Hari Kiamat\") — Makkiyyah, 96 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 57,
+      "noAsal": "Surah 57: Al-Hadid (29 Ayat)",
+      "bab": "Juzuk 27 · Madaniyyah",
+      "matanArab": "سُورَةُ الحديد (29 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Hadid (\"Besi\") — Madaniyyah, 29 ayat (Juzuk 27–27).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 58,
+      "noAsal": "Surah 58: Al-Mujadalah (22 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ المجادلة (22 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mujadalah (\"Wanita Yang Mengadu\") — Madaniyyah, 22 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 59,
+      "noAsal": "Surah 59: Al-Hasyr (24 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ الحشر (24 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Hasyr (\"Pengusiran\") — Madaniyyah, 24 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 60,
+      "noAsal": "Surah 60: Al-Mumtahanah (13 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ الممتحنة (13 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mumtahanah (\"Wanita Yang Diuji\") — Madaniyyah, 13 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 61,
+      "noAsal": "Surah 61: As-Saff (14 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ الصف (14 آيَةً)",
+      "terjemahanMelayu": "Surah As-Saff (\"Barisan\") — Madaniyyah, 14 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 62,
+      "noAsal": "Surah 62: Al-Jumu’ah (11 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ الجمعة (11 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Jumu’ah (\"Hari Jumaat\") — Madaniyyah, 11 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 63,
+      "noAsal": "Surah 63: Al-Munafiqun (11 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ المنافقون (11 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Munafiqun (\"Orang-Orang Munafik\") — Madaniyyah, 11 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 64,
+      "noAsal": "Surah 64: At-Taghabun (18 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ التغابن (18 آيَةً)",
+      "terjemahanMelayu": "Surah At-Taghabun (\"Hari Dinampakkan Kesalahan\") — Madaniyyah, 18 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 65,
+      "noAsal": "Surah 65: At-Talaq (12 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ الطلاق (12 آيَةً)",
+      "terjemahanMelayu": "Surah At-Talaq (\"Talak\") — Madaniyyah, 12 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 66,
+      "noAsal": "Surah 66: At-Tahrim (12 Ayat)",
+      "bab": "Juzuk 28 · Madaniyyah",
+      "matanArab": "سُورَةُ التحريم (12 آيَةً)",
+      "terjemahanMelayu": "Surah At-Tahrim (\"Pengharaman\") — Madaniyyah, 12 ayat (Juzuk 28–28).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 67,
+      "noAsal": "Surah 67: Al-Mulk (30 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ الملك (30 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mulk (\"Kerajaan\") — Makkiyyah, 30 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 68,
+      "noAsal": "Surah 68: Al-Qalam (52 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ القلم (52 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qalam (\"Pena\") — Makkiyyah, 52 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 69,
+      "noAsal": "Surah 69: Al-Haqqah (52 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ الحاقة (52 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Haqqah (\"Hari Kiamat\") — Makkiyyah, 52 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 70,
+      "noAsal": "Surah 70: Al-Ma’arij (44 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ المعارج (44 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ma’arij (\"Tempat-Tempat Naik\") — Makkiyyah, 44 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 71,
+      "noAsal": "Surah 71: Nuh (28 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ نوح (28 آيَةً)",
+      "terjemahanMelayu": "Surah Nuh (\"Nabi Nuh\") — Makkiyyah, 28 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 72,
+      "noAsal": "Surah 72: Al-Jin (28 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ الجن (28 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Jin (\"Jin\") — Makkiyyah, 28 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 73,
+      "noAsal": "Surah 73: Al-Muzzammil (20 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ المزمل (20 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Muzzammil (\"Yang Berselimut\") — Makkiyyah, 20 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 74,
+      "noAsal": "Surah 74: Al-Muddatstsir (56 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ المدثر (56 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Muddatstsir (\"Yang Berkemul\") — Makkiyyah, 56 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 75,
+      "noAsal": "Surah 75: Al-Qiyamah (40 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ القيامة (40 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qiyamah (\"Hari Kiamat\") — Makkiyyah, 40 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 76,
+      "noAsal": "Surah 76: Al-Insan (31 Ayat)",
+      "bab": "Juzuk 29 · Madaniyyah",
+      "matanArab": "سُورَةُ الإنسان (31 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Insan (\"Manusia\") — Madaniyyah, 31 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 77,
+      "noAsal": "Surah 77: Al-Mursalat (50 Ayat)",
+      "bab": "Juzuk 29 · Makkiyyah",
+      "matanArab": "سُورَةُ المرسلات (50 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mursalat (\"Malaikat Yang Diutus\") — Makkiyyah, 50 ayat (Juzuk 29–29).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 78,
+      "noAsal": "Surah 78: An-Naba’ (40 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ النبأ (40 آيَةً)",
+      "terjemahanMelayu": "Surah An-Naba’ (\"Berita Besar\") — Makkiyyah, 40 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 79,
+      "noAsal": "Surah 79: An-Nazi’at (46 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ النازعات (46 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nazi’at (\"Malaikat Yang Mencabut\") — Makkiyyah, 46 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 80,
+      "noAsal": "Surah 80: ‘Abasa (42 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ عبس (42 آيَةً)",
+      "terjemahanMelayu": "Surah ‘Abasa (\"Bermasam Muka\") — Makkiyyah, 42 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 81,
+      "noAsal": "Surah 81: At-Takwir (29 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ التكوير (29 آيَةً)",
+      "terjemahanMelayu": "Surah At-Takwir (\"Menggulung\") — Makkiyyah, 29 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 82,
+      "noAsal": "Surah 82: Al-Infitar (19 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الانفطار (19 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Infitar (\"Terbelah\") — Makkiyyah, 19 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 83,
+      "noAsal": "Surah 83: Al-Mutaffifin (36 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ المطففين (36 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Mutaffifin (\"Orang Yang Curang\") — Makkiyyah, 36 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 84,
+      "noAsal": "Surah 84: Al-Insyiqaq (25 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الانشقاق (25 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Insyiqaq (\"Terbelah\") — Makkiyyah, 25 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 85,
+      "noAsal": "Surah 85: Al-Buruj (22 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ البروج (22 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Buruj (\"Gugusan Bintang\") — Makkiyyah, 22 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 86,
+      "noAsal": "Surah 86: At-Tariq (17 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الطارق (17 آيَةً)",
+      "terjemahanMelayu": "Surah At-Tariq (\"Yang Datang Malam\") — Makkiyyah, 17 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 87,
+      "noAsal": "Surah 87: Al-A’la (19 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الأعلى (19 آيَةً)",
+      "terjemahanMelayu": "Surah Al-A’la (\"Yang Paling Tinggi\") — Makkiyyah, 19 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 88,
+      "noAsal": "Surah 88: Al-Ghasyiyah (26 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الغاشية (26 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ghasyiyah (\"Hari Pembalasan\") — Makkiyyah, 26 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 89,
+      "noAsal": "Surah 89: Al-Fajr (30 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الفجر (30 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Fajr (\"Fajar\") — Makkiyyah, 30 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 90,
+      "noAsal": "Surah 90: Al-Balad (20 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ البلد (20 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Balad (\"Negeri\") — Makkiyyah, 20 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 91,
+      "noAsal": "Surah 91: Asy-Syams (15 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الشمس (15 آيَةً)",
+      "terjemahanMelayu": "Surah Asy-Syams (\"Matahari\") — Makkiyyah, 15 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 92,
+      "noAsal": "Surah 92: Al-Lail (21 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الليل (21 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Lail (\"Malam\") — Makkiyyah, 21 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 93,
+      "noAsal": "Surah 93: Ad-Duha (11 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الضحى (11 آيَةً)",
+      "terjemahanMelayu": "Surah Ad-Duha (\"Waktu Dhuha\") — Makkiyyah, 11 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 94,
+      "noAsal": "Surah 94: Asy-Syarh (8 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الشرح (8 آيَةً)",
+      "terjemahanMelayu": "Surah Asy-Syarh (\"Kelapangan\") — Makkiyyah, 8 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 95,
+      "noAsal": "Surah 95: At-Tin (8 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ التين (8 آيَةً)",
+      "terjemahanMelayu": "Surah At-Tin (\"Buah Tin\") — Makkiyyah, 8 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 96,
+      "noAsal": "Surah 96: Al-‘Alaq (19 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ العلق (19 آيَةً)",
+      "terjemahanMelayu": "Surah Al-‘Alaq (\"Segumpal Darah\") — Makkiyyah, 19 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 97,
+      "noAsal": "Surah 97: Al-Qadr (5 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ القدر (5 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qadr (\"Kemuliaan\") — Makkiyyah, 5 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 98,
+      "noAsal": "Surah 98: Al-Bayyinah (8 Ayat)",
+      "bab": "Juzuk 30 · Madaniyyah",
+      "matanArab": "سُورَةُ البينة (8 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Bayyinah (\"Bukti Nyata\") — Madaniyyah, 8 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 99,
+      "noAsal": "Surah 99: Az-Zalzalah (8 Ayat)",
+      "bab": "Juzuk 30 · Madaniyyah",
+      "matanArab": "سُورَةُ الزلزلة (8 آيَةً)",
+      "terjemahanMelayu": "Surah Az-Zalzalah (\"Gegaran\") — Madaniyyah, 8 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 100,
+      "noAsal": "Surah 100: Al-‘Adiyat (11 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ العاديات (11 آيَةً)",
+      "terjemahanMelayu": "Surah Al-‘Adiyat (\"Kuda Perang\") — Makkiyyah, 11 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 101,
+      "noAsal": "Surah 101: Al-Qari’ah (11 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ القارعة (11 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Qari’ah (\"Hari Kiamat\") — Makkiyyah, 11 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 102,
+      "noAsal": "Surah 102: At-Takatsur (8 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ التكاثر (8 آيَةً)",
+      "terjemahanMelayu": "Surah At-Takatsur (\"Bermegah-Megah\") — Makkiyyah, 8 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 103,
+      "noAsal": "Surah 103: Al-‘Asr (3 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ العصر (3 آيَةً)",
+      "terjemahanMelayu": "Surah Al-‘Asr (\"Masa\") — Makkiyyah, 3 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 104,
+      "noAsal": "Surah 104: Al-Humazah (9 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الهمزة (9 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Humazah (\"Pengumpat\") — Makkiyyah, 9 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 105,
+      "noAsal": "Surah 105: Al-Fil (5 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الفيل (5 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Fil (\"Gajah\") — Makkiyyah, 5 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 106,
+      "noAsal": "Surah 106: Quraisy (4 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ قريش (4 آيَةً)",
+      "terjemahanMelayu": "Surah Quraisy (\"Kaum Quraisy\") — Makkiyyah, 4 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 107,
+      "noAsal": "Surah 107: Al-Ma’un (7 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الماعون (7 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ma’un (\"Barangan Berguna\") — Makkiyyah, 7 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 108,
+      "noAsal": "Surah 108: Al-Kautsar (3 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الكوثر (3 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Kautsar (\"Nikmat Melimpah\") — Makkiyyah, 3 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 109,
+      "noAsal": "Surah 109: Al-Kafirun (6 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الكافرون (6 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Kafirun (\"Orang-Orang Kafir\") — Makkiyyah, 6 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 110,
+      "noAsal": "Surah 110: An-Nasr (3 Ayat)",
+      "bab": "Juzuk 30 · Madaniyyah",
+      "matanArab": "سُورَةُ النصر (3 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nasr (\"Pertolongan\") — Madaniyyah, 3 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 111,
+      "noAsal": "Surah 111: Al-Masad (5 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ المسد (5 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Masad (\"Tali Sabut\") — Makkiyyah, 5 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 112,
+      "noAsal": "Surah 112: Al-Ikhlas (4 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الإخلاص (4 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Ikhlas (\"Keikhlasan Tauhid\") — Makkiyyah, 4 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 113,
+      "noAsal": "Surah 113: Al-Falaq (5 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الفلق (5 آيَةً)",
+      "terjemahanMelayu": "Surah Al-Falaq (\"Waktu Subuh\") — Makkiyyah, 5 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    },
+    {
+      "n": 114,
+      "noAsal": "Surah 114: An-Nas (6 Ayat)",
+      "bab": "Juzuk 30 · Makkiyyah",
+      "matanArab": "سُورَةُ الناس (6 آيَةً)",
+      "terjemahanMelayu": "Surah An-Nas (\"Manusia\") — Makkiyyah, 6 ayat (Juzuk 30–30).",
+      "grade": "Sahih"
+    }
+  ]
+}

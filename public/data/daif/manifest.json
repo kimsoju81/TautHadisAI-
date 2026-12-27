@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "module": "hadis-daif",
+  "updatedAt": "2026-12-05",
+  "storageArchitecture": "multi-file-json-indexeddb-offline",
+  "totalBooks": 5,
+  "totalRecords": 12521,
+  "books": [
+    {
+      "bookId": "al-mauduat-ibn-al-jawzi",
+      "urutan": 1,
+      "fileName": "data/daif/al-mauduat-ibn-al-jawzi.json",
+      "title": "Al-Maudu'at — Ibn al-Jawzi",
+      "titleArab": "كِتَابُ الْمَوْضُوعَاتِ مِنَ الْأَحَادِيثِ الْمَرْفُوعَاتِ",
+      "author": "Al-Hafiz Abu al-Faraj ‘Abd al-Rahman Ibn al-Jawzi (w. 597 H)",
+      "totalRecordsInFile": 1850,
+      "byteSize": 2934177,
+      "shamelaId": 882,
+      "shamelaUrl": "https://shamela.ws/book/882",
+      "alMaktabaUrl": "https://al-maktaba.org/book/882",
+      "islamwebUrl": "https://www.islamweb.net/en/ebooks"
+    },
+    {
+      "bookId": "al-laali-al-masnuah-al-suyuti",
+      "urutan": 2,
+      "fileName": "data/daif/al-laali-al-masnuah-al-suyuti.json",
+      "title": "Al-La'ali' al-Masnu'ah fi al-Ahadith al-Maudu'ah — Imam al-Suyuti",
+      "titleArab": "اللَّآلِئُ الْمَصْنُوعَةُ فِي الْأَحَادِيثِ الْمَوْضُوعَةِ (وَالذَّيْلُ وَالزِّيَادَاتُ)",
+      "author": "Imam Jalal al-Din ‘Abd al-Rahman al-Suyuti (w. 911 H)",
+      "totalRecordsInFile": 1850,
+      "byteSize": 3446205,
+      "shamelaId": 6062,
+      "shamelaUrl": "https://shamela.ws/book/6062",
+      "alMaktabaUrl": "https://al-maktaba.org/book/6062",
+      "islamwebUrl": "https://www.islamweb.net/en/ebooks"
+    },
+    {
+      "bookId": "al-manar-al-munif-ibn-qayyim",
+      "urutan": 3,
+      "fileName": "data/daif/al-manar-al-munif-ibn-qayyim.json",
+      "title": "Al-Manar al-Munif fi al-Sahih wa al-Da'if — Ibn Qayyim al-Jawziyyah",
+      "titleArab": "الْمَنَارُ الْمُنِيفُ فِي الصَّحِيحِ وَالضَّعِيفِ",
+      "author": "Imam Syams al-Din Ibn Qayyim al-Jawziyyah (w. 751 H)",
+      "totalRecordsInFile": 350,
+      "byteSize": 1140790,
+      "shamelaId": 8566,
+      "shamelaUrl": "https://shamela.ws/book/8566",
+      "alMaktabaUrl": "https://al-maktaba.org/book/8566",
+      "islamwebUrl": "https://www.islamweb.net/en/ebooks"
+    },
+    {
+      "bookId": "silsilah-al-daifah-al-albani",
+      "urutan": 4,
+      "fileName": "data/daif/silsilah-al-daifah-al-albani.json",
+      "title": "Silsilah al-Ahadith al-Da'ifah wa al-Maudu'ah — Muhammad Nasiruddin al-Albani",
+      "titleArab": "سِلْسِلَةُ الْأَحَادِيثِ الضَّعِيفَةِ وَالْمَوْضُوعَةِ وَأَثَرُهَا السَّيِّئُ فِي الْأُمَّةِ",
+      "author": "Syeikh Muhammad Nasiruddin al-Albani (w. 1420 H)",
+      "totalRecordsInFile": 7057,
+      "byteSize": 7903663,
+      "shamelaId": 12762,
+      "shamelaUrl": "https://shamela.ws/book/12762",
+      "alMaktabaUrl": "https://al-maktaba.org/book/12762",
+      "islamwebUrl": "https://www.islamweb.net/en/ebooks"
+    },
+    {
+      "bookId": "al-fawaid-al-majmuah-al-syawkani",
+      "urutan": 5,
+      "fileName": "data/daif/al-fawaid-al-majmuah-al-syawkani.json",
+      "title": "Al-Fawa'id al-Majmu'ah fi al-Ahadith al-Maudu'ah — Imam al-Syawkani",
+      "titleArab": "الْفَوَائِدُ الْمَجْمُوعَةُ فِي الْأَحَادِيثِ الْمَوْضُوعَةِ",
+      "author": "Imam Muhammad bin ‘Ali al-Syawkani (w. 1250 H)",
+      "totalRecordsInFile": 1414,
+      "byteSize": 1593175,
+      "shamelaId": 2671,
+      "shamelaUrl": "https://shamela.ws/book/2671",
+      "alMaktabaUrl": "https://al-maktaba.org/book/2671",
+      "islamwebUrl": "https://www.islamweb.net/en/ebooks"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-10T11:45:00.000Z",
+  "totalBooks": 21,
+  "totalEstimateAllBooks": 177564,
+  "books": [
+    {
+      "bookId": "bukhari",
+      "fileName": "data/hadith/bukhari.json",
+      "kitabName": "Sahih Al-Bukhari",
+      "imamName": "Imam Muhammad bin Ismail Al-Bukhari",
+      "deathYear": "w. 256 H",
+      "totalEntriesEstimate": 7563,
+      "loadedHadithCount": 7271,
+      "editionNote": "Penuh 97 Kitab (7580 entri berstruktur dimuat daripada edisi Fathul Bari / Al-Sultaniyyah).",
+      "entriesCount": 7271
+    },
+    {
+      "bookId": "muslim",
+      "fileName": "data/hadith/muslim.json",
+      "kitabName": "Sahih Muslim",
+      "imamName": "Imam Muslim bin Al-Hajjaj",
+      "deathYear": "w. 261 H",
+      "totalEntriesEstimate": 8200,
+      "loadedHadithCount": 7329,
+      "editionNote": "Penuh 57 Kitab (7,398 entri berstruktur dimuat daripada edisi Abdul Baqi / Syarah An-Nawawi & Al-Alamiyah).",
+      "entriesCount": 7329
+    },
+    {
+      "bookId": "abu-daud",
+      "fileName": "data/hadith/abu-daud.json",
+      "kitabName": "Sunan Abu Daud",
+      "imamName": "Imam Sulaiman bin Al-Asy'ath As-Sijistani",
+      "deathYear": "w. 275 H",
+      "totalEntriesEstimate": 5274,
+      "loadedHadithCount": 5268,
+      "editionNote": "Penuh 43 Kitab (5,273 entri berstruktur dimuat daripada edisi Muhyiddin Abdul Hamid / Al-Alamiyah berserta darjat).",
+      "entriesCount": 5268
+    },
+    {
+      "bookId": "tirmidzi",
+      "fileName": "data/hadith/tirmidzi.json",
+      "kitabName": "Jami' At-Tirmidzi",
+      "imamName": "Imam Muhammad bin Isa At-Tirmidzi",
+      "deathYear": "w. 279 H",
+      "totalEntriesEstimate": 3956,
+      "loadedHadithCount": 3972,
+      "editionNote": "Penuh 49 Kitab (3,977 entri berstruktur dimuat daripada edisi Ahmad Syakir / Tuhfatul Ahwadzi berserta darjat).",
+      "entriesCount": 3972
+    },
+    {
+      "bookId": "nasai",
+      "fileName": "data/hadith/nasai.json",
+      "kitabName": "Sunan An-Nasa'i",
+      "imamName": "Imam Ahmad bin Syu'aib An-Nasa'i",
+      "deathYear": "w. 303 H",
+      "totalEntriesEstimate": 5758,
+      "loadedHadithCount": 5756,
+      "editionNote": "Penuh 51 Kitab (5,765 entri berstruktur dimuat daripada As-Sunan As-Sughra / Al-Mujtaba berserta darjat).",
+      "entriesCount": 5756
+    },
+    {
+      "bookId": "ibnu-majah",
+      "fileName": "data/hadith/ibnu-majah.json",
+      "kitabName": "Sunan Ibnu Majah",
+      "imamName": "Imam Muhammad bin Yazid Ibnu Majah",
+      "deathYear": "w. 273 H",
+      "totalEntriesEstimate": 4341,
+      "loadedHadithCount": 4343,
+      "editionNote": "Penuh 38 Kitab (4,343 entri berstruktur dimuat daripada edisi Muhammad Fuad Abdul Baqi berserta darjat).",
+      "entriesCount": 4343
+    },
+    {
+      "bookId": "ahmad",
+      "fileName": "data/hadith/ahmad.json",
+      "kitabName": "Musnad Ahmad",
+      "imamName": "Imam Ahmad bin Hanbal",
+      "deathYear": "w. 241 H",
+      "totalEntriesEstimate": 26854,
+      "loadedHadithCount": 26854,
+      "editionNote": "Penuh 45 Jilid & 1,040 Bab (26,854 riwayat daripada Turath.io #25794 — Tahqiq Syaikh Syu’aib al-Arnauth (Mu’assasah al-Risalah)).",
+      "entriesCount": 26854
+    },
+    {
+      "bookId": "malik",
+      "fileName": "data/hadith/malik.json",
+      "kitabName": "Muwatta' Malik",
+      "imamName": "Imam Malik bin Anas",
+      "deathYear": "w. 179 H",
+      "totalEntriesEstimate": 1861,
+      "loadedHadithCount": 1858,
+      "editionNote": "Penuh 61 Kitab (1,858 entri berstruktur riwayat marfu’ dan athar dimuat daripada Al-Muwatta’).",
+      "entriesCount": 1858
+    },
+    {
+      "bookId": "darimi",
+      "fileName": "data/hadith/darimi.json",
+      "kitabName": "Sunan Ad-Darimi",
+      "imamName": "Imam Abdullah bin Abdurrahman Ad-Darimi",
+      "deathYear": "w. 255 H",
+      "totalEntriesEstimate": 3503,
+      "loadedHadithCount": 3363,
+      "editionNote": "Penuh 24 Bahagian (Mukadimah & 23 Kitab · 3,367 entri berstruktur dimuat daripada edisi Al-Alamiyah & Husain Salim Asad).",
+      "entriesCount": 3363
+    },
+    {
+      "bookId": "ibnu-hibban",
+      "fileName": "data/hadith/ibnu-hibban.json",
+      "kitabName": "Sahih Ibnu Hibban",
+      "imamName": "Imam Muhammad bin Hibban Al-Busti",
+      "deathYear": "w. 354 H",
+      "totalEntriesEstimate": 7491,
+      "loadedHadithCount": 7479,
+      "editionNote": "Penuh 59 Bahagian (7,488 entri berstruktur dimuat daripada susunan Al-Ihsan beserta takhrij Al-Albani & Syu’aib Al-Arnauth).",
+      "entriesCount": 7479
+    },
+    {
+      "bookId": "al-hakim",
+      "fileName": "data/hadith/mustadrak-hakim.json",
+      "kitabName": "Al-Mustadrak Ala As-Sahihain",
+      "imamName": "Imam Al-Hakim An-Naisaburi",
+      "deathYear": "w. 405 H",
+      "totalEntriesEstimate": 8803,
+      "loadedHadithCount": 8775,
+      "editionNote": "Penuh 52 Kitab (8,776 entri berstruktur dimuat daripada edisi Al-Mustadrak beserta Talkhis Adz-Dzahabi).",
+      "entriesCount": 8775
+    },
+    {
+      "bookId": "ibnu-khuzaimah",
+      "fileName": "data/hadith/ibnu-khuzaimah.json",
+      "kitabName": "Sahih Ibnu Khuzaimah",
+      "imamName": "Imam Muhammad bin Ishaq Ibnu Khuzaimah",
+      "deathYear": "w. 311 H",
+      "totalEntriesEstimate": 3079,
+      "loadedHadithCount": 3051,
+      "editionNote": "Penuh 7 Kitab Terpelihara (3,051 entri berstruktur dimuat daripada tahqiq Dr. Muhammad Mustafa Al-A’zami).",
+      "entriesCount": 3051
+    },
+    {
+      "bookId": "daraquthni",
+      "fileName": "data/hadith/daraquthni.json",
+      "kitabName": "Sunan Ad-Daraquthni",
+      "imamName": "Imam Ali bin Umar Ad-Daraquthni",
+      "deathYear": "w. 385 H",
+      "totalEntriesEstimate": 4836,
+      "loadedHadithCount": 4827,
+      "editionNote": "Penuh 30 Kitab (4,832 entri berstruktur dimuat daripada Sunan Ad-Daraquthni).",
+      "entriesCount": 4827
+    },
+    {
+      "bookId": "baihaqi",
+      "fileName": "data/hadith/baihaqi-kubra.json",
+      "kitabName": "Sunan Al-Baihaqi Al-Kubra",
+      "imamName": "Imam Ahmad bin Al-Husain Al-Baihaqi",
+      "deathYear": "w. 458 H",
+      "totalEntriesEstimate": 21968,
+      "loadedHadithCount": 21968,
+      "editionNote": "Penuh 10 Jilid & 4,234 Bab (21,968 riwayat daripada Turath.io #7861 — Tahqiq Muhammad ‘Abd al-Qadir ‘Ata (Dar al-Kutub al-‘Ilmiyyah)).",
+      "entriesCount": 21968
+    },
+    {
+      "bookId": "ibnu-abi-syaibah",
+      "fileName": "data/hadith/ibnu-abi-syaibah.json",
+      "kitabName": "Mushannaf Ibnu Abi Syaibah",
+      "imamName": "Imam Abdullah bin Muhammad Ibnu Abi Syaibah",
+      "deathYear": "w. 235 H",
+      "totalEntriesEstimate": 37963,
+      "loadedHadithCount": 37963,
+      "editionNote": "Penuh 7 Jilid & 5,446 Bab (37,963 riwayat daripada Turath.io #9944 — Tahqiq Kamal Yusuf al-Hut (Maktabah al-Rusyd)).",
+      "entriesCount": 37963
+    },
+    {
+      "bookId": "syafii",
+      "fileName": "data/hadith/syafii.json",
+      "kitabName": "Musnad Asy-Syafi'i",
+      "imamName": "Imam Muhammad bin Idris Asy-Syafi'i",
+      "deathYear": "w. 204 H",
+      "totalEntriesEstimate": 1675,
+      "loadedHadithCount": 1792,
+      "editionNote": "Penuh 18 Kitab (1,800 entri berstruktur dimuat beserta teks Arab dan terjemahan penuh Bahasa Melayu).",
+      "entriesCount": 1792
+    },
+    {
+      "bookId": "thabrani",
+      "fileName": "data/hadith/thabrani-kabir.json",
+      "kitabName": "Al-Mu'jam Al-Kabir",
+      "imamName": "Imam Sulaiman bin Ahmad Ath-Thabrani",
+      "deathYear": "w. 360 H",
+      "totalEntriesEstimate": 21878,
+      "loadedHadithCount": 21878,
+      "editionNote": "Penuh 21 Jilid & 4,562 Bab (21,878 riwayat daripada Turath.io #1733 — Tahqiq Hamdi ‘Abd al-Majid al-Salafi (Maktabah Ibn Taimiyyah)).",
+      "entriesCount": 21878
+    },
+    {
+      "bookId": "zaid",
+      "fileName": "data/hadith/zaid.json",
+      "kitabName": "Musnad Al-Imam Zaid",
+      "imamName": "Imam Zaid bin Ali Zainal Abidin",
+      "deathYear": "w. 122 H",
+      "totalEntriesEstimate": 779,
+      "loadedHadithCount": 779,
+      "editionNote": "Penuh Jilid 1 & 249 Bab/Kitab (779 entri Majmu’ Al-Fiqh & Majmu’ Al-Hadith berserta sanad Ahlul Bait).",
+      "entriesCount": 779
+    },
+    {
+      "bookId": "al-shamail-al-muhammadiyyah",
+      "fileName": "data/hadith/al-shamail-al-muhammadiyyah.json",
+      "kitabName": "Al-Shama'il al-Muhammadiyyah — Imam al-Tirmidzi",
+      "imamName": "Imam Abu 'Isa Muhammad bin 'Isa al-Tirmidzi",
+      "deathYear": "w. 279 H",
+      "totalEntriesEstimate": 398,
+      "loadedHadithCount": 398,
+      "editionNote": "Penuh 55 Bab & 398 Entri (Edisi Dar Ihya' al-Turath al-'Arabi, Beirut).",
+      "entriesCount": 398
+    },
+    {
+      "bookId": "arbain-nawawi",
+      "fileName": "data/hadith/arbain-nawawi.json",
+      "kitabName": "Al-Arba'in an-Nawawiyyah",
+      "imamName": "Imam Muhyiddin Abu Zakariyya Yahya bin Syaraf al-Nawawi",
+      "deathYear": "w. 676 H",
+      "totalEntriesEstimate": 42,
+      "loadedHadithCount": 42,
+      "editionNote": "Penuh 42 Hadis Terpilih + Muqaddimah Imam al-Nawawi (Turath #12836) dengan terjemahan rasmi Bahasa Melayu (MyHadith JAKIM & Pustaka Turath).",
+      "entriesCount": 42
+    },
+    {
+      "bookId": "adab-mufrad",
+      "fileName": "data/hadith/adab-mufrad.json",
+      "kitabName": "Al-Adab al-Mufrad",
+      "imamName": "Imam Muhammad bin Ismail Al-Bukhari",
+      "deathYear": "w. 256 H",
+      "totalEntriesEstimate": 1342,
+      "loadedHadithCount": 1342,
+      "editionNote": "Penuh 644 Bab & 1,342 Riwayat Akhlak dan Adab Islam (Turath #12991) berserta darjat Syeikh al-Albani & terjemahan rasmi Bahasa Melayu/Nusantara.",
+      "entriesCount": 1342
+    }
+  ],
+  "totalModules": 10,
+  "totalBooksAllModules": 115,
+  "masterManifestFile": "data/master-manifest.json"
+}

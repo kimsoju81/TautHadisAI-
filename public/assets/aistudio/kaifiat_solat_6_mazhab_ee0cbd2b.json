@@ -1,0 +1,404 @@
+{
+  "tajuk": "Perbandingan Kaifiat, Tatacara & Bacaan Lengkap Fardu Ain (Taharah, Wuduk & Solat) Mengikut Mazhab Syafi'i, Hanbali, Maliki, Hanafi, Sufi & Zaidiyyah",
+  "nota_penting": "Semua bacaan doa dan zikir disertakan teks Arab penuh serta terjemahan/huraian kaifiat secara terperinci dalam bentuk point.",
+  "bahagian_1_taharah_dan_wuduk": {
+    "1_1_niat_dan_doa_sebelum_wuduk": {
+      "kaifiat_niat": {
+        "Syafii": [
+          "Wajib berniat di dalam hati ketika mula membasuh muka.",
+          "Lafaz niat sunat dilafazkan sebelum membasuh muka: نَوَيْتُ الْوُضُوءَ لِرَفْعِ الْحَدَثِ الْأَصْغَرِ فَرْضًا لِلَّهِ تَعَالَى"
+        ],
+        "Hanbali": [
+          "Wajib berniat di dalam hati (syarat sah wuduk), sunat dilafazkan secara perlahan.",
+          "Disunatkan membaca Basmalah dan doa sebelum membasuh tangan."
+        ],
+        "Maliki": [
+          "Wajib berniat di dalam hati ketika mula membasuh muka.",
+          "Tidak disunatkan melafazkan niat dengan lisan (khilaf al-aula)."
+        ],
+        "Hanafi": [
+          "Sunat muakkad berniat di dalam hati (wuduk tetap sah tanpa niat jika untuk kebersihan menurut pendapat muktamad).",
+          "Sunat membaca Basmalah dan doa."
+        ],
+        "Sufi": [
+          "Menggabungkan niat syariat (mengangkat hadas) dengan niat hakikat/batin: menyucikan hati dan jiwa daripada sifat mazmumah serta dosa zahir dan batin.",
+          "Menghadirkan rasa kehambaan dan bersiap sedia untuk menghadap Allah SWT."
+        ],
+        "Zaidiyyah": [
+          "Wajib berniat di dalam hati ketika mula membasuh tangan dan muka.",
+          "Disunatkan membaca Basmalah dan ta'awwudz serta doa sebelum wuduk."
+        ]
+      },
+      "bacaan_doa_sebelum_wuduk_penuh": {
+        "basmalah_dan_taawudz": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ ، بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "doa_membasuh_tapak_tangan": "الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ الْمَاءَ طَهُورًا وَالْإِسْلَامَ نُورًا ، رَبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَعُوذُ بِكَ رَبِّ أَنْ يَحْضُرُونِ",
+        "terjemahan": "Segala puji bagi Allah yang menjadikan air itu suci lagi menyucikan dan Islam itu sebagai cahaya. Wahai Tuhanku, aku berlindung dengan-Mu daripada bisikan syaitan dan aku berlindung dengan-Mu daripada kehadiran mereka kepadaku."
+      }
+    },
+    "1_2_tatacara_wuduk_dan_perbezaan_mazhab": {
+      "Syafii": [
+        "1. Membaca Basmalah dan membasuh dua tapak tangan 3 kali.",
+        "2. Berkumur-kumur (madmadah) dan memasukkan air ke hidung (istinsyaq) 3 kali (sunat).",
+        "3. Niat wuduk serentak ketika membasuh muka (wajib). Had muka: dari tempat tumbuh rambut hingga ke bawah dagu, dan dari telinga kanan ke telinga kiri.",
+        "4. Membasuh kedua-dua tangan hingga ke siku 3 kali (wajib sekali, sunat 3 kali).",
+        "5. Menyapu sebahagian kepala (wajib walaupun sehelai rambut dalam had kepala; sunat menyapu seluruh kepala 3 kali).",
+        "6. Menyapu kedua-dua telinga luar dan dalam 3 kali (sunat).",
+        "7. Membasuh kedua-dua kaki hingga ke buku lali 3 kali (wajib sekali, sunat 3 kali).",
+        "8. Tertib (wajib mengikut urutan dari muka hingga kaki) dan muwalat (berturut-turut, sunat)."
+      ],
+      "Hanbali": [
+        "1. Wajib membaca Basmalah (mengikut pendapat muktamad mazhab jika ingat).",
+        "2. Membasuh kedua-dua tapak tangan 3 kali (wajib jika bangun dari tidur malam).",
+        "3. Berkumur-kumur dan memasukkan air ke hidung 3 kali (WAJIB kerana dikira sebahagian daripada muka).",
+        "4. Membasuh muka 3 kali serta menyela-nyela janggut yang tebal.",
+        "5. Membasuh kedua-dua tangan hingga ke siku 3 kali.",
+        "6. Wajib menyapu SELURUH kepala termasuk kedua-dua telinga sekali sapuan (telinga dikira sebahagian daripada kepala).",
+        "7. Membasuh kedua-dua kaki hingga ke buku lali 3 kali.",
+        "8. Wajib tertib dan wajib muwalat (tidak boleh terputus lama sehingga kering anggota sebelumnya)."
+      ],
+      "Maliki": [
+        "1. Membaca Basmalah (sunat) dan membasuh tangan 3 kali.",
+        "2. Berkumur-kumur dan istinsyaq (sunat).",
+        "3. Niat dan membasuh muka 3 kali disertai AD-DALK (wajib menggosok anggota wuduk dengan tangan).",
+        "4. Membasuh tangan hingga ke siku 3 kali beserta menggosok.",
+        "5. Wajib menyapu SELURUH kepala sekali sapuan (tidak wajib ulang 3 kali). Menyapu telinga hukumnya sunat dengan air baru.",
+        "6. Membasuh kaki hingga ke buku lali 3 kali beserta menggosok.",
+        "7. Wajib muwalat (berturut-turut), manakala tertib hukumnya sunat muakkad."
+      ],
+      "Hanafi": [
+        "1. Membaca Basmalah (sunat muakkad) dan membasuh kedua tapak tangan 3 kali.",
+        "2. Berkumur-kumur dan istinsyaq 3 kali (sunat muakkad bagi wuduk, wajib bagi mandi wajib).",
+        "3. Membasuh muka 3 kali (fardu sekali). Niat adalah sunat muakkad.",
+        "4. Membasuh kedua-dua tangan hingga ke siku 3 kali.",
+        "5. Wajib menyapu sekurang-kurangnya seperempat (1/4) kepala sekali sapuan. Sunat menyapu seluruh kepala dan telinga dengan air yang sama.",
+        "6. Membasuh kedua-dua kaki hingga ke buku lali 3 kali.",
+        "7. Tertib dan muwalat adalah sunat muakkad (bukan fardu)."
+      ],
+      "Sufi": [
+        "1. Menjaga adab zahir mengikut salah satu mazhab fiqh (lazimnya Syafi'i atau Hanafi) dengan penuh ketenangan dan tidak membazir air.",
+        "2. Membasuh tangan dengan niat melepaskan diri daripada perbuatan haram dan syubhah.",
+        "3. Berkumur-kumur dengan niat membersihkan lidah daripada mengumpat, berdusta dan kata-kata sia-sia.",
+        "4. Membasuh muka dengan niat memohon cahaya (nur) pada wajah di dunia dan akhirat serta sifat malu kepada Allah.",
+        "5. Menyapu kepala dengan niat menyerahkan segala fikiran dan urusan kepada Allah serta mengharapkan rahmat-Nya.",
+        "6. Membasuh kaki dengan niat menetapkan langkah di atas jalan istiqamah dan Sirat al-Mustaqim."
+      ],
+      "Zaidiyyah": [
+        "1. Membaca Basmalah dan membasuh dua tapak tangan 3 kali.",
+        "2. Berkumur-kumur dan istinsyaq 3 kali (sunat muakkad).",
+        "3. Niat dan membasuh muka 3 kali (wajib).",
+        "4. Membasuh kedua-dua tangan hingga ke siku 3 kali (wajib).",
+        "5. Menyapu seluruh kepala (sunat) atau sebahagiannya (wajib sekadar tiga jari) serta menyapu telinga luar dan dalam.",
+        "6. Membasuh kedua-dua kaki hingga ke buku lali 3 kali (wajib membasuh, sama seperti Ahli Sunnah, bukan sekadar menyapu). Sunat menyela-nyela jari kaki.",
+        "7. Wajib tertib dan muwalat."
+      ]
+    },
+    "1_3_doa_selepas_wuduk_penuh": {
+      "tatacara": [
+        "Disunatkan berdiri menghadap kiblat, mengangkat kedua-dua tangan dan mendongak sedikit pandangan ke langit (menurut Syafi'i, Hanbali dan Hanafi; makruh mendongak menurut Maliki).",
+        "Membaca syahadah dan doa selepas wuduk secara lengkap."
+      ],
+      "teks_arab_penuh": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ . اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ ، وَاجْعَلْنِي مِنْ عِبَادِكَ الصَّالِحِينَ . سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+      "tambahan_surah": "Disunatkan juga dalam mazhab Syafi'i dan Sufi membaca Surah Al-Qadr (إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ...) sebanyak 1 hingga 3 kali selepas wuduk.",
+      "terjemahan": "Aku bersaksi bahawa tiada Tuhan melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya, dan aku bersaksi bahawa Nabi Muhammad itu hamba-Nya dan utusan-Nya. Ya Allah, jadikanlah aku daripada golongan orang yang bertaubat, jadikanlah aku daripada golongan orang yang menyucikan diri, dan jadikanlah aku daripada kalangan hamba-hamba-Mu yang soleh. Maha Suci Engkau ya Allah dan dengan memuji-Mu, aku bersaksi bahawa tiada Tuhan melainkan Engkau, aku memohon ampun kepada-Mu dan aku bertaubat kepada-Mu."
+    }
+  },
+  "bahagian_2_kaifiat_dan_bacaan_dalam_solat": {
+    "2_1_takbiratul_ihram_dan_kedudukan_tangan": {
+      "lafaz_takbir": {
+        "Syafii_Maliki_Hanbali_Zaidiyyah": "Wajib melafazkan 'اللَّهُ أَكْبَرُ' (Allahu Akbar) dengan sekurang-kurangnya didengari oleh telinga sendiri, serentak dengan niat solat di dalam hati.",
+        "Hanafi": "Boleh dengan 'اللَّهُ أَكْبَرُ' atau mana-mana lafaz pengagungan Allah seperti 'اللَّهُ الْأَعْظَمُ' atau 'الرَّحْمَنُ أَكْبَرُ', namun 'Allahu Akbar' adalah paling afdal. Niat tidak semestinya muqaranah (serentak), memadai sebelum takbir tanpa diselangi perbuatan asing."
+      },
+      "tatacara_angkat_tangan_dan_qabdh_bersedekap": {
+        "Syafii": [
+          "Sunat mengangkat kedua-dua tangan setentang bahu (ibu jari setentang cuping telinga, hujung jari setentang bahagian atas telinga) dengan tapak tangan menghadap kiblat.",
+          "Bersedekap (qabdh): Meletakkan tapak tangan kanan di atas belakang tapak tangan kiri, pergelangan dan sedikit lengan bawah kiri.",
+          "Kedudukan tangan: Di bawah dada dan di atas pusat (condong sedikit ke sebelah kiri)."
+        ],
+        "Hanbali": [
+          "Sunat mengangkat kedua-dua tangan setentang bahu atau cuping telinga.",
+          "Bersedekap: Menggenggam pergelangan tangan kiri dengan tangan kanan atau meletakkannya di atas belakang tapak tangan kiri.",
+          "Kedudukan tangan: Di bawah pusat (pendapat muktamad mazhab)."
+        ],
+        "Maliki": [
+          "Sunat mengangkat kedua-dua tangan setentang bahu ketika takbiratul ihram sahaja (tidak mengangkat tangan ketika rukuk, iktidal, atau bangun dari tahiyat awal).",
+          "Kedudukan tangan selepas takbir: Pendapat masyhur ialah Sadl (meluruskan kedua-dua tangan ke bawah di sisi paha) dalam solat fardu, manakala Qabdh (bersedekap di bawah dada) diharuskan dalam solat sunat atau fardu jika tidak berpegang pada fahaman tasyabbuh."
+        ],
+        "Hanafi": [
+          "Sunat mengangkat kedua-dua tangan sehingga ibu jari menyentuh cuping telinga bagi lelaki, dan setentang bahu bagi wanita.",
+          "Bersedekap (lelaki): Meletakkan tapak tangan kanan di atas belakang tapak tangan kiri serta menggenggam pergelangan tangan kiri dengan ibu jari dan jari kelingking.",
+          "Kedudukan tangan: Di bawah pusat bagi lelaki, dan di atas dada bagi wanita."
+        ],
+        "Sufi": [
+          "Mengangkat kedua-dua tangan dengan makna 'melemparkan seluruh urusan dunia ke belakang' dan memutuskan hubungan makhluk.",
+          "Menghadirkan rasa haibah (gerun dan agung) kepada Allah ketika mengucap 'Allahu Akbar' (Allah Maha Besar daripada segala sesuatu selain-Nya).",
+          "Memandang ke tempat sujud dengan penuh khusyuk dan menundukkan hati."
+        ],
+        "Zaidiyyah": [
+          "Mengangkat kedua-dua tangan setentang bahu atau telinga ketika takbiratul ihram.",
+          "Kedudukan tangan selepas takbir: Sadl (meluruskan kedua-dua tangan di sisi badan/paha) adalah amalan muktamad dan utama dalam mazhab Zaidiyyah."
+        ]
+      }
+    },
+    "2_2_doa_iftitah_bacaan_penuh_mengikut_mazhab": {
+      "Syafii": {
+        "hukum": "Sunat hai'ah dalam semua solat (kecuali solat jenazah dan makmum masbuq yang khuatir terlepas Al-Fatihah).",
+        "teks_arab_penuh": "اللَّهُ أَكْبَرُ كَبِيرًا ، وَالْحَمْدُ لِلَّهِ كَثِيرًا ، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا . إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا مُسْلِمًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ . إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ . لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ"
+      },
+      "Hanafi_dan_Hanbali": {
+        "hukum": "Sunat (dibaca secara perlahan/sirr sebelum ta'awwudz).",
+        "teks_arab_penuh": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ ، وَتَبَارَكَ اسْمُكَ ، وَتَعَالَى جَدُّكَ ، وَلَا إِلَهَ غَيْرُكَ",
+        "nota_hanbali": "Dalam mazhab Hanbali, lafaz 'Subhanakallahumma...' ini paling utama dan boleh juga ditambah dengan 'Wajjahtu wajhiya...'."
+      },
+      "Maliki": {
+        "hukum": "Makruh membaca doa iftitah dalam solat fardu (terus membaca Al-Fatihah selepas takbiratul ihram), dan diharuskan dalam solat sunat."
+      },
+      "Zaidiyyah": {
+        "hukum": "Sunat membaca doa iftitah selepas takbiratul ihram.",
+        "teks_arab_penuh": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا مُسْلِمًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ، لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ"
+      }
+    },
+    "2_3_surah_al_fatihah_dan_surah_pilihan_penuh": {
+      "kaifiat_bacaan_fatihah": {
+        "Syafii": [
+          "Rukun solat dalam setiap rakaat (bagi imam, makmum, dan munfarid).",
+          "Basmalah (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ) adalah ayat pertama Surah Al-Fatihah dan wajib dibaca (dikuatkan/jahr dalam solat jahriyyah).",
+          "Sunat membaca ta'awwudz (أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ) secara perlahan sebelum Basmalah pada setiap rakaat.",
+          "Sunat menyebut 'آمِينَ' (Amin) selepas selesai Al-Fatihah."
+        ],
+        "Hanbali": [
+          "Rukun solat bagi imam dan orang yang solat bersendirian; ditanggung oleh imam bagi makmum dalam solat jahriyyah.",
+          "Basmalah adalah sebahagian daripada Al-Fatihah tetapi dibaca secara PERLAHAN (sirr) walaupun dalam solat jahriyyah."
+        ],
+        "Maliki": [
+          "Rukun solat bagi imam dan munfarid; makmum tidak membaca Al-Fatihah dalam solat jahriyyah (wajib diam mendengar bacaan imam) dan membacanya dalam solat sirriyyah.",
+          "Basmalah BUKAN ayat daripada Surah Al-Fatihah; makruh membacanya dalam solat fardu (terus bermula dengan الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ)."
+        ],
+        "Hanafi": [
+          "Membaca Al-Fatihah hukumnya WAJIB (bukan rukun; rukunnya ialah membaca mana-mana ayat Al-Quran).",
+          "Makmum tidak membaca Al-Fatihah atau surah sama sekali di belakang imam (sama ada solat jahr atau sirr).",
+          "Basmalah dibaca secara perlahan (sirr) sebelum Al-Fatihah."
+        ],
+        "Zaidiyyah": [
+          "Wajib dibaca dalam setiap rakaat bagi imam dan munfarid; makmum diam mendengar dalam solat jahr.",
+          "Basmalah adalah ayat pertama Al-Fatihah dan dibaca secara jahr dalam solat jahriyyah."
+        ]
+      },
+      "teks_penuh_surah_al_fatihah": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ (١) الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ (٢) الرَّحْمَنِ الرَّحِيمِ (٣) مَالِكِ يَوْمِ الدِّينِ (٤) إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ (٥) اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ (٦) صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ (٧)",
+      "teks_penuh_contoh_surah_selepas_fatihah_rakaat_1_dan_2": {
+        "rakaat_1_surah_al_ikhlas": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ (١) اللَّهُ الصَّمَدُ (٢) لَمْ يَلِدْ وَلَمْ يُولَدْ (٣) وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ (٤)",
+        "rakaat_2_surah_an_nas": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ النَّاسِ (١) مَلِكِ النَّاسِ (٢) إِلَهِ النَّاسِ (٣) مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (٤) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (٥) مِنَ الْجِنَّةِ وَالنَّاسِ (٦)",
+        "nota_bacaan_surah": "Membaca surah selepas Al-Fatihah pada rakaat pertama dan kedua hukumnya sunat dalam Syafi'i, Hanbali, Maliki dan Zaidiyyah, manakala hukumnya wajib dalam mazhab Hanafi."
+      }
+    },
+    "2_4_rukuk_dan_bacaannya": {
+      "kaifiat_rukuk": [
+        "Mengangkat kedua-dua tangan sambil bertakbir (Syafi'i, Hanbali, Zaidiyyah); tidak mengangkat tangan menurut Hanafi dan Maliki.",
+        "Membongkokkan badan sehingga belakang dan tengkuk sama rata (90 darjah), kedua-dua tapak tangan memegang lutut dengan jari-jari direnggangkan.",
+        "Siku direnggangkan daripada rusuk bagi lelaki, dan dirapatkan bagi wanita.",
+        "Wajib tama'ninah (berhenti sejenak sekadar satu tasbih) menurut jumhur (Syafi'i, Maliki, Hanbali, Zaidiyyah) dan wajib menurut Hanafi."
+      ],
+      "bacaan_rukuk_penuh": {
+        "Syafii": {
+          "hukum": "Sunat hai'ah (dibaca 3 kali, sehingga 11 kali bagi solat bersendirian).",
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ (٣ كالي)",
+          "tambahan_sunat": "سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ ، اللَّهُمَّ لَكَ رَكَعْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ ، خَشَعَ لَكَ سَمْعِي وَبَصَرِي وَمُخِّي وَعَظْمِي وَعَصَبِي"
+        },
+        "Hanbali": {
+          "hukum": "Wajib membaca sekali, sunat 3 kali.",
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْعَظِيمِ (٣ كالي)"
+        },
+        "Hanafi": {
+          "hukum": "Sunat muakkad 3 kali (tanpa 'wabihamdihi' menurut riwayat muktamad).",
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْعَظِيمِ (٣ كالي)"
+        },
+        "Maliki": {
+          "hukum": "Sunat (tiada had bilangan khusus, tidak disunatkan menambah 'wabihamdihi').",
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+        },
+        "Zaidiyyah": {
+          "hukum": "Sunat muakkad 3 kali.",
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ (٣ كالي)"
+        }
+      }
+    },
+    "2_5_iktidal_dan_bacaannya": {
+      "kaifiat_iktidal": [
+        "Bangun tegak berdiri daripada rukuk dengan tama'ninah sambil mengangkat kedua-dua tangan (Syafi'i, Hanbali, Zaidiyyah).",
+        "Tangan diluruskan di sisi badan (mengikut pendapat muktamad Syafi'i, Maliki, Hanafi dan Zaidiyyah; manakala dalam Hanbali diharuskan sama ada meluruskan tangan atau bersedekap semula)."
+      ],
+      "bacaan_iktidal_penuh": {
+        "ketika_bangun": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+        "ketika_berdiri_tegak_Syafii_dan_Zaidiyyah": "رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا بَيْنَهُمَا وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+        "ketika_berdiri_tegak_Hanafi_Maliki_Hanbali": "رَبَّنَا وَلَكَ الْحَمْدُ (atau رَبَّنَا لَكَ الْحَمْدُ)",
+        "nota_imam_makmum": "Dalam Hanafi dan Maliki, imam hanya membaca 'Sami'allahu liman hamidah' dan makmum hanya membaca 'Rabbana lakal hamd'. Dalam Syafi'i, imam, makmum dan munfarid membaca kedua-duanya."
+      }
+    },
+    "2_6_sujud_dan_bacaannya": {
+      "kaifiat_sujud": [
+        "Turun sujud sambil bertakbir tanpa mengangkat tangan.",
+        "Turutan turun sujud: Lutut dahulu kemudian tapak tangan, dahi dan hidung (Syafi'i, Hanafi, Hanbali, Zaidiyyah). Tapak tangan dahulu sebelum lutut (Maliki).",
+        "7 anggota sujud wajib menyentuh lantai secara terbuka/berlapik mengikut mazhab: Dahi (wajib terbuka dalam Syafi'i), kedua-dua tapak tangan, kedua-dua lutut, dan perut jari-jari kedua-dua kaki menghadap kiblat.",
+        "Hidung wajib menyentuh tempat sujud dalam Hanbali dan Hanafi, sunat dalam Syafi'i dan Maliki."
+      ],
+      "bacaan_sujud_penuh": {
+        "Syafii_dan_Zaidiyyah": {
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ (٣ كالي)",
+          "doa_tambahan_sunat": "اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ"
+        },
+        "Hanbali_Hanafi_Maliki": {
+          "teks_arab_penuh": "سُبْحَانَ رَبِّيَ الْأَعْلَى (٣ كالي - wajib sekali dalam Hanbali, sunat dalam Hanafi & Maliki)"
+        }
+      }
+    },
+    "2_7_duduk_di_antara_dua_sujud_dan_bacaannya": {
+      "kaifiat_duduk": [
+        "Duduk secara Iftirasy: Melipat kaki kiri dan duduk di atasnya, manakala tapak kaki kanan ditegakkan dengan jari-jari kaki menghadap kiblat.",
+        "Kedua-dua tapak tangan diletakkan di atas paha berhampiran lutut dengan jari-jari dirapatkan dan menghadap kiblat."
+      ],
+      "bacaan_duduk_antara_dua_sujud_penuh": {
+        "Syafii": "رَبِّ اغْفِرْ لِي ، وَارْحَمْنِي ، وَاجْبُرْنِي ، وَارْفَعْنِي ، وَارْزُقْنِي ، وَاهْدِنِي ، وَعَافِنِي ، وَاعْفُ عَنِّي",
+        "Hanbali": "رَبِّ اغْفِرْ لِي ، رَبِّ اغْفِرْ لِي (wajib dibaca sekali, sunat ditambah: وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي وَاجْبُرْنِي وَعَافِنِي)",
+        "Maliki_dan_Hanafi": "Tidak ada bacaan wajib; sunat membaca: رَبِّ اغْفِرْ لِي ، رَبِّ اغْفِرْ لِي atau اللَّهُمَّ اغْفِرْ لِي",
+        "Zaidiyyah": "رَبِّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي وَاجْبُرْنِي"
+      }
+    },
+    "2_8_qunut_subuh_kaifiat_dan_teks_arab_penuh": {
+      "hukum_mengikut_mazhab": {
+        "Syafii": "Sunat Ab'adh dalam iktidal rakaat kedua solat Subuh secara berterusan (jika ditinggalkan, sunat sujud sahwi).",
+        "Maliki": "Mustahab (sunat) dalam solat Subuh secara perlahan (sirr) dan disunatkan dibaca SEBELUM rukuk selepas selesai membaca surah pada rakaat kedua (boleh juga selepas rukuk).",
+        "Hanafi": "Tidak ada qunut dalam solat Subuh (qunut hanya disyariatkan dalam solat Witir sebelum rukuk pada rakaat ketiga).",
+        "Hanbali": "Tidak disunatkan qunut Subuh secara berterusan (hanya qunut nazilah ketika ditimpa musibah besar, dan qunut dalam solat Witir).",
+        "Zaidiyyah": "Sunat muakkad membaca qunut pada rakaat kedua solat Subuh selepas rukuk (iktidal), dengan mengangkat kedua-dua tangan."
+      },
+      "teks_arab_qunut_subuh_penuh_syafii": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ ، وَعَافِنِي فِيمَنْ عَافَيْتَ ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ ، وَقِنِي شَرَّ مَا قَضَيْتَ ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ ، وَلَا يَعِزُّ مَنْ عَادَيْتَ ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ ، فَلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ ، وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ",
+      "teks_arab_qunut_subuh_maliki": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنَسْتَهْدِيكَ وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ وَنَخْنَعُ لَكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَكْفُرُكَ ، اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُصَلِّي وَنَسْجُدُ وَإِلَيْكَ نَسْعَى وَنَحْفِدُ ، نَرْجُو رَحْمَتَكَ وَنَخَافُ عَذَابَكَ الْجِدَّ ، إِنَّ عَذَابَكَ بِالْكَافِرِينَ مُلْحِقٌ",
+      "nota_imam_qunut": "Apabila imam membaca doa qunut, imam menukar lafaz mufrad (ahdini/hudayta) kepada jamak: 'اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ ، وَعَافِنَا فِيمَنْ عَافَيْتَ ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ ، وَقِنَا شَرَّ مَا قَضَيْتَ...' dan makmum mengaminkannya sehingga 'تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ' (selebihnya makmum membaca bersama imam atau diam)."
+    },
+    "2_9_tahiyat_awal_dan_tahiyat_akhir_serta_perbezaannya": {
+      "kaifiat_duduk_dan_isyarat_jari": {
+        "Syafii": [
+          "Tahiyat awal: Duduk Iftirasy. Tahiyat akhir: Duduk Tawarruk (mengeluarkan kaki kiri ke bawah kaki kanan, punggung kiri mencecah lantai, dan tapak kaki kanan ditegakkan).",
+          "Isyarat jari: Menggenggam jari kelingking, jari manis dan jari tengah tangan kanan, manakala ibu jari menyentuh jari tengah (membentuk bulatan) dan mengangkat jari telunjuk ketika menyebut 'إِلَّا اللَّهُ' tanpa menggerak-gerakkannya sehingga salam."
+        ],
+        "Maliki": [
+          "Duduk Tawarruk pada kedua-dua tahiyat (tahiyat awal dan tahiyat akhir).",
+          "Isyarat jari: Menggenggam jari kelingking, manis dan tengah, meluruskan ibu jari di sisi telunjuk, serta menggerak-gerakkan jari telunjuk ke kanan dan ke kiri secara sederhana sepanjang bacaan tasyahud."
+        ],
+        "Hanafi": [
+          "Duduk Iftirasy pada kedua-dua tahiyat (tahiyat awal dan tahiyat akhir) bagi lelaki; duduk tawarruk bagi wanita.",
+          "Isyarat jari: Mengangkat jari telunjuk ketika menyebut 'لَا إِلَهَ' dan menurunkannya kembali ketika menyebut 'إِلَّا اللَّهُ'."
+        ],
+        "Hanbali": [
+          "Tahiyat awal: Duduk Iftirasy. Tahiyat akhir: Duduk Tawarruk (khusus bagi solat yang mempunyai dua tasyahud).",
+          "Isyarat jari: Menggenggam jari kelingking dan manis, membentuk bulatan dengan ibu jari dan jari tengah, serta mengangkat jari telunjuk setiap kali menyebut lafaz Jalalah (Allah) tanpa menggerakkannya."
+        ],
+        "Zaidiyyah": [
+          "Tahiyat awal: Duduk Iftirasy. Tahiyat akhir: Duduk Tawarruk.",
+          "Isyarat jari: Mengangkat jari telunjuk ketika melafazkan syahadah dan menurunkannya selepas itu."
+        ]
+      },
+      "perbezaan_lafaz_tasyahud_mengikut_mazhab": {
+        "1_Syafii_Riwayat_Ibn_Abbas": {
+          "tahiyat_awal_penuh": "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ ، اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+          "tahiyat_akhir_penuh": "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ . اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ ، كَمَا صَلَّيْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ ، وَبَارِكْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ ، كَمَا بَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ ، فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "doa_selepas_selawat_tahiyat_akhir_sunat": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ ، وَمِنْ عَذَابِ الْقَبْرِ ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ ، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لَا إِلَهَ إِلَّا أَنْتَ"
+        },
+        "2_Hanafi_dan_Hanbali_Riwayat_Ibn_Masud": {
+          "perbezaan_utama": "Tiada perkataan 'الْمُبَارَكَاتُ' pada permulaan, menggunakan 'وَالطَّيِّبَاتُ' dengan huruf wau, dan akhir syahadah berbunyi 'عَبْدُهُ وَرَسُولُهُ'.",
+          "tahiyat_awal_penuh": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "tahiyat_akhir_penuh": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ . اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
+        },
+        "3_Maliki_Riwayat_Umar_Al_Khattab": {
+          "perbezaan_utama": "Bermula dengan 'التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ' dan berakhir dengan 'وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ'.",
+          "tahiyat_akhir_penuh": "التَّحِيَّاتُ لِلَّهِ ، الزَّاكِيَاتُ لِلَّهِ ، الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ . اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
+        },
+        "4_Zaidiyyah": {
+          "perbezaan_utama": " Menggunakan lafaz tasyahud riwayat Ahlul Bait / Ibn Mas'ud beserta selawat ke atas Nabi dan keluarga baginda dalam kedua-dua tahiyat.",
+          "tahiyat_akhir_penuh": "بِسْمِ اللَّهِ وَبِاللَّهِ وَالْحَمْدُ لِلَّهِ وَالْأَسْمَاءُ الْحُسْنَى كُلُّهَا لِلَّهِ ، التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ . اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
+        }
+      }
+    },
+    "2_10_salam_penutup_solat": {
+      "Syafii": [
+        "Salam pertama (menoleh ke kanan sehingga pipi kanan kelihatan dari belakang): Rukun solat. Lafaz wajib: 'السَّلَامُ عَلَيْكُمْ', sunat sempurna: 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ' (tidak sunat menambah 'wabarakatuh' menurut pendapat muktamad).",
+        "Salam kedua (menoleh ke kiri): Sunat hai'ah dengan lafaz yang sama."
+      ],
+      "Hanbali": [
+        "Kedua-dua salam (kanan dan kiri) adalah RUKUN solat dalam solat fardu (kecuali solat jenazah, cukup sekali salam).",
+        "Lafaz: 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ' ke kanan dan ke kiri."
+      ],
+      "Maliki": [
+        "Salam pertama (menoleh sedikit ke kanan sambil mengucap 'السَّلَامُ عَلَيْكُمْ') adalah rukun.",
+        "Bagi imam dan orang solat bersendirian, cukup satu salam sahaja. Bagi makmum, disunatkan menambah salam kedua kepada imam (jika imam di hadapan atau di kirinya) dan salam ketiga kepada makmum di sebelah kirinya."
+      ],
+      "Hanafi": [
+        "Salam pertama ke kanan dan salam kedua ke kiri hukumnya WAJIB (bukan rukun).",
+        "Lafaz: 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ' ke kanan dan ke kiri."
+      ],
+      "Zaidiyyah": [
+        "Dua kali salam ke kanan dan ke kiri: 'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ' (atau sehingga 'warahmatullah')."
+      ]
+    }
+  },
+  "bahagian_3_zikir_dan_doa_selepas_solat_penuh": {
+    "tatacara_umum_mengikut_mazhab_dan_sufi": {
+      "Syafii_dan_Sufi": [
+        "Disunatkan berzikir dan berdoa selepas solat fardu secara berjemaah atau bersendirian (menjaharkan sedikit untuk mengajar makmum kemudian memperlahankannya).",
+        "Imam disunatkan berpaling mengadap makmum (atau bahu kanan ke arah makmum dan bahu kiri ke arah kiblat).",
+        "Dalam tradisi Sufi, zikir selepas solat dilakukan dengan penuh hudhur (kehadiran hati), menyapu muka selepas berdoa, dan menyambungnya dengan wirid tarekat atau selawat serta istighfar."
+      ],
+      "Hanbali_dan_Hanafi": [
+        "Disunatkan berzikir secara perlahan (sirr) selepas selesai salam.",
+        "Imam tidak kekal menghadap kiblat selepas salam; disunatkan berpaling ke kanan atau ke kiri atau menghadap makmum."
+      ],
+      "Maliki": [
+        "Makruh mengangkat tangan ketika berdoa selepas solat fardu mengikut pendapat masyhur dalam mazhab (berdoa secara perlahan tanpa mengangkat tangan, manakala dalam solat sunat diharuskan)."
+      ],
+      "Zaidiyyah": [
+        "Disunatkan berzikir dan membaca tasbih Fatimah selepas setiap solat fardu sebelum berubah kedudukan duduk."
+      ]
+    },
+    "susunan_bacaan_zikir_selepas_solat_teks_arab_penuh": [
+      {
+        "urutan": 1,
+        "nama": "Istighfar (3 kali)",
+        "teks_arab_penuh": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ (٣ كالي)"
+      },
+      {
+        "urutan": 2,
+        "nama": "Doa Kesejahteraan",
+        "teks_arab_penuh": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ ، وَإِلَيْكَ يَعُودُ السَّلَامُ ، فَحَيِّنَا رَبَّنَا بِالسَّلَامِ ، وَأَدْخِلْنَا الْجَنَّةَ دَارَ السَّلَامِ ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ"
+      },
+      {
+        "urutan": 3,
+        "nama": "Tahlil & Penyerahan Mutlak (1 kali / 3 kali / 10 kali selepas Subuh & Maghrib)",
+        "teks_arab_penuh": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ . اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ ، وَلَا رَادَّ لِمَا قَضَيْتَ ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ"
+      },
+      {
+        "urutan": 4,
+        "nama": "Doa Memohon Pertolongan Ibadah",
+        "teks_arab_penuh": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ"
+      },
+      {
+        "urutan": 5,
+        "nama": "Ayat Kursi (Surah Al-Baqarah: 255) - Penuh",
+        "teks_arab_penuh": "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ"
+      },
+      {
+        "urutan": 6,
+        "nama": "Surah Al-Ikhlas, Al-Falaq & An-Nas (Al-Mu'awwidzat) - Penuh",
+        "teks_arab_penuh": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ (١) اللَّهُ الصَّمَدُ (٢) لَمْ يَلِدْ وَلَمْ يُولَدْ (٣) وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ (٤) ۝ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (١) مِنْ شَرِّ مَا خَلَقَ (٢) وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ (٣) وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (٤) وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ (٥) ۝ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ النَّاسِ (١) مَلِكِ النَّاسِ (٢) إِلَهِ النَّاسِ (٣) مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (٤) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (٥) مِنَ الْجِنَّةِ وَالنَّاسِ (٦)"
+      },
+      {
+        "urutan": 7,
+        "nama": "Tasbih, Tahmid, Takbir & Tahlil Genap 100 (Tasbih Fatimah)",
+        "teks_arab_penuh": "سُبْحَانَ اللَّهِ (٣٣ كالي) ، الْحَمْدُ لِلَّهِ (٣٣ كالي) ، اللَّهُ أَكْبَرُ (٣٣ كالي) ، تَمَامَ الْمِائَةِ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
+      },
+      {
+        "urutan": 8,
+        "nama": "Doa Penutup Selepas Solat Fardu (Lengkap)",
+        "teks_arab_penuh": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ حَمْدًا يُوَافِي نِعَمَهُ وَيُكَافِئُ مَزِيدَهُ ، يَا رَبَّنَا لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ ، اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ . اللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا وَلِوَالِدِينَا وَارْحَمْهُمَا كَمَا رَبَّيَانَا صِغَارًا ، وَلِجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ . اللَّهُمَّ إِنَّا نَسْأَلُكَ سَلَامَةً فِي الدِّينِ ، وَعَافِيَةً فِي الْجَسَدِ ، وَزِيَادَةً فِي الْعِلْمِ ، وَبَرَكَةً فِي الرِّزْقِ ، وَتَوْبَةً قَبْلَ الْمَوْتِ ، وَرَحْمَةً عِنْدَ الْمَوْتِ ، وَمَغْفِرَةً بَعْدَ الْمَوْتِ ، اللَّهُمَّ هَوِّنْ عَلَيْنَا فِي سَكَرَاتِ الْمَوْتِ ، وَالنَّجَاةَ مِنَ النَّارِ ، وَالْعَفْوَ عِنْدَ الْحِسَابِ . رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ . وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
+      }
+    ]
+  }
+}

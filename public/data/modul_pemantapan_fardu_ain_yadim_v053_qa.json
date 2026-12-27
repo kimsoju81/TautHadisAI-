@@ -1,0 +1,258 @@
+{
+  "tajuk_topik": "Modul Pemantapan Pelaksanaan Fardu Ain (YADIM, Edisi Kemas Kini 2019 — Modul 1 hingga Modul 12)",
+  "ringkasan_teks_tersusun": "Modul Pemantapan Pelaksanaan Fardu Ain terbitan Yayasan Dakwah Islamiah Malaysia (YADIM, Edisi Kemas Kini 2019) menghimpunkan panduan lengkap amalan asas Fardu Ain dan Fardu Kifayah mengikut pegangan Mazhab Syafi’i serta perbandingan mazhab muktabar pada beberapa isu terpilih. Kandungannya merangkumi 12 modul utama: (1) Bersuci, Wuduk dan Tayamum; (2) Menunaikan Sembahyang; (3) Wirid, Zikir dan Doa Selepas Sembahyang; (4) Tahsin Ayat-Ayat Lazim; (5) Muafiq dan Masbuk; (6) Solat Jamak dan Qasar; (7) Solat Berjemaah; (8) Mengimamkan Solat Berjemaah; (9) Khutbah Jumaat; (10) Pengurusan Jenazah; (11) Talkin; serta (12) Tahlil dan Doa Arwah.",
+  "senarai_soal_jawab": [
+    {
+      "id": 1,
+      "soalan": "Apakah hukum bersuci serta pembahagian jenis air dan ukuran dua kolah dalam Modul 1 (Bersuci, Wuduk dan Tayamum)?",
+      "jawapan_tersusun": "Bersuci daripada hadas dan najis adalah wajib bagi memastikan ibadah seperti solat dan tawaf menjadi sah. Air terbahagi kepada empat bahagian: (1) Air Mutlak (suci lagi menyucikan seperti air hujan, laut, sungai, perigi, mata air, salji dan embun); (2) Air Musta’mal atau air yang berubah kerana bercampur benda suci (suci pada dirinya tetapi tidak sah digunakan untuk menyucikan hadas atau najis); (3) Air Mutanajis (air kurang daripada dua kolah yang terkena najis walaupun tidak berubah, atau air dua kolah ke atas yang berubah bau, rasa atau warna kerana najis); dan (4) Air Musyammas (air dalam bekas logam selain emas dan perak yang terdedah kepada panas matahari di negeri panas, hukumnya suci lagi menyucikan tetapi makruh digunakan pada anggota badan). Ukuran dua kolah ialah kira-kira 9 tin minyak tanah (sekitar 216–270 liter), atau kolah empat segi berukuran 1¼ hasta panjang, lebar dan dalam, atau kolah bulat bergaris pusat 1 hasta dengan kedalaman 2¼ hasta.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan dengan fiqh taharah Mazhab Syafi’i (pembahagian 4 jenis air dan had dua kolah / qullatayn). Terdapat perbezaan pendapat dengan Mazhab Maliki yang menilai perubahan sifat air tanpa menghadkan ukuran dua kolah."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Baqarah (2:222); Surah Al-Muddathir (74:4); Surah Al-Anfal (8:11)",
+          "catatan": "Dalil tuntutan bersuci dinyatakan dalam Surah Al-Baqarah ayat 222 ('Sesungguhnya Allah mengasihi orang-orang yang banyak bertaubat dan mengasihi orang-orang yang sentiasa mensucikan diri') dan Surah Al-Muddathir ayat 4 ('Dan pakaianmu, maka hendaklah engkau bersihkan')."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis air dua kolah (إِذَا بَلَغَ الْمَاءُ قُلَّتَيْنِ لَمْ يَحْمِلِ الْخَبَثَ) — Riwayat Abu Daud, Al-Tirmidzi, Al-Nasa’i, Ibnu Majah & disahihkan oleh Ibnu Khuzaimah dan Ibnu Hibban; Hadis kesucian air laut — Riwayat Malik, Abu Daud & Al-Tirmidzi (Sahih).",
+          "catatan": "Hadis dua kolah menjadi sandaran utama Mazhab Syafi’i dalam menentukan ketahanan air daripada najis."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "soalan": "Bagaimanakah pembahagian tiga jenis najis dan cara menyucikannya serta syarat istinjak dengan batu?",
+      "jawapan_tersusun": "Najis terbahagi kepada tiga bahagian: (1) Najis Mughallazah (najis berat iaitu anjing, babi dan keturunannya), disucikan dengan membuang ain najis terlebih dahulu kemudian dibasuh tujuh kali dengan air mutlak yang salah satunya dicampur dengan tanah yang suci; (2) Najis Mukhaffafah (najis ringan iaitu air kencing kanak-kanak lelaki bawah dua tahun yang hanya minum susu ibu), disucikan dengan memercikkan air mutlak sehingga meliputi tempat terkena najis selepas dilap; dan (3) Najis Mutawassitah (najis pertengahan seperti darah, nanah, muntah, tahi, air kencing dan bangkai), terbahagi kepada najis ’Ainiyyah (ada warna, bau dan rasa) dan najis Hukmiyyah (tiada kesan warna, bau dan rasa), disucikan dengan membuang ain najis dan mengalirkan air mutlak sehingga hilang bau, warna dan rasa. Bagi istinjak, afdal menggabungkan tiga biji batu (atau benda kesat) diikuti air, atau memadai dengan batu sahaja jika memenuhi syarat: najis belum kering, tidak beralih daripada tempat keluar, dan tidak terkena benda basah lain.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan sepenuhnya dengan ketetapan Mazhab Syafi’i mengenai pembahagian tiga peringkat najis dan kaedah sertu (7 basuhan termasuk sekali air tanah)."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Muddathir (74:4); Surah Al-Ma’idah (5:3)",
+          "catatan": "Berkaitan tuntutan membersihkan pakaian daripada najis dan pengharaman bangkai, darah serta daging babi."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis basuhan jilatan anjing 7 kali yang awalnya dengan tanah — Riwayat Muslim (No. 279) & Al-Bukhari; Hadis air kencing bayi lelaki dipercikkan air — Riwayat Al-Bukhari (No. 223) & Muslim; Hadis istinjak dengan tiga batu — Riwayat Muslim & Abu Daud.",
+          "catatan": "Semua kaedah penyucian tiga jenis najis dan istinjak mempunyai sandaran hadis sahih."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "soalan": "Apakah rukun wuduk, perkara yang membatalkan wuduk, serta rukun tayamum dan perbandingan mazhab tentang tayamum?",
+      "jawapan_tersusun": "Rukun wuduk mengikut Mazhab Syafi’i ada enam: (1) Niat ketika mula membasuh muka; (2) Membasuh seluruh muka; (3) Membasuh kedua-dua tangan hingga ke siku; (4) Menyapu sebahagian daripada kepala; (5) Membasuh kedua-dua kaki hingga ke buku lali; dan (6) Tertib. Perkara yang membatalkan wuduk ada lima: keluar sesuatu daripada qubul atau dubur, hilang akal (tidur tidak tetap punggung, pengsan, gila, mabuk), bersentuhan kulit lelaki dan perempuan ajnabi tanpa lapik, serta menyentuh kemaluan atau lingkaran dubur manusia dengan tapak tangan/perut jari. Bagi Tayamum, rukunnya ada lima: (1) Niat membolehkan solat; (2) Menyapu muka dengan debu tanah suci; (3) Menyapu kedua-dua tangan hingga ke siku; (4) Menertibkan dua sapuan; dan (5) Memindahkan debu tanah ke anggota. Dari sudut perbandingan mazhab: Mazhab Syafi’i dan Maliki menetapkan satu tayamum hanya untuk satu solat fardu (dan beberapa solat sunat), manakala Mazhab Hanafi membolehkan satu tayamum untuk beberapa solat fardu selagi belum batal; Mazhab Syafi’i dan Hanafi mewajibkan sapuan tangan hingga ke siku, manakala Mazhab Hanbali (dan riwayat hadis Ammar) memadai hingga pergelangan tangan.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "perbezaan_pendapat",
+          "catatan": "Modul menyenaraikan hukum Mazhab Syafi’i sebagai asas dan menyertakan jadual perbandingan 4 mazhab (Syafi’i, Hanafi, Maliki, Hanbali) berkenaan tayamum dan had sapuan tangan."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Ma’idah (5:6); Surah Al-Nisa’ (4:43)",
+          "catatan": "Surah Al-Ma’idah ayat 6 menjelaskan kefarduan basuhan anggota wuduk, mandi janabah, serta rukhsah tayamum dengan debu tanah yang baik (صَعِيدًا طَيِّبًا)."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis sifat wuduk Nabi SAW — Riwayat Al-Bukhari & Muslim; Hadis tayamum Ammar bin Yasir — Riwayat Al-Bukhari (No. 338) & Muslim (No. 368); Hadis doa selepas wuduk dibuka 8 pintu syurga — Riwayat Muslim (No. 234).",
+          "catatan": "Doa selepas wuduk dan kaifiat tayamum sabit dalam Sahih Muslim dan Sahih Al-Bukhari."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "soalan": "Apakah enam sebab mandi wajib (janabah), dua rukun mandi wajib, dan perkara yang diharamkan ketika berhadas besar?",
+      "jawapan_tersusun": "Enam sebab yang mewajibkan mandi ialah: (1) Bersetubuh walaupun tidak keluar air mani; (2) Keluar air mani; (3) Mati (selain syahid dunia akhirat); (4) Haid; (5) Nifas; dan (6) Wiladah (melahirkan anak). Rukun mandi wajib ada dua perkara (atau tiga jika diasingkan): (1) Niat mengangkat hadas besar ketika air mula mengenai anggota badan; (2) Menghilangkan najis pada badan terlebih dahulu (jika ada); dan (3) Meratakan air mutlak ke seluruh anggota zahir badan termasuk kulit dan pangkal rambut/bulu. Bagi orang yang berjunub, diharamkan lima perkara: menunaikan solat, melakukan tawaf, menyentuh atau membawa mushaf Al-Quran, membaca Al-Quran dengan niat tilawah, dan berhenti/duduk di dalam masjid. Bagi wanita yang sedang haid atau nifas, ditambah lagi larangan berpuasa, bersetubuh, dan bersedap-sedapan di antara pusat dan lutut.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan dengan ketetapan fiqh Mazhab Syafi’i mengenai sebab, rukun, sunat mandi wajib, dan larangan hadas besar."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Ma’idah (5:6); Surah Al-Baqarah (2:222); Surah Al-Nisa’ (4:43)",
+          "catatan": "Surah Al-Ma’idah ayat 6 ('Dan jika kamu berjunub maka bersucilah') dan Surah Al-Baqarah ayat 222 (larangan mendekati isteri ketika haid sehingga suci)."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis sifat mandi janabah Nabi SAW daripada Aisyah dan Maimunah r.a. — Riwayat Al-Bukhari (No. 248, 257) & Muslim (No. 316, 317); Hadis bertemu dua khitan wajib mandi — Riwayat Muslim (No. 348).",
+          "catatan": "Kaifiat mandi wajib dan sebab-sebabnya sepadan dengan hadis-hadis sahih."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "soalan": "Apakah 13 rukun sembahyang, 3 sunat ab’adh, 20 sunat hai’ah, serta hukum sujud sahwi, sujud sajadah dan sujud syukur dalam Modul 2?",
+      "jawapan_tersusun": "Dalam Modul 2, 13 rukun sembahyang ialah: (1) Niat; (2) Berdiri betul bagi yang mampu dalam solat fardu; (3) Takbiratul ihram; (4) Membaca Surah Al-Fatihah; (5) Rukuk serta tamakninah; (6) Iktidal serta tamakninah; (7) Sujud dua kali serta tamakninah; (8) Duduk antara dua sujud serta tamakninah; (9) Duduk tahiyat akhir; (10) Membaca tahiyat akhir; (11) Membaca selawat ke atas Nabi SAW dalam tahiyat akhir; (12) Memberi salam pertama; dan (13) Tertib. Tiga Sunat Ab’adh (yang dituntut Sujud Sahwi sebelum salam jika ditinggalkan) ialah: (1) Tahiyat awal (duduk, bacaan tahiyat & selawat ke atas Nabi SAW); (2) Bacaan Qunut pada solat Subuh dan Witir separuh kedua Ramadan; serta (3) Selawat ke atas keluarga Nabi SAW pada tahiyat akhir dan selepas qunut. Sunat Hai’ah pula adalah amalan sunat seperti mengangkat tangan ketika takbir, membaca doa iftitah, ta’awwudz, amin, surah, tasbih rukuk dan sujud, serta duduk iftirasy dan tawarruk yang tidak perlu diganti dengan sujud sahwi jika tertinggal. Sujud Sajadah disunatkan ketika membaca atau mendengar 15 tempat ayat sajadah di dalam atau di luar solat, manakala Sujud Syukur disunatkan di luar solat sahaja apabila mendapat nikmat atau terlepas daripada bala.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan dengan pembahagian 13 rukun solat, Sunat Ab’adh dan Sunat Hai’ah dalam Mazhab Syafi’i (seperti dalam Safinat al-Najah dan Minhaj al-Talibin)."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Hajj (22:77); Surah Al-Nisa’ (4:103); 15 Ayat Sajadah (Al-A’raf:206, Al-Ra’d:15, Al-Nahl:49–50, Al-Isra’:107–109, Maryam:58, Al-Hajj:18 & 77, Al-Furqan:60, Al-Naml:25–26, Al-Sajdah:15, Sad:24, Fussilat:37–38, Al-Najm:62, Al-Insyiqaq:21, Al-’Alaq:19)",
+          "catatan": "Perintah rukuk dan sujud serta senarai ayat sajadah bertepatan dengan mushaf Al-Quran."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis 'Solatlah kamu sebagaimana kamu melihat aku solat' — Riwayat Al-Bukhari (No. 631); Hadis rukun solat & tamakninah (hadis Musi’ صلاته) — Riwayat Al-Bukhari (No. 757) & Muslim (No. 397); Hadis Sujud Sahwi — Riwayat Al-Bukhari & Muslim; Hadis Sujud Syukur Abu Bakrah — Riwayat Abu Daud & Ibnu Majah.",
+          "catatan": "Semua rukun solat dan tiga jenis sujud berasaskan hadis-hadis sahih dan hasan."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "soalan": "Bagaimanakah susunan wirid, zikir dan doa selepas sembahyang dalam Modul 3 serta surah-surah Tahsin Ayat Lazim dalam Modul 4?",
+      "jawapan_tersusun": "Modul 3 menyusun amalan wirid selepas solat bermula dengan istighfar 3 kali, tahlil ('La ilaha illallah wahdahu la syarika lah...'), doa perlindungan daripada api neraka ('Allahumma ajirna minan-nar' 7 kali pada Subuh dan Maghrib), bacaan 'Allahumma antas-salam wa minkas-salam...', Surah Al-Fatihah, Tuhan Yang Maha Esa (Al-Baqarah: 163), Ayat Kursi (Al-Baqarah: 255), Al-Baqarah ayat 285–286, Ali ’Imran ayat 18–19 dan 26–27, Surah Al-Ikhlas, Al-Falaq dan Al-Nas, diikuti tasbih ('Subhanallah' 33 kali), tahmid ('Alhamdulillah' 33 kali), takbir ('Allahu Akbar' 33 kali) dan digenapkan 100 dengan tahlil, kemudian diakhiri dengan doa selepas solat yang merangkumi pujian kepada Allah, selawat dan permohonan kebaikan dunia serta akhirat. Modul 4 pula menyenaraikan teks penuh untuk tahsin bacaan 22 surah lazim daripada Surah Al-Fatihah dan Surah Al-Duha sehingga Surah Al-Nas.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Amalan wirid dan doa selepas solat secara berjemaah atau bersendirian adalah sunat dan diamalkan secara meluas dalam tradisi ulama Mazhab Syafi’i."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Baqarah (2:163, 2:255, 2:285–286); Surah Ali ’Imran (3:18–19, 3:26–27); Juzuk ’Amma (Surah Al-Duha hingga Surah Al-Nas)",
+          "catatan": "Ayat-ayat Al-Quran dalam susunan wirid dan Modul 4 sepadan sepenuhnya dengan teks Rasm Uthmani."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis istighfar 3x & 'Allahumma antas-salam...' — Riwayat Muslim (No. 591); Hadis Tasbih 33x, Tahmid 33x, Takbir 33x & genap 100 — Riwayat Muslim (No. 597); Hadis bacaan Ayat Kursi selepas setiap solat fardu — Riwayat Al-Nasa’i dalam Al-Sunan Al-Kubra & Al-Thabrani; Hadis Al-Mu’awwidzat selepas solat — Riwayat Abu Daud & Al-Nasa’i.",
+          "catatan": "Zikir-zikir teras selepas solat adalah sabit daripada hadis sahih dan hasan."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "soalan": "Apakah perbezaan antara makmum Muafiq dan makmum Masbuk serta hukum-hakam berkaitan keduanya dalam Modul 5?",
+      "jawapan_tersusun": "Makmum Muafiq ialah makmum yang sempat berdiri bersama imam dalam masa yang mencukupi untuk menghabiskan bacaan Surah Al-Fatihah dengan kadar bacaan sederhana sebelum imam rukuk. Jika makmum muafiq mempunyai keuzuran (seperti bacaan lambat secara semula jadi atau terlupa membaca Al-Fatihah sehingga imam rukuk), dia dimaafkan ketinggalan sehingga tiga rukun panjang (Rukuk, Sujud Pertama, dan Sujud Kedua; manakala Iktidal dan Duduk antara dua sujud dikira rukun pendek) untuk menyempurnakan Al-Fatihah; jika ketinggalan lebih tiga rukun panjang, dia wajib memilih sama ada berniat mufaraqah (berpisah daripada imam) atau mengikut pergerakan imam pada tempatnya dan menambah satu rakaat selepas imam memberi salam. Jika tiada keuzuran, makmum muafiq batal solatnya jika ketinggalan dua rukun fi’li dengan sengaja. Makmum Masbuk pula ialah makmum yang masuk solat lewat dan tidak sempat mempunyai masa yang cukup untuk menghabiskan bacaan Al-Fatihah bersama imam. Makmum masbuk hendaklah membaca Al-Fatihah sekadar yang sempat; apabila imam rukuk, dia wajib terus rukuk bersama imam (baki Al-Fatihah ditanggung oleh imam) dan mendapat rakaat tersebut jika sempat rukuk bersama imam dengan tamakninah sebelum imam bangkit daripada rukuk. Walau bagaimanapun, jika masbuk sibuk membaca doa iftitah (sunat) sehingga tidak sempat membaca Al-Fatihah dengan kadar bilangan huruf doa iftitah itu, dia wajib membaca Al-Fatihah sekadar kadar huruf tersebut terlebih dahulu.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Perincian hukum Muafiq dan Masbuk, kiraan 3 rukun panjang, serta isu masbuk sibuk membaca sunat (doa iftitah) adalah ketetapan muktamad dalam fiqh Mazhab Syafi’i (Rujuk Minhaj al-Talibin, Tuhfat al-Muhtaj & Nihayat al-Muhtaj)."
+        },
+        "modul_al_quran": {
+          "status": "tiada_kaitan_langsung",
+          "rujukan": "Surah Al-Nisa’ (4:102) — prinsip umum mengikut imam dalam solat berjemaah",
+          "catatan": "Perincian teknikal muafiq dan masbuk dihuraikan melalui hadis dan ijtihad fuqaha."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis 'Sesungguhnya imam itu dijadikan untuk diikuti; apabila dia bertakbir maka bertakbirlah kamu, dan apabila dia rukuk maka rukuklah kamu' — Riwayat Al-Bukhari (No. 689) & Muslim (No. 411); Hadis Abu Bakrah r.a. rukuk mendapatkan rakaat ('Zada-kallahu hirsan wa la ta’ud') — Riwayat Al-Bukhari (No. 783); Hadis 'Sesiapa yang sempat rukuk daripada solat, maka dia telah mendapat rakaat tersebut' — Riwayat Abu Daud (No. 893).",
+          "catatan": "Prinsip mendapat rakaat dengan sempat rukuk bersama imam bersandarkan hadis sahih."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "soalan": "Apakah syarat-syarat Solat Jamak (Taqdim, Takhir dan Jamak kerana Hujan) serta syarat Solat Qasar dan tempoh musafir dalam Modul 6?",
+      "jawapan_tersusun": "Solat Jamak membolehkan penggabungan Zuhur dengan Asar, atau Maghrib dengan Isyak. Syarat Jamak Taqdim ada empat: (1) Tertib iaitu memulakan dengan solat pemilik waktu pertama (Zuhur atau Maghrib); (2) Berniat jamak di dalam solat pertama sebelum memberi salam (afdal semasa takbiratul ihram); (3) Muwalat (berturut-turut tanpa diselangi jarak masa yang lama antara dua solat); dan (4) Berkekalan musafir sehingga takbiratul ihram solat kedua. Syarat Jamak Takhir ada dua: (1) Berniat jamak takhir di dalam waktu solat pertama sebelum waktu pertama tamat; dan (2) Berkekalan musafir sehingga selesai kedua-dua solat. Jamak kerana hujan pula diharuskan bagi orang bermukim secara Jamak Taqdim sahaja bagi solat berjemaah di masjid/surau yang jauh dengan syarat hujan membasahi pakaian ketika takbiratul ihram kedua-dua solat dan ketika salam solat pertama. Bagi Solat Qasar (memendekkan solat 4 rakaat iaitu Zuhur, Asar dan Isyak menjadi 2 rakaat), syaratnya ialah musafir bukan bertujuan maksiat dengan jarak perjalanan sekurang-kurangnya 2 marhalah (~90 km), mengetahui destinasi, dan tidak berimamkan imam yang solat tamam (4 rakaat). Musafir terputus apabila berniat tinggal di suatu tempat selama 4 hari atau lebih (tidak termasuk hari sampai dan hari keluar); jika berhenti 3 hari atau kurang, boleh terus jamak dan qasar; dan jika berhenti kerana urusan yang belum pasti bila selesai (dijangka selesai setiap hari), diharuskan qasar dan jamak sehingga maksimum 18 hari.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Semua syarat Jamak Taqdim (4 syarat), Jamak Takhir (2 syarat), Jamak kerana hujan (Taqdim sahaja), jarak 2 marhalah, serta had mukim 4 hari dan 18 hari bagi urusan tergantung adalah ketetapan muktamad Mazhab Syafi’i."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Nisa’ (4:101)",
+          "catatan": "Ayat 101 Surah Al-Nisa’ ('Dan apabila kamu musafir di muka bumi, maka kamu tidaklah berdosa memendekkan solat...') adalah dalil asal pensyariatan solat qasar."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis qasar solat sebagai sedekah daripada Allah — Riwayat Muslim (No. 686); Hadis Nabi SAW menjamakkan solat ketika musafir Tabuk — Riwayat Al-Bukhari (No. 1111) & Muslim (No. 706); Hadis Ibn ’Abbas Nabi SAW menjamakkan solat di Madinah (ditafsirkan oleh Imam al-Syafi’i kerana keuzuran hujan) — Riwayat Al-Bukhari & Muslim; Hadis Nabi SAW tinggal 19/18 hari ketika pembukaan Makkah sambil mengqasarkan solat — Riwayat Al-Bukhari & Abu Daud.",
+          "catatan": "Semua hukum jamak, qasar dan tempoh 18 hari mempunyai sandaran hadis yang jelas."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "soalan": "Bagaimanakah perbandingan hukum solat fardu berjemaah mengikut empat mazhab, syarat sah berjemaah, syarat menjadi imam, dan cara Istikhlaf (menggantikan imam yang batal) dalam Modul 7 dan Modul 8?",
+      "jawapan_tersusun": "Mengikut Modul 7, ulama empat mazhab berbeza pendapat tentang hukum solat fardu lima waktu secara berjemaah bagi lelaki yang berkemampuan: (1) Mazhab Hanbali menyatakan Fardu Ain (tetapi sah solat jika dilakukan bersendirian dengan berdosa jika tanpa uzur); (2) Mazhab Hanafi dan Maliki menyatakan Sunat Muakkad; manakala (3) Mazhab Syafi’i menyatakan Fardu Kifayah bagi penduduk sesuatu tempat supaya syiar Islam zahir. Antara syarat sah solat berjemaah ialah makmum berniat mengikut imam, makmum tidak mendahului kedudukan tumit imam, mengetahui pergerakan imam, tidak mendahului atau melambatkan dua rukun fi’li daripada imam tanpa uzur, dan bersatu aturan solat. Syarat sah menjadi imam pula ialah Islam, berakal, baligh (sah kanak-kanak mumaiyiz untuk solat selain Jumaat walaupun makruh bagi makmum baligh), lelaki apabila makmumnya lelaki, suci daripada hadas dan najis, baik bacaan Al-Fatihah (tidak ’ummi bagi makmum qari), dan bukan sedang mengikut imam lain. Apabila imam terbatal di tengah solat, boleh dilakukan Istikhlaf (penggantian imam) dengan seorang makmum di belakangnya maju menggantikan imam sebelum makmum melakukan satu rukun penuh secara sendirian. Modul 8 turut menggariskan 16 etika imam termasuk meluruskan saf, meringankan solat sambil menjaga kesempurnaan rukun, dan menunggu makmum yang baru masuk ketika rukuk rakaat pertama.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "perbezaan_pendapat",
+          "catatan": "Modul menerangkan perbezaan pendapat 4 mazhab mengenai hukum solat berjemaah (Hanbali: Fardu Ain; Hanafi & Maliki: Sunat Muakkad; Syafi’i: Fardu Kifayah) serta menghuraikan syarat berjemaah dan kaedah Istikhlaf mengikut Mazhab Syafi’i."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Nisa’ (4:102); Surah Al-Jumu’ah (62:9); Surah Al-Baqarah (2:43)",
+          "catatan": "Pensyariatan solat berjemaah walaupun dalam keadaan perang (Solat Khauf dalam Al-Nisa’: 102) menunjukkan keteguhan tuntutan berjemaah."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis kelebihan solat berjemaah 27 darjat — Riwayat Al-Bukhari (No. 645) & Muslim (No. 650); Hadis 'Hendaklah yang mengimamkan suatu kaum itu orang yang paling baik bacaan Kitab Allah...' — Riwayat Muslim (No. 673); Hadis meluruskan saf — Riwayat Al-Bukhari (No. 723) & Muslim (No. 433); Hadis imam meringankan solat kerana ada yang lemah dan tua — Riwayat Al-Bukhari (No. 703) & Muslim (No. 467).",
+          "catatan": "Keutamaan imam, pelurusan saf dan keringanan bacaan imam bertepatan dengan hadis sahih."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "soalan": "Apakah lima rukun dan sebelas syarat dua Khutbah Jumaat dalam Modul 9?",
+      "jawapan_tersusun": "Lima rukun Khutbah Jumaat (yang wajib ada pada khutbah pertama dan kedua kecuali doa yang khusus pada khutbah kedua) mengikut Mazhab Syafi’i ialah: (1) Memuji Allah SWT dengan lafaz 'Alhamdulillah' atau seumpamanya; (2) Berselawat ke atas Nabi Muhammad SAW; (3) Berpesan kepada jemaah supaya bertakwa kepada Allah SWT; (4) Membaca sekurang-kurangnya satu ayat Al-Quran yang memberi makna sempurna pada salah satu daripada dua khutbah (afdal pada khutbah pertama); dan (5) Mendoakan kaum mukminin dan mukminat berkaitan urusan akhirat pada khutbah kedua. Sebelas syarat sah dua khutbah pula ialah: khatib seorang lelaki, suci daripada hadas kecil dan besar, suci pakaian/badan/tempat daripada najis, menutup aurat, berdiri ketika berkhutbah bagi yang mampu, duduk sebentar di antara dua khutbah sekadar tamakninah, muwalat (berturut-turut antara dua khutbah dan antara khutbah dengan solat Jumaat), rukun-rukun khutbah disampaikan dalam bahasa Arab, didengari oleh sekurang-kurangnya 40 orang ahli Jumaat yang bermastautin, dan dilaksanakan dalam waktu Zuhur.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan sepenuhnya dengan 5 rukun dan 11 syarat sah dua khutbah Jumaat dalam fiqh Mazhab Syafi’i (seperti dalam Al-Majmu’ dan Minhaj al-Talibin oleh Imam al-Nawawi)."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Jumu’ah (62:9)",
+          "catatan": "Firman Allah: 'Maka bersegeralah kamu kepada mengingati Allah (mendengar khutbah dan menunaikan solat Jumaat)...'"
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis Jabir bin Samurah: 'Rasulullah SAW menyampaikan dua khutbah, Baginda duduk di antara keduanya, membaca Al-Quran dan memberi peringatan kepada manusia' — Riwayat Muslim (No. 862); Hadis Jabir bin ’Abdillah tentang sifat khutbah Nabi SAW — Riwayat Muslim (No. 867).",
+          "catatan": "Rukun-rukun khutbah dan duduk di antara dua khutbah diambil daripada sifat khutbah Rasulullah SAW dalam Sahih Muslim."
+        }
+      }
+    },
+    {
+      "id": 11,
+      "soalan": "Bagaimanakah panduan lengkap Pengurusan Jenazah (memandikan, mengkafankan, 7 rukun Solat Jenazah dan mengebumikan) dalam Modul 10?",
+      "jawapan_tersusun": "Pengurusan jenazah melibatkan empat kewajipan Fardu Kifayah: (1) Memandikan jenazah: dilakukan di tempat tertutup oleh waris atau petugas amanah yang sama jantina, dengan meratakan air mutlak ke seluruh tubuh selepas membersihkan najis dan menekan perut secara lembut, disunatkan wuduk serta basuhan ganjil menggunakan air daun bidara/sabun dan air kapur barus pada basuhan terakhir; (2) Mengkafankan jenazah: sekurang-kurangnya sehelai kain yang menutup seluruh tubuh, manakala yang sempurna (sunat) ialah tiga helai kain putih bagi lelaki dan lima helai bagi perempuan (kain sarung, baju kurung, tudung kepala, dan dua helai kain pembungkus); (3) Menyolatkan jenazah: mempunyai tujuh rukun iaitu (a) Niat, (b) Berdiri bagi yang mampu, (c) Empat kali takbir termasuk takbiratul ihram, (d) Membaca Surah Al-Fatihah selepas takbir pertama, (e) Membaca selawat ke atas Nabi SAW selepas takbir kedua, (f) Mendoakan mayat ('Allahummaghfir lahu warhamhu...') selepas takbir ketiga, dan (g) Memberi salam selepas takbir keempat; serta (4) Mengebumikan jenazah: wajib ditanam di dalam kubur (afdal liang lahad jika tanah keras, atau liang syaq jika tanah lembut) dengan membaringkan jenazah di atas rusuk kanan menghadap kiblat.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "sepadan",
+          "catatan": "Sepadan sepenuhnya dengan ketetapan Fardu Kifayah pengurusan jenazah dan 7 rukun Solat Jenazah dalam Mazhab Syafi’i."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Ali ’Imran (3:185); Surah Al-Mursalat (77:25–26); Surah Ta-Ha (20:55)",
+          "catatan": "Mengingati hakikat kematian dan pengembalian manusia ke dalam bumi."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis memandikan jenazah dengan air dan bidara secara ganjil (3 atau 5 kali) serta kapur barus pada akhir — Riwayat Al-Bukhari (No. 1253) & Muslim (No. 939); Hadis Nabi SAW dikafankan dengan 3 helai kain putih — Riwayat Al-Bukhari (No. 1264) & Muslim (No. 941); Hadis Solat Jenazah 4 takbir dan doa mayat ('Allahummaghfir lahu warhamhu...') — Riwayat Muslim (No. 963); Hadis doa ziarah orang sakit 7 kali ('As’alullahal-’Azim Rabbal-’Arsyil-’Azim an yasyfiyaka') — Riwayat Abu Daud & Al-Tirmidzi.",
+          "catatan": "Tatacara memandikan, mengkafankan, dan menyolatkan jenazah sabit dengan hadis-hadis sahih."
+        }
+      }
+    },
+    {
+      "id": 12,
+      "soalan": "Apakah hukum dan sandaran amalan membaca Talkin (Modul 11) serta Tahlil dan Doa Arwah (Modul 12)?",
+      "jawapan_tersusun": "Dalam Modul 11, hukum membacakan talkin kepada mayat dewasa (mukalaf) selepas selesai dikebumikan adalah sunat menurut para ulama Mazhab Syafi’i (seperti Imam al-Nawawi dalam Al-Majmu’ dan Al-Adzkar) dan Mazhab Hanbali, bertujuan memberi peringatan kepada yang hidup serta mendoakan keteguhan iman bagi si mati ketika disoal di dalam kubur. Dalam Modul 12, amalan majlis Tahlil dan Doa Arwah menghimpunkan bacaan ayat-ayat suci Al-Quran (Al-Fatihah, Al-Ikhlas, Al-Falaq, Al-Nas, awal dan akhir Al-Baqarah, Ayat Kursi), istighfar, selawat ke atas Nabi SAW, zikir tahlil ('La ilaha illallah') serta doa memohon keampunan dan menghadiahkan pahala bacaan serta doa kepada roh kaum muslimin yang telah meninggal dunia.",
+      "semak_silang": {
+        "modul_mazhab": {
+          "status": "perbezaan_pendapat",
+          "catatan": "Hukum talkin selepas pengebumian adalah sunat menurut muktamad ulama muta’akhkhirin Mazhab Syafi’i (Imam al-Nawawi, Ibnu Hajar al-Haitami, al-Ramli) dan sebahagian ulama Hanbali serta Maliki. Mengenai sampai pahala doa dan sedekah kepada si mati adalah ijmak, manakala hadiah pahala bacaan Al-Quran diterima oleh jumhur ulama (Hanafi, Hanbali, Maliki dan ulama muta’akhkhirin Syafi’i apabila disertakan doa 'Allahumma awsil thawaba ma qara’nahu...')."
+        },
+        "modul_al_quran": {
+          "status": "sepadan",
+          "rujukan": "Surah Al-Hasyr (59:10); Surah Al-Tur (52:21); Surah Al-Dhariyat (51:55)",
+          "catatan": "Surah Al-Hasyr ayat 10 ('Wahai Tuhan kami! Ampunkanlah dosa kami dan dosa saudara-saudara kami yang mendahului kami dalam iman') dan Surah Al-Dhariyat ayat 55 ('Dan tetaplah memberi peringatan, kerana sesungguhnya peringatan itu memberi manfaat kepada orang-orang yang beriman')."
+        },
+        "modul_kitab_hadis": {
+          "status": "sepadan",
+          "rujukan": "Hadis Uthman bin ’Affan r.a. bahawa Nabi SAW apabila selesai mengebumikan mayat, Baginda berdiri di kuburnya lalu bersabda: 'Mohonlah keampunan untuk saudara kamu dan mohonlah keteguhan (al-tathbit) untuknya, kerana sesungguhnya dia sekarang sedang disoal' — Riwayat Abu Daud (No. 3221) & Al-Hakim (Sahih); Hadis Abu Umamah tentang talkin — Riwayat Al-Thabrani dalam Al-Mu’jam Al-Kabir (No. 7979, dinilai Daif pada sanadnya tetapi diperkuat dengan syawahid menurut Al-Hafiz Ibnu Hajar dalam Al-Talkhis Al-Habir dan Imam Al-Nawawi dalam Al-Adzkar).",
+          "catatan": "Hadis Uthman bin ’Affan r.a. dalam Sunan Abu Daud adalah sahih sebagai asas mendoakan keteguhan si mati di sisi kubur, manakala riwayat lafaz talkin Abu Umamah dijelaskan statusnya secara telus mengikut ulama hadis Mazhab Syafi’i."
+        }
+      }
+    }
+  ]
+}

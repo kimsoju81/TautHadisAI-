@@ -1,0 +1,1074 @@
+{
+  "amalan_bidaah_hasanah_mazhab_syafii": [
+    {
+      "id": 1,
+      "amalan": "Sambutan Maulidur Rasul (Memperingati Kelahiran Nabi SAW)",
+      "huraian_ringkas": "Mengadakan majlis selawat, ceramah sirah, dan jamuan makan sempena bulan Rabiulawal sebagai tanda syukur atas kelahiran Nabi SAW.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 1162) - Asal galakan berpuasa hari Isnin kerana hari kelahiran baginda",
+        "matan": "ذَاكَ يَوْمٌ وُلِدْتُ فِيهِ وَيَوْمٌ بُعِثْتُ أَوْ أُنْزِلَ عَلَيَّ فِيهِ",
+        "terjemahan": "Itu adalah hari aku dilahirkan padanya, dan hari aku diutuskan atau diturunkan wahyu kepadaku padanya."
+      }
+    },
+    {
+      "id": 2,
+      "amalan": "Majlis Tahlil dan Kenduri Arwah (Hari ke-1, 3, 7, 40, 100)",
+      "huraian_ringkas": "Berkumpul membaca ayat al-Quran, zikir, tahlil, dan bersedekah makanan dengan niat menghadiahkan pahalanya kepada si mati.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 1388) & Sahih Muslim (No. 1004) - Hadis sedekah bagi pihak si mati",
+        "matan": "أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ أُمِّي افْتُلِتَتْ نَفْسُهَا، وَأَظُنُّهَا لَوْ تَكَلَّمَتْ تَصَدَّقَتْ، فَهَلْ لَهَا أَجْرٌ إِنْ تَصَدَّقْتُ عَنْهَا؟ قَالَ: نَعَمْ",
+        "terjemahan": "Sesungguhnya seorang lelaki berkata kepada Nabi SAW: Ibuku meninggal dunia secara mengejut, dan aku menyangka jika dia sempat bercakap tentu dia akan bersedekah. Adakah dia mendapat pahala jika aku bersedekah untuknya? Baginda menjawab: Ya."
+      }
+    },
+    {
+      "id": 3,
+      "amalan": "Membaca Surah Yasin pada Malam Jumaat",
+      "huraian_ringkas": "Amalan bermasyarakat membaca surah Yasin secara beramai-ramai atau bersendirian setiap malam Jumaat.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 1453 - Daif, diamalkan dalam fadail amal) & Dalil umum galakan membaca al-Quran",
+        "matan": "مَنْ قَرَأَ يَس وَالصَّافَّاتِ لَيْلَةَ الْجُمُعَةِ أَعْطَاهُ اللَّهُ سُؤْلَهُ",
+        "terjemahan": "Sesiapa yang membaca surah Yasin dan as-Saffat pada malam Jumaat, Allah akan mengurniakan permintaannya."
+      }
+    },
+    {
+      "id": 4,
+      "amalan": "Talkin Mayat di Atas Kubur Selepas Pengebumian",
+      "huraian_ringkas": "Mengajarkan kalimah syahadah dan jawapan soal kubur kepada jenazah yang baru dikebumikan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Mu'jam al-Kabir li al-Tabarani (No. 7979 - Daif, tetapi disokong athar sahabat di Syam dan difatwakan sunat oleh Imam al-Nawawi)",
+        "matan": "إِذَا مَاتَ أَحَدٌ مِنْ إِخْوَانِكُمْ فَسَوَّيْتُمُ التُّرَابَ عَلَى قَبْرِهِ فَلْيَقُمْ أَحَدُكُمْ عَلَى رَأْسِ قَبْرِهِ ثُمَّ لِيَقُلْ: يَا فُلَانَ بْنَ فُلَانَةَ",
+        "terjemahan": "Apabila salah seorang saudara kamu meninggal dunia lalu kamu meratakan tanah di atas kuburnya, hendaklah salah seorang daripada kamu berdiri di bahagian kepala kuburnya kemudian berkata: Wahai fulan anak fulanah..."
+      }
+    },
+    {
+      "id": 5,
+      "amalan": "Membaca al-Quran di Sisi Kubur",
+      "huraian_ringkas": "Membaca ayat-ayat al-Quran ketika menziarahi kubur agar rahmat Allah turun kepada ahli kubur.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Kubra li al-Baihaqi (Athar sahih daripada Ibn Umar RA yang mewasiatkan bacaan awal dan akhir al-Baqarah di kuburnya)",
+        "matan": "عَنِ ابْنِ عُمَرَ أَنَّهُ اسْتَحَبَّ أَنْ يُقْرَأَ عَلَى الْقَبْرِ بَعْدَ الدَّفْنِ أَوَّلُ سُورَةِ الْبَقَرَةِ وَخَاتِمَتُهَا",
+        "terjemahan": "Daripada Ibn Umar RA bahawa beliau menganjurkan supaya dibacakan di atas kubur selepas pengebumian permulaan surah al-Baqarah dan penutupnya."
+      }
+    },
+    {
+      "id": 6,
+      "amalan": "Mengadakan Majlis Bacaan Berzanji dan Marhaban",
+      "huraian_ringkas": "Membaca syair pujian kepada Rasulullah SAW serta berdiri (qiyam) sebagai tanda penghormatan apabila disebut kelahiran baginda.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 3212) - Hassan bin Thabit RA bersyair memuji Nabi SAW di dalam masjid",
+        "matan": "اللَّهُمَّ أَيِّدْهُ بِرُوحِ الْقُدُسِ",
+        "terjemahan": "Ya Allah, bantulah dia (Hassan bin Thabit yang bersyair memuji Nabi) dengan Ruhul Qudus (Jibril)."
+      }
+    },
+    {
+      "id": 7,
+      "amalan": "Berdoa Secara Berjemaah Selepas Majlis Ilmu atau Majlis Keramaian",
+      "huraian_ringkas": "Seorang mengetuai doa dan hadirin mengaminkannya dalam majlis-majlis kebaikan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Mustadrak ala al-Sahihain li al-Hakim (No. 5478 - Sahih al-Isnad)",
+        "matan": "لَا يَجْتَمِعُ مَلَأٌ فَيَدْعُو بَعْضُهُمْ وَيُؤَمِّنُ سَائِرُهُمْ إِلَّا أَجَابَهُمُ اللَّهُ",
+        "terjemahan": "Tidaklah berkumpul suatu kumpulan lalu sebahagian mereka berdoa dan sebahagian yang lain mengaminkannya, melainkan Allah akan memperkenankan doa mereka."
+      }
+    },
+    {
+      "id": 8,
+      "amalan": "Menggunakan Biji Tasbih untuk Mengira Zikir",
+      "huraian_ringkas": "Menggunakan untaian biji tasbih atau alat pengira digital bagi memastikan bilangan zikir tepat dan khusyuk.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 1500) & Sunan al-Tirmidhi (No. 3568 - Hasan)",
+        "matan": "أَنَّهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ دَخَلَ مَعَهُ عَلَى امْرَأَةٍ وَبَيْنَ يَدَيْهَا نَوًى أَوْ حَصًى تُسَبِّحُ بِهِ",
+        "terjemahan": "Bahawa Nabi SAW masuk bersama seorang sahabat menemui seorang wanita dan di hadapannya ada biji-biji kurma atau batu-batu kecil yang digunakannya untuk bertasbih."
+      }
+    },
+    {
+      "id": 9,
+      "amalan": "Menyambut Awal Tahun Hijrah dengan Doa Akhir Tahun dan Awal Tahun",
+      "huraian_ringkas": "Berkumpul di masjid pada penghujung Zulhijjah dan awal Muharam untuk bermuhasabah dan berdoa memohon keberkatan tahun baharu.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Mu'jam al-Awsat li al-Tabarani (No. 6241 - Athar sahabat mengajarkan doa apabila masuk bulan atau tahun baharu)",
+        "matan": "كَانَ أَصْحَابُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَعَلَّمُونَ هَذَا الدُّعَاءَ إِذَا دَخَلَتِ السَّنَةُ أَوِ الشَّهْرُ: اللَّهُمَّ أَدْخِلْهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ",
+        "terjemahan": "Para sahabat Nabi SAW mempelajari doa ini apabila masuk tahun baharu atau bulan baharu: Ya Allah, masukkanlah ia ke atas kami dengan keamanan dan keimanan."
+      }
+    },
+    {
+      "id": 10,
+      "amalan": "Menyapu Muka Selepas Berdoa",
+      "huraian_ringkas": "Menyapu kedua-dua tapak tangan ke muka selepas selesai menadah tangan berdoa.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 1485) & Sunan al-Tirmidhi (No. 3386 - Hasan dengan syawahid menurut al-Hafiz Ibn Hajar)",
+        "matan": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا رَفَعَ يَدَيْهِ فِي الدُّعَاءِ لَمْ يَحُطَّهُمَا حَتَّى يَمْسَحَ بِهِمَا وَجْهَهُ",
+        "terjemahan": "Adalah Rasulullah SAW apabila mengangkat kedua-dua tangannya dalam berdoa, baginda tidak menurunkannya sehingga baginda menyapu wajahnya dengan kedua-duanya."
+      }
+    },
+    {
+      "id": 11,
+      "amalan": "Mengadakan Majlis Khatam al-Quran Secara Beramai-ramai",
+      "huraian_ringkas": "Berkumpul untuk membaca surah-surah lazim di penghujung khatam al-Quran disertai takbir, tahlil, dan doa khatam.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Darimi (No. 3474 - Athar sahih daripada Anas bin Malik RA)",
+        "matan": "كَانَ أَنَسُ بْنُ مَالِكٍ إِذَا خَتَمَ الْقُرْآنَ جَمَعَ وَلَدَهُ وَأَهْلَ بَيْتِهِ فَدَعَا لَهُمْ",
+        "terjemahan": "Adalah Anas bin Malik RA apabila mengkhatamkan al-Quran, beliau mengumpulkan anak-anak dan ahli keluarganya lalu berdoa untuk mereka."
+      }
+    },
+    {
+      "id": 12,
+      "amalan": "Membaca Selawat Tafrijiyah (Nariyah) dan Selawat Syifa",
+      "huraian_ringkas": "Mengamalkan sighah (lafaz) selawat yang disusun oleh para ulama muktabar untuk memohon rahmat dan kelapangan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Quran Surah al-Ahzab: 56 & Dalil umum perintah berselawat tanpa had lafaz tertentu",
+        "matan": "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا",
+        "terjemahan": "Sesungguhnya Allah dan para malaikat-Nya berselawat ke atas Nabi. Wahai orang-orang yang beriman, berselawatlah kamu ke atasnya serta ucapkanlah salam dengan penuh penghormatan."
+      }
+    },
+    {
+      "id": 13,
+      "amalan": "Menyusun dan Membaca Wirid/Ratib Harian (Seperti Ratib al-Haddad & al-Attas)",
+      "huraian_ringkas": "Himpunan ayat al-Quran, zikir sahih, dan doa yang disusun mengikut tertib tertentu untuk diamalkan pagi dan petang.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 2700) - Galakan berkumpul berzikir mengingati Allah",
+        "matan": "لَا يَقْعُدُ قَوْمٌ يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ إِلَّا حَفَّتْهُمُ الْمَلَائِكَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ",
+        "terjemahan": "Tidaklah suatu kaum duduk berzikir mengingati Allah Azza wa Jalla melainkan para malaikat mengelilingi mereka dan rahmat meliputi mereka."
+      }
+    },
+    {
+      "id": 14,
+      "amalan": "Mengadakan Majlis Himpunan Selawat dan Qasidah (Malam Cinta Rasul)",
+      "huraian_ringkas": "Berkumpul beramai-ramai mengalunkan qasidah dan selawat bagi menumbuhkan kecintaan kepada Rasulullah SAW.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 2689) - Malaikat mencari majlis zikir",
+        "matan": "إِنَّ لِلَّهِ مَلَائِكَةً يَطُوفُونَ فِي الطُّرُقِ يَلْتَمِسُونَ أَهْلَ الذِّكْرِ",
+        "terjemahan": "Sesungguhnya Allah memiliki para malaikat yang meronda di jalan-jalan mencari ahli zikir."
+      }
+    },
+    {
+      "id": 15,
+      "amalan": "Membaca Doa Selamat dan Tolak Bala Secara Berjemaah",
+      "huraian_ringkas": "Mengadakan doa selamat ketika berpindah rumah baharu, memulakan perniagaan, atau menghadapi wabak.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Tirmidhi (No. 3548 - Hasan)",
+        "matan": "لَا يَرُدُّ الْقَضَاءَ إِلَّا الدُّعَاءُ",
+        "terjemahan": "Tidak ada sesuatu yang dapat menolak takdir melainkan doa."
+      }
+    },
+    {
+      "id": 16,
+      "amalan": "Mengadakan Majlis Zikir Munajat Perdana di Masjid",
+      "huraian_ringkas": "Menghimpunkan jemaah untuk bertahmid, bertasbih, beristighfar, dan bermunajat memohon keampunan secara bersama.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 7405) & Sahih Muslim (No. 2675) - Hadis Qudsi tentang berzikir dalam perkumpulan",
+        "matan": "وَإِنْ ذَكَرَنِي فِي مَلَإٍ ذَكَرْتُهُ فِي مَلَإٍ خَيْرٍ مِنْهُمْ",
+        "terjemahan": "Dan jika dia mengingati-Ku di dalam suatu perhimpunan, Aku akan mengingatinya di dalam perhimpunan yang lebih baik daripada mereka."
+      }
+    },
+    {
+      "id": 17,
+      "amalan": "Menziarahi Kubur pada Hari Raya Aidilfitri dan Aidiladha",
+      "huraian_ringkas": "Mengambil kesempatan kepulangan sanak saudara pada hari raya untuk menziarahi pusara ibu bapa dan mendoakan mereka.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 977) - Perintah menziarahi kubur secara mutlak tanpa larangan waktu tertentu",
+        "matan": "فَزُورُوا الْقُبُورَ فَإِنَّهَا تُذَكِّرُ الْمَوْتَ",
+        "terjemahan": "Maka ziarahilah kubur, kerana sesungguhnya ia mengingatkan kepada kematian."
+      }
+    },
+    {
+      "id": 18,
+      "amalan": "Menyiram Air dan Menabur Bunga/Pohon Hidup di Atas Kubur",
+      "huraian_ringkas": "Menyiram air mawar/air bersih dan meletakkan tumbuhan segar di atas pusara berdasarkan qiyas pelepah tamar Nabi SAW.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 216) & Sahih Muslim (No. 292)",
+        "matan": "لَعَلَّهُ يُخَفَّفُ عَنْهُمَا مَا لَمْ يَيْبَسَا",
+        "terjemahan": "Semoga diringankan azab daripada kedua-duanya selama mana kedua-dua pelepah tamar ini belum kering."
+      }
+    },
+    {
+      "id": 19,
+      "amalan": "Membaca Talbiyah dan Zikir Beramai-ramai Ketika Menghantar Jemaah Haji",
+      "huraian_ringkas": "Mengiringi pemergian jemaah haji dengan azan, doa musafir, dan laungan talbiyah secara berkumpulan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Tirmidhi (No. 3443 - Hasan Sahih) - Sunnah mengucapkan selamat tinggal dan mendoakan musafir",
+        "matan": "أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ",
+        "terjemahan": "Aku menitipkan kepada Allah agamamu, amanahmu, dan kesudahan amalanmu."
+      }
+    },
+    {
+      "id": 20,
+      "amalan": "Memulakan Majlis Ilmu dan Ceramah dengan Bacaan Surah al-Fatihah",
+      "huraian_ringkas": "Membaca Ummul Kitab pada pembukaan dan penutup majlis agar majlis diberkati Allah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 4474) - Kelebihan surah al-Fatihah sebagai surah paling agung",
+        "matan": "لَأُعَلِّمَنَّكَ سُورَةً هِيَ أَعْظَمُ السُّوَرِ فِي الْقُرْآنِ... الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "terjemahan": "Sungguh aku akan mengajarkan kepadamu satu surah yang paling agung di dalam al-Quran... iaitu Alhamdulillahi Rabbil 'Alamin (al-Fatihah)."
+      }
+    }
+  ],
+  "ibadat_bidaah_hasanah_mazhab_syafii": [
+    {
+      "id": 1,
+      "ibadat": "Solat Tarawih 20 Rakaat Secara Berjemaah Sepanjang Ramadan",
+      "huraian_ringkas": "Menghimpunkan umat Islam pada setiap malam Ramadan untuk solat Tarawih 20 rakaat sebagaimana yang disusun oleh Khalifah Umar al-Khattab RA.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 2010) - Ucapan Umar RA 'Ni'mat al-Bid'ah Hadhihi'",
+        "matan": "نِعْمَ الْبِدْعَةُ هَذِهِ",
+        "terjemahan": "Sebaik-baik bidaah adalah perkara ini (berhimpun melakukan solat Tarawih berjemaah)."
+      }
+    },
+    {
+      "id": 2,
+      "ibadat": "Selawat dan Taradhi (Memohon Keredaan) di Antara Rakaat Solat Tarawih",
+      "huraian_ringkas": "Bilal atau makmum berselawat dan menyebut nama Khulafa al-Rasyidin pada waktu rehat (tarwihah) setiap dua atau empat rakaat Tarawih.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Kubra li al-Baihaqi (No. 4617 - Sahih) - Amalan duduk berehat selepas setiap empat rakaat",
+        "matan": "كَانُوا يَقُومُونَ عَلَى عَهْدِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ فِي شَهْرِ رَمَضَانَ بِعِشْرِينَ رَكْعَةً",
+        "terjemahan": "Mereka (para sahabat dan tabiin) mendirikan solat pada zaman Umar bin al-Khattab RA pada bulan Ramadan sebanyak dua puluh rakaat."
+      }
+    },
+    {
+      "id": 3,
+      "ibadat": "Azan Dua Kali pada Hari Jumaat",
+      "huraian_ringkas": "Azan pertama sebelum khatib naik ke mimbar untuk memanggil orang ramai bersiap sedia, dan azan kedua ketika khatib duduk di atas mimbar.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 912) - Sunnah Khulafa al-Rasyidin (Sayidina Uthman bin Affan RA)",
+        "matan": "إِنَّ التَّأْذِينَ الثَّانِي يَوْمَ الْجُمُعَةِ أَمَرَ بِهِ عُثْمَانُ حِينَ كَثُرَ أَهْلُ الْمَسْجِدِ",
+        "terjemahan": "Sesungguhnya azan kedua pada hari Jumaat diperintahkan oleh Uthman RA apabila jemaah masjid semakin ramai."
+      }
+    },
+    {
+      "id": 4,
+      "ibadat": "Melafazkan Niat Solat (Usolli) Sebelum Takbiratul Ihram",
+      "huraian_ringkas": "Mengucapkan lafaz niat secara perlahan sebelum takbir bagi membantu hati menghadirkan niat dan mengelakkan waswas.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 1551) & Sahih Muslim (No. 1251) - Qiyas kepada talaffuz niat haji dan umrah Nabi SAW",
+        "matan": "سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: لَبَّيْكَ عُمْرَةً وَحَجًّا",
+        "terjemahan": "Aku mendengar Rasulullah SAW melafazkan: Labbaika 'umratan wa hajjan (Aku menyahut seruan-Mu untuk mengerjakan umrah dan haji)."
+      }
+    },
+    {
+      "id": 5,
+      "ibadat": "Qunut Subuh Secara Berterusan dalam Solat Subuh",
+      "huraian_ringkas": "Membaca doa qunut pada iktidal rakaat kedua solat Subuh sebagai sunat ab'ad dalam mazhab Syafii.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Musnad Ahmad (No. 12657) & Sunan al-Daraqutni (No. 1712 - Disahihkan oleh ramai huffaz seperti al-Hakim dan al-Nawawi)",
+        "matan": "مَا زَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْنُتُ فِي الْفَجْرِ حَتَّى فَارَقَ الدُّنْيَا",
+        "terjemahan": "Rasulullah SAW sentiasa berqunut dalam solat Subuh sehinggalah baginda meninggalkan dunia (wafat)."
+      }
+    },
+    {
+      "id": 6,
+      "ibadat": "Mengadakan Solat Sunat Tasbih Secara Berjemaah (Seperti Malam Lailatulqadar)",
+      "huraian_ringkas": "Menunaikan solat sunat Tasbih empat rakaat dengan 300 tasbih secara berjemaah pada malam-malam istimewa.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 1297) & Sunan al-Tirmidhi (No. 482 - Dihasankan oleh Ibn Hajar dan al-Suyuti)",
+        "matan": "يَا عَبَّاسُ يَا عَمَّاهُ أَلَا أُعْطِيكَ أَلَا أَمْنَحُكَ... تُصَلِّي أَرْبَعَ رَكَعَاتٍ تَقْرَأُ فِي كُلِّ رَكْعَةٍ فَاتِحَةَ الْكِتَابِ وَسُورَةً",
+        "terjemahan": "Wahai Abbas, wahai bapa saudaraku, mahukah aku berikan kepadamu... engkau solat empat rakaat, engkau membaca pada setiap rakaat al-Fatihah dan satu surah..."
+      }
+    },
+    {
+      "id": 7,
+      "ibadat": "Menghidupkan Malam Nisfu Syaaban dengan Solat Sunat, Zikir dan Bacaan Yasin",
+      "huraian_ringkas": "Memperbanyakkan ibadat secara individu atau berkumpulan di masjid pada malam ke-15 bulan Syaaban.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Ibn Hibban (No. 5665) & Syu'ab al-Iman li al-Baihaqi (Sahih dengan himpunan jalan periwayatan)",
+        "matan": "يَطَّلِعُ اللَّهُ إِلَى خَلْقِهِ فِي لَيْلَةِ النِّصْفِ مِنْ شَعْبَانَ فَيَغْفِرُ لِجَمِيعِ خَلْقِهِ إِلَّا لِمُشْرِكٍ أَوْ مُشَاحِنٍ",
+        "terjemahan": "Allah melihat kepada makhluk-Nya pada malam Nisfu Syaaban lalu Dia mengampunkan seluruh makhluk-Nya melainkan orang yang syirik atau orang yang bermusuhan."
+      }
+    },
+    {
+      "id": 8,
+      "ibadat": "Solat Sunat Qabliyah Jumaat",
+      "huraian_ringkas": "Menunaikan solat sunat dua atau empat rakaat sebelum masuk waktu khutbah Jumaat.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 837) & Sahih Muslim (No. 838) - Keumuman hadis antara setiap azan dan iqamah ada solat",
+        "matan": "بَيْنَ كُلِّ أَذَانَيْنِ صَلَاةٌ، بَيْنَ كُلِّ أَذَانَيْنِ صَلَاةٌ",
+        "terjemahan": "Di antara setiap dua azan (azan dan iqamah) itu ada solat sunat, di antara setiap dua azan itu ada solat sunat."
+      }
+    },
+    {
+      "id": 9,
+      "ibadat": "Mengqada Solat Fardu yang Tertinggal (Qada Fawait) Secara Berjadual",
+      "huraian_ringkas": "Menggantikan solat-solat fardu yang pernah ditinggalkan pada masa lalu walaupun ditinggalkan secara sengaja.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 597) & Sahih Muslim (No. 684) - Prinsip umum kewajipan menggantikan solat yang terluput",
+        "matan": "مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ",
+        "terjemahan": "Sesiapa yang terlupa sesuatu solat, hendaklah dia menunaikannya apabila dia mengingatinya; tiada kafarah baginya melainkan melakukan solat tersebut."
+      }
+    },
+    {
+      "id": 10,
+      "ibadat": "Membayar Zakat Fitrah Menggunakan Wang Tunai (Qimah)",
+      "huraian_ringkas": "Menunaikan zakat fitrah dengan nilai mata wang yang menyamai harga makanan asasi bagi memudahkan urusan fakir miskin.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Musannaf Ibn Abi Syaibah (No. 10371 - Athar sahih daripada Umar bin Abdul Aziz dan Muaz bin Jabal RA)",
+        "matan": "ائْتُونِي بِعَرْضٍ ثِيَابٍ خَمِيصٍ أَوْ لَبِيسٍ فِي الصَّدَقَةِ مَكَانَ الشَّعِيرِ وَالذُّرَةِ أَهْوَنُ عَلَيْكُمْ وَخَيْرٌ لِأَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+        "terjemahan": "Bawakanlah kepadaku pakaian sebagai ganti kepada barli dan jagung dalam zakat; ia lebih mudah bagi kamu dan lebih bermanfaat bagi para sahabat Nabi SAW di Madinah."
+      }
+    },
+    {
+      "id": 11,
+      "ibadat": "Membaca Surah al-Ikhlas Tiga Kali Sebelum Solat Witir",
+      "huraian_ringkas": "Membaca al-A'la pada rakaat pertama, al-Kafirun pada rakaat kedua, serta al-Ikhlas, al-Falaq, dan an-Nas pada rakaat ketiga Witir.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 1424) & Sunan al-Tirmidhi (No. 463 - Hasan)",
+        "matan": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُوتِرُ بِـ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى، وَقُلْ يَا أَيُّهَا الْكَافِرُونَ، وَقُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ",
+        "terjemahan": "Rasulullah SAW menunaikan solat Witir dengan membaca Sabbihisma Rabbikal A'la, Qul Ya Ayyuhal Kafirun, dan Qul Huwallahu Ahad berserta al-Mu'awwidhatain (al-Falaq dan an-Nas)."
+      }
+    },
+    {
+      "id": 12,
+      "ibadat": "Berpuasa Sunat pada Bulan Rejab dan Syaaban",
+      "huraian_ringkas": "Memperbanyakkan puasa sunat pada bulan Rejab (bulan haram) dan Syaaban sebagai latihan sebelum Ramadan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 1960) - Dalil keumuman galakan berpuasa pada bulan-bulan haram",
+        "matan": "صُمْ مِنَ الْحُرُمِ وَاتْرُكْ",
+        "terjemahan": "Berpuasalah pada bulan-bulan haram (Zulkaedah, Zulhijjah, Muharam, Rejab) dan berbukalah (jangan berpuasa penuh sebulan)."
+      }
+    },
+    {
+      "id": 13,
+      "ibadat": "Sujud Syukur Secara Spontan di Luar Solat Tanpa Wuduk (Menurut Sebahagian Wajah) atau Dengan Wuduk",
+      "huraian_ringkas": "Melakukan sujud syukur apabila menerima nikmat besar atau terselamat daripada musibah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 2774 - Hasan Sahih)",
+        "matan": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يُبَشَّرُ بِهِ خَرَّ سَاجِدًا شُكْرًا لِلَّهِ تَعَالَى",
+        "terjemahan": "Rasulullah SAW apabila datang kepadanya sesuatu perkara yang menggembirakan baginda atau diberikan berita gembira, baginda terus tersungkur sujud sebagai tanda syukur kepada Allah Taala."
+      }
+    },
+    {
+      "id": 14,
+      "ibadat": "Mengucapkan 'Sadaqallahul Azim' Selepas Selesai Membaca al-Quran",
+      "huraian_ringkas": "Menutup bacaan al-Quran dengan kalimah pengagungan dan pengakuan kebenaran firman Allah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Quran Surah Ali Imran: 95 - Perintah Allah agar mengisytiharkan kebenaran-Nya",
+        "matan": "قُلْ صَدَقَ اللَّهُ فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ حَنِيفًا",
+        "terjemahan": "Katakanlah (wahai Muhammad): Maha Benarlah Allah (dalam segala firman-Nya), maka ikutilah agama Nabi Ibrahim yang lurus."
+      }
+    },
+    {
+      "id": 15,
+      "ibadat": "Mencium Mushaf al-Quran Sebelum dan Selepas Membacanya",
+      "huraian_ringkas": "Mencium mushaf sebagai tanda memuliakan kalam Allah (ta'zim sya'airillah).",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Darimi (No. 3353 - Athar daripada Ikrimah bin Abi Jahl RA)",
+        "matan": "كَانَ عِكْرِمَةُ بْنُ أَبِي جَهْلٍ يَضَعُ الْمُصْحَفَ عَلَى وَجْهِهِ وَيَقُولُ: كِتَابُ رَبِّي كِتَابُ رَبِّي",
+        "terjemahan": "Adalah Ikrimah bin Abi Jahl RA meletakkan mushaf al-Quran di atas wajahnya sambil berkata: Kitab Tuhanku, kitab Tuhanku."
+      }
+    },
+    {
+      "id": 16,
+      "ibadat": "Mengadakan Solat Hajat Secara Berjemaah di Masjid",
+      "huraian_ringkas": "Menunaikan solat sunat Hajat dua rakaat secara berjemaah ketika menghadapi peperiksaan besar, kemarau, atau bencana.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Tirmidhi (No. 479) & Sunan Ibn Majah (No. 1384)",
+        "matan": "مَنْ كَانَتْ لَهُ إِلَى اللَّهِ حَاجَةٌ أَوْ إِلَى أَحَدٍ مِنْ بَنِي آدَمَ فَلْيَتَوَضَّأْ وَلْيُحْسِنِ الْوُضُوءَ ثُمَّ لْيُصَلِّ رَكْعَتَيْنِ",
+        "terjemahan": "Sesiapa yang mempunyai hajat kepada Allah atau kepada seseorang daripada anak Adam, hendaklah dia berwuduk dan memperelokkan wuduknya kemudian solat dua rakaat."
+      }
+    },
+    {
+      "id": 17,
+      "ibadat": "Membaca Selawat dan Doa di Antara Dua Khutbah Jumaat",
+      "huraian_ringkas": "Bilal membaca selawat atau jemaah berdoa secara perlahan ketika khatib duduk di antara dua khutbah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 852) - Waktu mustajab doa pada hari Jumaat bermula apabila imam duduk di atas mimbar",
+        "matan": "هِيَ مَا بَيْنَ أَنْ يَجْلِسَ الْإِمَامُ إِلَى أَنْ تُقْضَى الصَّلَاةُ",
+        "terjemahan": "Waktu mustajab itu adalah di antara waktu imam duduk (di atas mimbar) sehinggalah selesai solat Jumaat."
+      }
+    },
+    {
+      "id": 18,
+      "ibadat": "Menambah Lafaz 'Sayyidina' Sebelum Nama Nabi Muhammad SAW dalam Selawat dan Tasyahud",
+      "huraian_ringkas": "Menggunakan gelaran penghormatan 'Sayyidina' sebagai adab tertinggi terhadap Rasulullah SAW.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Muslim (No. 2278) - Pengakuan Nabi SAW bahawa baginda adalah Sayyid (penghulu) anak Adam",
+        "matan": "أَنَا سَيِّدُ وَلَدِ آدَمَ يَوْمَ الْقِيَامَةِ وَلَا فَخْرَ",
+        "terjemahan": "Aku adalah penghulu (Sayyid) seluruh anak Adam pada hari kiamat, dan aku mengatakannya bukan kerana berbangga."
+      }
+    },
+    {
+      "id": 19,
+      "ibadat": "Membaca Surah al-Ikhlas, al-Falaq, an-Nas dan al-Fatihah 7 Kali Selepas Solat Jumaat",
+      "huraian_ringkas": "Wirid khusus selepas salam solat Jumaat sebelum mengubah kedudukan kaki untuk memohon perlindungan daripada kejahatan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Amali li Ibn al-Sunni (No. 142 - Diamalkan oleh para ulama salaf dan Imam al-Ghazali dalam Ihya)",
+        "matan": "مَنْ قَرَأَ بَعْدَ صَلَاةِ الْجُمُعَةِ قُلْ هُوَ اللَّهُ أَحَدٌ وَقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ وَقُلْ أَعُوذُ بِرَبِّ النَّاسِ سَبْعَ مَرَّاتٍ أَعَاذَهُ اللَّهُ بِهَا مِنَ السُّوءِ إِلَى الْجُمُعَةِ الْأُخْرَى",
+        "terjemahan": "Sesiapa yang membaca selepas solat Jumaat Qul Huwallahu Ahad, Qul A'uzu bi Rabbil Falaq, dan Qul A'uzu bi Rabbin Nas sebanyak tujuh kali, Allah melindunginya daripada kejahatan hingga Jumaat berikutnya."
+      }
+    },
+    {
+      "id": 20,
+      "ibadat": "Menghidupkan Malam Dua Hari Raya (Aidilfitri dan Aidiladha) dengan Takbir dan Qiamullail",
+      "huraian_ringkas": "Bertakbir raya secara berjemaah di masjid dan rumah serta beribadat pada malam hari raya.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Ibn Majah (No. 1782 - Daif, diamalkan dalam fadail amal dan disokong athar sahabat bertakbir)",
+        "matan": "مَنْ قَامَ لَيْلَتَيِ الْعِيدَيْنِ مُحْتَسِبًا لِلَّهِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ",
+        "terjemahan": "Sesiapa yang menghidupkan dua malam hari raya dengan mengharapkan ganjaran daripada Allah, tidak akan mati hatinya pada hari matinya hati-hati manusia."
+      }
+    }
+  ],
+  "perbuatan_baik_disandarkan_nabi_hadis_palsu": [
+    {
+      "id": 1,
+      "perbuatan_baik": "Menuntut ilmu sehingga ke negeri China",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi dalam al-Maudu'at",
+        "matan": "اطْلُبُوا الْعِلْمَ وَلَوْ بِالصِّينِ",
+        "terjemahan": "Tuntutlah ilmu walaupun sehingga ke negeri China."
+      }
+    },
+    {
+      "id": 2,
+      "perbuatan_baik": "Mencintai tanah air adalah sebahagian daripada iman",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Al-Saghani & Al-Albani dalam Silsilah al-Ahadith al-Da'ifah",
+        "matan": "حُبُّ الْوَطَنِ مِنَ الْإِيمَانِ",
+        "terjemahan": "Cintakan tanah air adalah sebahagian daripada iman."
+      }
+    },
+    {
+      "id": 3,
+      "perbuatan_baik": "Menjaga kebersihan kerana kebersihan sebahagian daripada iman (dengan lafaz al-Nazafah)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / La Asla Lahu dengan lafaz 'al-Nazafah' (Yang sahih dalam Muslim ialah 'al-Tuhur syatr al-iman' iaitu bersuci)",
+        "matan": "النَّظَافَةُ مِنَ الْإِيمَانِ",
+        "terjemahan": "Kebersihan itu adalah sebahagian daripada iman."
+      }
+    },
+    {
+      "id": 4,
+      "perbuatan_baik": "Bekerja untuk dunia seolah-olah hidup selamanya dan beramal untuk akhirat seolah-olah mati esok",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Bukan sabda Nabi SAW (Sebahagian riwayat menyandarkannya kepada kata-kata Abdullah bin Amr RA)",
+        "matan": "اعْمَلْ لِدُنْيَاكَ كَأَنَّكَ تَعِيشُ أَبَدًا وَاعْمَلْ لِآخِرَتِكَ كَأَنَّكَ تَمُوتُ غَدًا",
+        "terjemahan": "Bekerjalah untuk duniamu seolah-olah kamu akan hidup selamanya, dan beramallah untuk akhiratmu seolah-olah kamu akan mati esok."
+      }
+    },
+    {
+      "id": 5,
+      "perbuatan_baik": "Bermuhasabah mengenali diri sendiri untuk mengenal Tuhan",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Imam al-Nawawi dan Ibn Taymiyyah menyatakan ia bukan hadis Nabi SAW",
+        "matan": "مَنْ عَرَفَ نَفْسَهُ فَقَدْ عَرَفَ رَبَّهُ",
+        "terjemahan": "Sesiapa yang mengenal dirinya, maka sesungguhnya dia telah mengenal Tuhannya."
+      }
+    },
+    {
+      "id": 6,
+      "perbuatan_baik": "Mengutamakan dakwah dan menyebarkan ilmu walaupun hanya satu ayat (dengan tambahan: lebih baik daripada solat seribu rakaat)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu pada tambahan fadhilatnya (Asal 'Ballighu anni walau ayah' adalah Sahih al-Bukhari)",
+        "matan": "مَنْ بَلَّغَ عَنِّي آيَةً كَانَ لَهُ أَجْرُ أَلْفِ رَكْعَةٍ",
+        "terjemahan": "Sesiapa yang menyampaikan daripadaku satu ayat, baginya pahala seribu rakaat solat."
+      }
+    },
+    {
+      "id": 7,
+      "perbuatan_baik": "Menghormati guru lebih daripada ibu bapa (dakwaan hadis guru adalah bapa rohani)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Tidak bersumber daripada Nabi SAW",
+        "matan": "لَوْلَا الْمُرَبِّي مَا عَرَفْتُ رَبِّي",
+        "terjemahan": "Kalaulah bukan kerana guruku, tidaklah aku mengenal Tuhanku."
+      }
+    },
+    {
+      "id": 8,
+      "perbuatan_baik": "Bersedekah makanan pada hari Asyura dengan meluaskan perbelanjaan keluarga agar murah rezeki setahun",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) menurut Ibn al-Jawzi dan Ibn Taymiyyah",
+        "matan": "مَنْ وَسَّعَ عَلَى عِيَالِهِ يَوْمَ عَاشُورَاءَ وَسَّعَ اللَّهُ عَلَيْهِ سَائِرَ سَنَتِهِ",
+        "terjemahan": "Sesiapa yang meluaskan perbelanjaan ke atas keluarganya pada hari Asyura, Allah akan meluaskan rezekinya sepanjang tahun tersebut."
+      }
+    },
+    {
+      "id": 9,
+      "perbuatan_baik": "Menjaga kesihatan perut kerana perut adalah punca segala penyakit",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu sebagai hadis Nabi (Sebenarnya kata-kata tabib Arab al-Harith bin Kaladah)",
+        "matan": "الْمَعِدَةُ بَيْتُ الدَّاءِ وَالْحِمْيَةُ رَأْسُ الدَّوَاءِ",
+        "terjemahan": "Perut itu adalah rumah penyakit, dan berpantang (menjaga makan) itu adalah kepala segala ubat."
+      }
+    },
+    {
+      "id": 10,
+      "perbuatan_baik": "Berfikir sejenak tentang kebesaran Allah lebih baik daripada ibadat setahun atau 60 tahun",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi",
+        "matan": "تَفَكُّرُ سَاعَةٍ خَيْرٌ مِنْ عِبَادَةِ سِتِّينَ سَنَةً",
+        "terjemahan": "Berfikir (bertadabbur) selama satu jam lebih baik daripada ibadat selama enam puluh tahun."
+      }
+    },
+    {
+      "id": 11,
+      "perbuatan_baik": "Berpuasa pada bulan Rejab untuk mendapatkan sungai di syurga bernama Rejab",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn Hajar al-Asqalani dalam Tabyin al-Ajab",
+        "matan": "إِنَّ فِي الْجَنَّةِ نَهْرًا يُقَالُ لَهُ رَجَبٌ أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ وَأَحْلَى مِنَ الْعَسَلِ مَنْ صَامَ يَوْمًا مِنْ رَجَبٍ سَقَاهُ اللَّهُ مِنْ ذَلِكَ النَّهْرِ",
+        "terjemahan": "Sesungguhnya di dalam syurga terdapat sebatang sungai yang dinamakan Rejab, lebih putih daripada susu dan lebih manis daripada madu; sesiapa yang berpuasa sehari di bulan Rejab, Allah memberinya minum dari sungai itu."
+      }
+    },
+    {
+      "id": 12,
+      "perbuatan_baik": "Menghormati tetamu dan menyegerakan hidangan sebagai tanda beriman (dengan tambahan: sesiapa memuliakan tetamu maka dia memuliakan 70 nabi)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu pada riwayat ganjaran 70 nabi",
+        "matan": "مَنْ أَكْرَمَ ضَيْفًا فَكَأَنَّمَا أَكْرَمَ سَبْعِينَ نَبِيًّا",
+        "terjemahan": "Sesiapa yang memuliakan seorang tetamu, maka seolah-olah dia telah memuliakan tujuh puluh orang nabi."
+      }
+    },
+    {
+      "id": 13,
+      "perbuatan_baik": "Menyapu muka dengan kedua ibu jari apabila mendengar nama Nabi dalam azan sambil berselawat",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Al-Sakhawi dalam al-Maqasid al-Hasanah",
+        "matan": "مَنْ قَبَّلَ ظُفْرَيْ إِبْهَامَيْهِ عِنْدَ سَمَاعِ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ فِي الْأَذَانِ لَمْ يَعْمَ أَبَدًا",
+        "terjemahan": "Sesiapa yang mencium kuku kedua-dua ibu jarinya ketika mendengar 'Asyhadu anna Muhammadan Rasulullah' dalam azan, dia tidak akan buta selama-lamanya."
+      }
+    },
+    {
+      "id": 14,
+      "perbuatan_baik": "Menjamu orang berbuka puasa pada bulan Ramadan dengan doa malaikat Jibril",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Munkar pada tambahan bersalam dengan Jibril (Asal memberi makan orang berbuka puasa adalah sahih dalam al-Tirmidhi)",
+        "matan": "مَنْ فَطَّرَ صَائِمًا فِي رَمَضَانَ مِنْ كَسْبٍ حَلَالٍ صَلَّتْ عَلَيْهِ الْمَلَائِكَةُ وَصَافَحَهُ جِبْرِيلُ لَيْلَةَ الْقَدْرِ",
+        "terjemahan": "Sesiapa yang memberi makan orang berpuasa pada bulan Ramadan daripada hasil yang halal, para malaikat berselawat ke atasnya dan Jibril berjabat tangan dengannya pada malam Lailatulqadar."
+      }
+    },
+    {
+      "id": 15,
+      "perbuatan_baik": "Mencari rezeki yang halal dengan berniaga kerana sembilan daripada sepuluh pintu rezeki adalah perniagaan",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Daif Jiddan (Tidak sabit daripada Nabi SAW menurut al-Iraqi)",
+        "matan": "تِسْعَةُ أَعْشَارِ الرِّزْقِ فِي التِّجَارَةِ",
+        "terjemahan": "Sembilan persepuluh daripada rezeki itu terletak pada perniagaan."
+      }
+    },
+    {
+      "id": 16,
+      "perbuatan_baik": "Memaafkan kesalahan orang lain dan menjauhi perbalahan dengan sandaran 'Perselisihan umatku adalah rahmat'",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / La Asla Lahu (Tiada asal usul dalam kitab-kitab hadis muktabar)",
+        "matan": "اخْتِلَافُ أُمَّتِي رَحْمَةٌ",
+        "terjemahan": "Perselisihan dalam kalangan umatku adalah rahmat."
+      }
+    },
+    {
+      "id": 17,
+      "perbuatan_baik": "Berbuat baik kepada ibu bapa kerana syurga itu di bawah telapak kaki ibu (dengan lafaz ini secara tepat)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu dengan lafaz ini (Yang sahih dalam Sunan al-Nasa'i ialah 'Ilzamha fa inna al-jannah tahta rijlaiha' - Lazimilah ibumu kerana syurga di bawah kedua kakinya)",
+        "matan": "الْجَنَّةُ تَحْتَ أَقْدَامِ الْأُمَّهَاتِ",
+        "terjemahan": "Syurga itu berada di bawah telapak kaki para ibu."
+      }
+    },
+    {
+      "id": 18,
+      "perbuatan_baik": "Memakan buah delima kerana setiap biji delima ada sebutir benih dari syurga",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi",
+        "matan": "مَا مِنْ رُمَّانَةٍ إِلَّا وَفِيهَا حَبَّةٌ مِنْ رُمَّانِ الْجَنَّةِ",
+        "terjemahan": "Tidak ada sebiji buah delima melainkan di dalamnya terdapat sebutir biji daripada delima syurga."
+      }
+    },
+    {
+      "id": 19,
+      "perbuatan_baik": "Menyegerakan urusan perkahwinan kerana kahwin itu separuh agama (dengan tambahan: sesiapa berkahwin terselamat daripada dua pertiga agamanya)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu pada tambahan dua pertiga agama",
+        "matan": "مَنْ تَزَوَّجَ فَقَدْ أَحْرَزَ ثُلُثَيْ دِينِهِ",
+        "terjemahan": "Sesiapa yang berkahwin, maka sesungguhnya dia telah memelihara dua pertiga daripada agamanya."
+      }
+    },
+    {
+      "id": 20,
+      "perbuatan_baik": "Bercakap dengan lemah lembut dan tidak berdebat tentang agama",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Bukan hadis Nabi SAW",
+        "matan": "الدِّينُ هُوَ الْعَقْلُ، لَا دِينَ لِمَنْ لَا عَقْلَ لَهُ",
+        "terjemahan": "Agama itu adalah akal; tiada agama bagi orang yang tidak berakal."
+      }
+    }
+  ],
+  "dakwaan_sunnah_ikut_nabi_hadis_palsu_atau_daif": [
+    {
+      "id": 1,
+      "dakwaan_sunnah": "Memakai cincin di jari tertentu atau memakai cincin akik untuk menolak kefakiran",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi & Al-Suyuti",
+        "matan": "تَخَتَّمُوا بِالْعَقِيقِ فَإِنَّهُ يَنْفِي الْفَقْرَ",
+        "terjemahan": "Pakailah cincin batu akik, kerana sesungguhnya ia menolak kefakiran."
+      }
+    },
+    {
+      "id": 2,
+      "dakwaan_sunnah": "Memotong kuku mengikut urutan jari tertentu pada hari-hari tertentu dalam seminggu",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / La Asla Lahu (Imam al-Nawawi dan Ibn Hajar menegaskan tiada hadis sahih tentang turutan jari atau hari memotong kuku)",
+        "matan": "مَنْ قَلَّمَ أَظْفَارَهُ يَوْمَ الْجُمُعَةِ أَخْرَجَ اللَّهُ مِنْهُ الدَّاءَ وَأَدْخَلَ فِيهِ الشِّفَاءَ",
+        "terjemahan": "Sesiapa yang memotong kukunya pada hari Jumaat, Allah mengeluarkan daripadanya penyakit dan memasukkan ke dalamnya penawar."
+      }
+    },
+    {
+      "id": 3,
+      "dakwaan_sunnah": "Berpuasa sunat pada hari Rabu dan Khamis untuk mendapat kebebasan dari neraka",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif / Munkar pada pengkhususan hari Rabu (Yang sahih ialah puasa Isnin dan Khamis)",
+        "matan": "مَنْ صَامَ الْأَرْبِعَاءَ وَالْخَمِيسَ وَالْجُمُعَةَ بَنَى اللَّهُ لَهُ قَصْرًا فِي الْجَنَّةِ",
+        "terjemahan": "Sesiapa yang berpuasa hari Rabu, Khamis, dan Jumaat, Allah membina baginya sebuah mahligai di syurga."
+      }
+    },
+    {
+      "id": 4,
+      "dakwaan_sunnah": "Memakai serban (imamah) untuk mendapat pahala solat 70 kali ganda",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn Hajar al-Asqalani & Al-Sakhawi",
+        "matan": "صَلَاةٌ بِعِمَامَةٍ تَعْدِلُ سَبْعِينَ صَلَاةً بِغَيْرِ عِمَامَةٍ",
+        "terjemahan": "Satu solat dengan memakai serban menyamai tujuh puluh solat tanpa serban."
+      }
+    },
+    {
+      "id": 5,
+      "dakwaan_sunnah": "Bersugi untuk mendapat pahala solat 70 kali ganda",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif / Munkar (Hadis sahih hanya menyebut bersugi menyucikan mulut dan diredai Tuhan)",
+        "matan": "صَلَاةٌ بِسِوَاكٍ خَيْرٌ مِنْ سَبْعِينَ صَلَاةً بِغَيْرِ سِوَاكٍ",
+        "terjemahan": "Satu solat dengan bersugi lebih baik daripada tujuh puluh solat tanpa bersugi."
+      }
+    },
+    {
+      "id": 6,
+      "dakwaan_sunnah": "Makan menggunakan tiga jari dan menjilat pinggan untuk mendapat keampunan pinggan tersebut",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif Jiddan pada bahagian pinggan beristighfar (Makan tiga jari dan menjilat jari adalah sahih dalam Muslim)",
+        "matan": "مَنْ أَكَلَ فِي قَصْعَةٍ ثُمَّ لَحِسَهَا اسْتَغْفَرَتْ لَهُ الْقَصْعَةُ",
+        "terjemahan": "Sesiapa yang makan di dalam satu bekas (pinggan) kemudian menjilatnya, bekas itu akan memohon keampunan untuknya."
+      }
+    },
+    {
+      "id": 7,
+      "dakwaan_sunnah": "Bercelak dengan ithmid pada hari Asyura agar tidak sakit mata selamanya",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Al-Hakim & Ibn al-Jawzi (Bercelak dengan ithmid sebelum tidur adalah sunnah sahih, bukan khusus hari Asyura)",
+        "matan": "مَنْ اكْتَحَلَ يَوْمَ عَاشُورَاءَ لَمْ يَرْمَدْ أَبَدًا",
+        "terjemahan": "Sesiapa yang bercelak pada hari Asyura, dia tidak akan sakit mata selama-lamanya."
+      }
+    },
+    {
+      "id": 8,
+      "dakwaan_sunnah": "Memakai pakaian putih pada hari Jumaat untuk mendapat pahala khas (dengan lafaz mencuci pakaian)",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif pada riwayat khusus ini (Keumuman memakai pakaian putih adalah sahih dalam al-Tirmidhi)",
+        "matan": "مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ وَلَبِسَ أَحْسَنَ ثِيَابِهِ... غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الْأُخْرَى وَزِيَادَةُ ثَلَاثَةِ أَيَّامٍ",
+        "terjemahan": "Sesiapa yang mandi pada hari Jumaat dan memakai pakaian terbaiknya... diampunkan dosanya antara Jumaat itu dengan Jumaat berikutnya berserta tambahan tiga hari."
+      }
+    },
+    {
+      "id": 9,
+      "dakwaan_sunnah": "Menyapu leher ketika berwuduk sebagai sunnah wuduk",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / Munkar - Imam al-Nawawi menegaskan tiada hadis sahih tentang menyapu leher dalam wuduk",
+        "matan": "مَنْ تَوَضَّأَ فَمَسَحَ عُنُقَهُ وُقِيَ الْغُلَّ يَوْمَ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang berwuduk lalu menyapu lehernya, dia akan dipelihara daripada belenggu pada hari kiamat."
+      }
+    },
+    {
+      "id": 10,
+      "dakwaan_sunnah": "Mengadakan walimah (kenduri) selama tujuh hari berturut-turut sebagai sunnah perkahwinan",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif Jiddan (Hadis al-Tabarani yang dilemahkan oleh al-Hafiz Ibn Hajar)",
+        "matan": "الْوَلِيمَةُ أَوَّلُ يَوْمٍ حَقٌّ، وَالثَّانِي مَعْرُوفٌ، وَالثَّالِثُ سُمْعَةٌ وَرِيَاءٌ",
+        "terjemahan": "Walimah pada hari pertama adalah hak (sunnah), hari kedua adalah kebaikan, dan hari ketiga adalah sum'ah dan riak."
+      }
+    },
+    {
+      "id": 11,
+      "dakwaan_sunnah": "Berjabat tangan selepas solat Subuh dan Asar dengan jaminan diampunkan dosa sebelum berpisah",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif Jiddan pada pengkhususan selepas Subuh dan Asar (Berjabat tangan ketika bertemu adalah sahih secara umum)",
+        "matan": "مَنْ صَافَحَ أَخَاهُ بَعْدَ صَلَاةِ الْفَجْرِ وَالْعَصْرِ غُفِرَ لَهُمَا قَبْلَ أَنْ يَتَفَرَّقَا",
+        "terjemahan": "Sesiapa yang berjabat tangan dengan saudaranya selepas solat Subuh dan Asar, diampunkan dosa kedua-duanya sebelum mereka berpisah."
+      }
+    },
+    {
+      "id": 12,
+      "dakwaan_sunnah": "Tidur pada waktu siang (Qailulah) dengan dakwaan syaitan tidak tidur Qailulah",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif - Al-Tabarani dalam al-Awsat (Dilemahkan oleh al-Albani, walaupun makna Qailulah untuk bangun malam ada asas)",
+        "matan": "قِيلُوا فَإِنَّ الشَّيَاطِينَ لَا تَقِيلُ",
+        "terjemahan": "Tidurlah sekejap pada waktu siang (Qailulah), kerana sesungguhnya syaitan-syaitan tidak tidur Qailulah."
+      }
+    },
+    {
+      "id": 13,
+      "dakwaan_sunnah": "Makan makanan manis (manisan) kerana kononnya tanda orang beriman itu manis",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi (Nabi SAW menyukai manisan dan madu adalah sahih, tetapi hadis 'mukmin itu manis' adalah palsu)",
+        "matan": "الْمُؤْمِنُ حُلْوٌ يُحِبُّ الْحَلَاوَةَ",
+        "terjemahan": "Orang mukmin itu manis dan dia menyukai benda-benda yang manis."
+      }
+    },
+    {
+      "id": 14,
+      "dakwaan_sunnah": "Meminum air secara berdiri dilarang keras sehingga perlu dimuntahkan semula",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif pada riwayat menyuruh memuntahkan (Hadis minum berdiri di sisi zamzam dan wuduk adalah sahih)",
+        "matan": "مَنْ شَرِبَ قَائِمًا فَلْيَسْتَقِئْ",
+        "terjemahan": "Sesiapa yang minum dalam keadaan berdiri, maka hendaklah dia memuntahkannya."
+      }
+    },
+    {
+      "id": 15,
+      "dakwaan_sunnah": "Melakukan solat sunat Raghaib pada malam Jumaat pertama bulan Rejab",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Disepakati kepalsuannya oleh Imam al-Nawawi, Ibn al-Salah, dan Ibn al-Jawzi",
+        "matan": "لَا تَغْفُلُوا عَنْ أَوَّلِ لَيْلَةِ جُمُعَةٍ فِي رَجَبٍ فَإِنَّهَا لَيْلَةٌ تُسَمِّيهَا الْمَلَائِكَةُ الرَّغَائِبَ",
+        "terjemahan": "Janganlah kamu lalai daripada malam Jumaat pertama pada bulan Rejab, kerana ia adalah malam yang dinamakan oleh para malaikat sebagai al-Raghaib."
+      }
+    },
+    {
+      "id": 16,
+      "dakwaan_sunnah": "Menyapu kepala anak yatim dengan janji setiap helai rambut mendapat satu kebaikan",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Daif - Musnad Ahmad (No. 22153 - Sanadnya terputus dan ada perawi lemah)",
+        "matan": "مَنْ مَسَحَ رَأْسَ يَتِيمٍ لَمْ يَمْسَحْهُ إِلَّا لِلَّهِ كَانَ لَهُ بِكُلِّ شَعْرَةٍ مَرَّتْ عَلَيْهَا يَدُهُ حَسَنَاتٌ",
+        "terjemahan": "Sesiapa yang menyapu kepala anak yatim semata-mata kerana Allah, baginya bagi setiap helai rambut yang disentuh tangannya kebaikan-kebaikan."
+      }
+    },
+    {
+      "id": 17,
+      "dakwaan_sunnah": "Berdoa selepas wuduk sambil mendongak ke langit membaca surah al-Qadr",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / La Asla Lahu (Imam al-Sakhawi menegaskan tiada asal usul membaca al-Qadr selepas wuduk)",
+        "matan": "مَنْ قَرَأَ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ فِي إِثْرِ وُضُوئِهِ مَرَّةً وَاحِدَةً كَانَ مِنَ الصِّدِّيقِينَ",
+        "terjemahan": "Sesiapa yang membaca Inna Anzalnahu fi Lailatil Qadr selepas wuduknya sekali, dia termasuk dalam golongan Siddiqin."
+      }
+    },
+    {
+      "id": 18,
+      "dakwaan_sunnah": "Makan bersama dalam satu dulang dengan dakwaan makanan itu tidak akan dihisab",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Ibn al-Jawzi (Makan berjemaah mendatangkan berkat adalah sahih, tetapi 'tidak dihisab' adalah palsu)",
+        "matan": "طَعَامُ الْجَمَاعَةِ لَا حِسَابَ عَلَيْهِ",
+        "terjemahan": "Makanan yang dimakan secara berjemaah tidak akan dihisab ke atasnya."
+      }
+    },
+    {
+      "id": 19,
+      "dakwaan_sunnah": "Mandi sunat pada malam Nisfu Syaaban dengan janji diampunkan dosa pada setiap titisan air",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu (Palsu) - Al-Syaukani dalam al-Fawaid al-Majmu'ah",
+        "matan": "مَنِ اغْتَسَلَ لَيْلَةَ النِّصْفِ مِنْ شَعْبَانَ غُفِرَ لَهُ بِكُلِّ قَطْرَةٍ ذَنْبٌ",
+        "terjemahan": "Sesiapa yang mandi pada malam Nisfu Syaaban, diampunkan baginya satu dosa bagi setiap titisan air."
+      }
+    },
+    {
+      "id": 20,
+      "dakwaan_sunnah": "Mengusap mata selepas bersin dan membaca doa tertentu",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Maudu / La Asla Lahu (Yang sahih hanya mengucapkan Alhamdulillah selepas bersin)",
+        "matan": "مَنْ عَطَسَ فَقَالَ الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ... لَمْ يَرْمَدْ أَبَدًا",
+        "terjemahan": "Sesiapa yang bersin lalu mengucapkan Alhamdulillahi 'ala kulli hal... dia tidak akan sakit mata selama-lamanya."
+      }
+    }
+  ],
+  "perbuatan_dalam_solat_hingga_selesai_mazhab_syafii": [
+    {
+      "id": 1,
+      "perbuatan": "Melafazkan Niat (Usolli) Sebelum Takbiratul Ihram",
+      "huraian_ringkas": "Menyebut lafaz niat secara perlahan sebelum takbir bagi menyelaraskan hati dan lisan.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 1551) - Qiyas kepada pelafazan niat haji Nabi SAW",
+        "matan": "سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: لَبَّيْكَ عُمْرَةً وَحَجًّا",
+        "terjemahan": "Aku mendengar Rasulullah SAW melafazkan: Labbaika 'umratan wa hajjan."
+      }
+    },
+    {
+      "id": 2,
+      "perbuatan": "Meletakkan Tangan di Bawah Dada dan di Atas Pusat (Bersedekap) Semasa Qiam",
+      "huraian_ringkas": "Meletakkan tangan kanan di atas tangan kiri di bawah dada dan di atas pusat (berbeza dengan pandangan meletakkan di atas dada).",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 756) & Sahih Ibn Khuzaimah (No. 479)",
+        "matan": "رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَضَعُ يَمِينَهُ عَلَى شِمَالِهِ فِي الصَّلَاةِ تَحْتَ السُّرَّةِ / عَلَى صَدْرِهِ",
+        "terjemahan": "Aku melihat Rasulullah SAW meletakkan tangan kanannya di atas tangan kirinya dalam solat (riwayat di bawah dada/atas pusat)."
+      }
+    },
+    {
+      "id": 3,
+      "perbuatan": "Membaca Bismillahirrahmanirrahim Secara Kuat (Jahr) dalam Solat Jahriyah",
+      "huraian_ringkas": "Menguatkan bacaan Basmalah sebelum al-Fatihah kerana ia dianggap ayat pertama surah al-Fatihah dalam mazhab Syafii.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih Ibn Khuzaimah (No. 499) & Sunan al-Daraqutni (No. 1190 - Sahih)",
+        "matan": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَجْهَرُ بِبِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "terjemahan": "Adalah Rasulullah SAW menguatkan bacaan Bismillahirrahmanirrahim (dalam solat)."
+      }
+    },
+    {
+      "id": 4,
+      "perbuatan": "Menggerakkan Jari Telunjuk Hanya Sekali Ketika Menyebut 'Illallah' dalam Tasyahud",
+      "huraian_ringkas": "Mengangkat jari telunjuk kanan sekali sahaja ketika lafaz 'Illallah' tanpa menggerak-gerakkannya secara berterusan sepanjang tasyahud.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan Abi Dawud (No. 989 - Sahih)",
+        "matan": "أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُشِيرُ بِأُصْبُعِهِ إِذَا دَعَا وَلَا يُحَرِّكُهَا",
+        "terjemahan": "Bahawa Nabi SAW mengisyaratkan dengan jari telunjuknya apabila berdoa (dalam tasyahud) dan baginda tidak menggerak-gerakkannya."
+      }
+    },
+    {
+      "id": 5,
+      "perbuatan": "Membaca Doa Qunut pada Rakaat Kedua Solat Subuh Secara Berterusan",
+      "huraian_ringkas": "Mengangkat tangan dan membaca doa qunut selepas rukuk rakaat kedua solat Subuh setiap hari.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Musnad Ahmad (No. 12657) & Sunan al-Kubra li al-Baihaqi (No. 3102)",
+        "matan": "مَا زَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْنُتُ فِي الْفَجْرِ حَتَّى فَارَقَ الدُّنْيَا",
+        "terjemahan": "Rasulullah SAW sentiasa berqunut dalam solat Subuh sehingga baginda wafat."
+      }
+    },
+    {
+      "id": 6,
+      "perbuatan": "Menyapu Muka dengan Tangan Kanan Selepas Memberi Salam",
+      "huraian_ringkas": "Menyapu dahi/muka selepas salam kedua sambil membaca doa 'Asyhadu an la ilaha illallah... Allahumma azhib anni al-hamma wal-hazan'.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Mu'jam al-Awsat li al-Tabarani (No. 3201 - Daif, diamalkan dalam fadail amal menurut ulama Syafiiyah)",
+        "matan": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا قَضَى صَلَاتَهُ مَسَحَ جَبْهَتَهُ بِيَدِهِ الْيُمْنَى",
+        "terjemahan": "Adalah Rasulullah SAW apabila selesai menunaikan solatnya, baginda menyapu dahinya dengan tangan kanannya."
+      }
+    },
+    {
+      "id": 7,
+      "perbuatan": "Berzikir dan Berwirid Secara Kuat (Jahr) Selepas Solat Fardu",
+      "huraian_ringkas": "Imam memimpin bacaan istighfar, ayat Kursi, tasbih, tahmid, dan takbir secara jelas selepas salam.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 841) & Sahih Muslim (No. 583)",
+        "matan": "أَنَّ رَفْعَ الصَّوْتِ بِالذِّكْرِ حِينَ يَنْصَرِفُ النَّاسُ مِنَ الْمَكْتُوبَةِ كَانَ عَلَى عَهْدِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+        "terjemahan": "Sesungguhnya mengangkat suara dengan zikir apabila orang ramai selesai daripada solat fardu adalah berlaku pada zaman Nabi SAW."
+      }
+    },
+    {
+      "id": 8,
+      "perbuatan": "Berdoa Secara Berjemaah Selepas Solat Fardu",
+      "huraian_ringkas": "Imam berdoa dengan mengangkat tangan selepas zikir dan makmum mengaminkannya.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Tirmidhi (No. 3499 - Hasan) - Doa paling didengari adalah di penghujung solat fardu",
+        "matan": "قِيلَ: يَا رَسُولَ اللَّهِ، أَيُّ الدُّعَاءِ أَسْمَعُ؟ قَالَ: جَوْفَ اللَّيْلِ الْآخِرِ، وَدُبُرَ الصَّلَوَاتِ الْمَكْتُوبَاتِ",
+        "terjemahan": "Ditanyakan: Wahai Rasulullah, doa manakah yang paling didengari (dimakbulkan)? Baginda menjawab: Pada tengah malam terakhir dan di penghujung solat-solat fardu."
+      }
+    },
+    {
+      "id": 9,
+      "perbuatan": "Bersalam-salaman dengan Jemaah Sebelah Selepas Selesai Solat dan Doa",
+      "huraian_ringkas": "Berjabat tangan dengan jemaah di kiri dan kanan setelah selesai solat dan wirid untuk mengeratkan ukhuwah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 3553) - Sahabat berebut bersalam dengan Nabi SAW selepas solat",
+        "matan": "فَصَلَّى بِالنَّاسِ الْعَصْرَ، ثُمَّ انْصَرَفَ، فَقَامَ إِلَيْهِ النَّاسُ يَأْخُذُونَ بِيَدِهِ",
+        "terjemahan": "Baginda mengimamkan orang ramai solat Asar, kemudian selesai solat, lalu orang ramai bangun menuju kepada baginda dan memegang (bersalam dengan) tangan baginda."
+      }
+    },
+    {
+      "id": 10,
+      "perbuatan": "Menepuk Bahu Imam untuk Membentuk Jemaah Baharu (Masbuq Menjadi Makmum kepada Masbuq)",
+      "huraian_ringkas": "Menyentuh bahu seorang makmum masbuq yang sedang menyambung solat untuk menjadikannya imam bagi jemaah baharu yang lewat.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 697) & Sahih Muslim (No. 3010) - Hadis Ibn Abbas RA solat malam bersama Nabi SAW dan berpindah posisi menjadi makmum",
+        "matan": "فَقُمْتُ عَنْ يَسَارِهِ فَأَخَذَ بِرَأْسِي مِنْ وَرَائِي فَجَعَلَنِي عَنْ يَمِينِهِ",
+        "terjemahan": "Aku berdiri di sebelah kiri baginda, lalu baginda memegang kepalaku dari belakang dan meletakkan aku di sebelah kanan baginda (sah mengubah niat menjadi imam/makmum dalam solat)."
+      }
+    }
+  ],
+  "perbuatan_mencintai_nabi_ahli_sunnah": [
+    {
+      "id": 1,
+      "perbuatan": "Bertawassul dengan Zat, Kedudukan (Jah), dan Kemuliaan Nabi SAW dalam Doa",
+      "huraian_ringkas": "Berdoa kepada Allah dengan bertawassul melalui kedudukan tinggi Nabi SAW di sisi Allah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Tirmidhi (No. 3578 - Sahih) - Hadis lelaki buta yang diajar bertawassul dengan Nabi SAW",
+        "matan": "اللَّهُمَّ إِنِّي أَسْأَلُكَ وَأَتَوَجَّهُ إِلَيْكَ بِنَبِيِّكَ مُحَمَّدٍ نَبِيِّ الرَّحْمَةِ",
+        "terjemahan": "Ya Allah, sesungguhnya aku memohon kepada-Mu dan menghadap kepada-Mu dengan perantaraan Nabi-Mu Muhammad, Nabi pembawa rahmat."
+      }
+    },
+    {
+      "id": 2,
+      "perbuatan": "Bertabarruk (Mengambil Berkat) dengan Peninggalan Nabi SAW (Rambut, Jubah, Bekas Minuman)",
+      "huraian_ringkas": "Memuliakan dan mengambil keberkatan daripada athar (peninggalan) fizikal Rasulullah SAW yang masih terpelihara.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 171) & Sahih Muslim (No. 2069) - Ummu Sulaim dan Asma binti Abi Bakr bertabarruk dengan peluh dan jubah Nabi SAW",
+        "matan": "فَهَذِهِ جُبَّةُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ... فَنَحْنُ نَغْسِلُهَا لِلْمَرْضَى يُسْتَشْفَى بِهَا",
+        "terjemahan": "Inilah jubah Rasulullah SAW... maka kami membasuhnya untuk orang-orang sakit bagi memohon kesembuhan dengannya."
+      }
+    },
+    {
+      "id": 3,
+      "perbuatan": "Bermusafir Khusus untuk Menziarahi Makam Rasulullah SAW di Madinah",
+      "huraian_ringkas": "Memasang niat bermusafir ke Madinah semata-mata untuk menziarahi makam Nabi SAW selain Masjid Nabawi.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sunan al-Daraqutni (No. 2695) & Syu'ab al-Iman li al-Baihaqi (Dihasankan oleh Imam al-Subki dan al-Nawawi)",
+        "matan": "مَنْ زَارَ قَبْرِي وَجَبَتْ لَهُ شَفَاعَتِي",
+        "terjemahan": "Sesiapa yang menziarahi kuburku, wajib baginya mendapat syafaatku."
+      }
+    },
+    {
+      "id": 4,
+      "perbuatan": "Beristighathah (Memohon Syafaat dan Pertolongan Doa) di Hadapan Makam Nabi SAW",
+      "huraian_ringkas": "Menghadap makam baginda ketika ziarah sambil memohon agar baginda mendoakan keampunan kepada Allah.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Quran Surah an-Nisa: 64 & Kisah al-Utbi yang dinukilkan oleh Imam al-Nawawi dalam al-Majmu'",
+        "matan": "وَلَوْ أَنَّهُمْ إِذْ ظَلَمُوا أَنْفُسَهُمْ جَاءُوكَ فَاسْتَغْفَرُوا اللَّهَ وَاسْتَغْفَرَ لَهُمُ الرَّسُولُ لَوَجَدُوا اللَّهَ تَوَّابًا رَحِيمًا",
+        "terjemahan": "Dan kalaulah mereka ketika menganiaya diri mereka sendiri datang kepadamu (wahai Muhammad) lalu memohon ampun kepada Allah, dan Rasulullah juga memohon ampun untuk mereka, tentulah mereka mendapati Allah Maha Penerima taubat lagi Maha Mengasihani."
+      }
+    },
+    {
+      "id": 5,
+      "perbuatan": "Berdiri (Mahallul Qiyam) Ketika Membaca Kisah Kelahiran Nabi SAW dalam Majlis Maulid",
+      "huraian_ringkas": "Berdiri sebagai tanda kegembiraan, memuliakan, dan menyambut ingatan kelahiran baginda.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 3043) & Sahih Muslim (No. 1768) - Perintah Nabi SAW agar berdiri memuliakan pemimpin (Sa'ad bin Mu'az RA)",
+        "matan": "قُومُوا إِلَى سَيِّدِكُمْ",
+        "terjemahan": "Berdirilah kamu semua untuk menghormati penghulu kamu."
+      }
+    },
+    {
+      "id": 6,
+      "perbuatan": "Melantunkan Qasidah Pujian Agung kepada Nabi SAW (Seperti Qasidah Burdah Imam al-Busiri)",
+      "huraian_ringkas": "Mengungkapkan pujian sastera yang tinggi terhadap sifat fizikal dan akhlak Rasulullah SAW.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Musnad Ahmad (No. 15641) - Nabi SAW menghadiahkan selendang (burdah) kepada Ka'ab bin Zuhair RA setelah mendengar qasidah pujiannya",
+        "matan": "إِنَّ الرَّسُولَ لَنُورٌ يُسْتَضَاءُ بِهِ، مُهَنَّدٌ مِنْ سُيُوفِ اللَّهِ مَسْلُولُ",
+        "terjemahan": "Sesungguhnya Rasulullah itu adalah cahaya yang menerangi, sebilah pedang terhunus daripada pedang-pedang Allah."
+      }
+    },
+    {
+      "id": 7,
+      "perbuatan": "Mengucapkan 'Ya Rasulullah' atau 'Ya Sayyidi Ya Rasulullah' Ketika Rindu dan Berselawat",
+      "huraian_ringkas": "Menyeru nama baginda dengan panggilan penghormatan sebagai tanda kasih sayang dan keyakinan bahawa selawat disampaikan kepada baginda.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 1423 - al-Adab al-Mufrad) - Ucapan Ibn Umar RA 'Ya Muhammad' ketika kakinya kebas",
+        "matan": "خَدِرَتْ رِجْلُ ابْنِ عُمَرَ فَقَالَ لَهُ رَجُلٌ: اذْكُرْ أَحَبَّ النَّاسِ إِلَيْكَ، فَقَالَ: يَا مُحَمَّدُ",
+        "terjemahan": "Kaki Ibn Umar RA berasa kebas, lalu seorang lelaki berkata kepadanya: Sebutlah nama orang yang paling engkau cintai. Maka beliau berseru: Wahai Muhammad!"
+      }
+    },
+    {
+      "id": 8,
+      "perbuatan": "Mencium Kubur/Mimbar atau Dinding Raudhah Kerana Rindu kepada Rasulullah SAW",
+      "huraian_ringkas": "Menunjukkan rasa kasih sayang yang mendalam terhadap tempat-tempat yang pernah didiami atau disentuh oleh Nabi SAW (bukan menyembahnya).",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Musnad Ahmad (No. 23583) - Perbuatan sahabat besar Abu Ayyub al-Ansari RA meletakkan wajahnya di atas makam Nabi SAW",
+        "matan": "إِنِّي جِئْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَلَمْ آتِ الْحَجَرَ",
+        "terjemahan": "Sesungguhnya aku datang menemui Rasulullah SAW dan bukannya aku datang menyembah batu ini."
+      }
+    },
+    {
+      "id": 9,
+      "perbuatan": "Menamakan Anak dengan Nama-nama dan Gelaran Nabi SAW (Muhammad, Ahmad, Taha, Yasin)",
+      "huraian_ringkas": "Mengambil keberkatan nama-nama baginda untuk diletakkan pada anak-anak agar mewarisi akhlak baginda.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Sahih al-Bukhari (No. 6188) & Sahih Muslim (No. 2133)",
+        "matan": "تَسَمَّوْا بِاسْمِي وَلَا تَكْتَنُوا بِكُنْيَتِي",
+        "terjemahan": "Namakanlah anak-anak kamu dengan namaku, dan janganlah kamu menggunakan gelaran kunyahku."
+      }
+    },
+    {
+      "id": 10,
+      "perbuatan": "Menyambut Hari Isnin dan Bulan Rabiulawal dengan Syukur dan Jamuan Makan",
+      "huraian_ringkas": "Menzahirkan kegembiraan atas nikmat diutuskan Nabi Muhammad SAW sebagai rahmat sekalian alam.",
+      "sandaran_dalil": {
+        "ada_hadis": true,
+        "status_dalil": "Al-Quran Surah Yunus: 58 - Perintah bergembira dengan kurniaan dan rahmat Allah (Nabi SAW)",
+        "matan": "قُلْ بِفَضْلِ اللَّهِ وَبِرَحْمَتِهِ فَبِذَلِكَ فَلْيَفْرَحُوا هُوَ خَيْرٌ مِمَّا يَجْمَعُونَ",
+        "terjemahan": "Katakanlah (wahai Muhammad): Dengan kurniaan Allah dan rahmat-Nya, maka dengan yang demikian itu hendaklah mereka bergembira; ia adalah lebih baik daripada apa yang mereka kumpulkan."
+      }
+    }
+  ]
+}

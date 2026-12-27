@@ -1,0 +1,632 @@
+{
+  "fadail_amal": {
+    "daif": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَرَأَ يَس فِي لَيْلَةٍ ابْتِغَاءَ وَجْهِ اللَّهِ غُفِرَ لَهُ فِي تِلْكَ اللَّيْلَةِ",
+        "terjemahan": "Sesiapa yang membaca surah Yasin pada suatu malam kerana mengharapkan keredaan Allah, diampunkan dosanya pada malam tersebut."
+      },
+      {
+        "id": 2,
+        "matan": "اقْرَءُوا يَس عَلَى مَوْتَاكُمْ",
+        "terjemahan": "Bacalah surah Yasin ke atas orang yang hampir mati (atau orang mati) dalam kalangan kamu."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ زَارَ قَبْرَ وَالِدَيْهِ أَوْ أَحَدِهِمَا فِي كُلِّ جُمُعَةٍ غُفِرَ لَهُ وَكُتِبَ بَرًّا",
+        "terjemahan": "Sesiapa yang menziarahi kubur kedua ibu bapanya atau salah seorang daripada mereka pada setiap hari Jumaat, diampunkan dosanya dan dicatat sebagai anak yang berbakti."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ صَلَّى الْفَجْرَ فِي جَمَاعَةٍ ثُمَّ قَعَدَ يَذْكُرُ اللَّهَ حَتَّى تَطْلُعَ الشَّمْسُ ثُمَّ صَلَّى رَكْعَتَيْنِ كَانَتْ لَهُ كَأَجْرِ حَجَّةٍ وَعُمْرَةٍ تَامَّةٍ تَامَّةٍ تَامَّةٍ",
+        "terjemahan": "Sesiapa yang solat Subuh berjemaah kemudian duduk berzikir kepada Allah hingga terbit matahari, lalu solat dua rakaat, baginya pahala seperti haji dan umrah yang sempurna, sempurna, sempurna."
+      },
+      {
+        "id": 5,
+        "matan": "تَوَسَّلُوا بِجَاهِي فَإِنَّ جَاهِي عِنْدَ اللَّهِ عَظِيمٌ",
+        "terjemahan": "Bertawassullah dengan kedudukanku (kemuliaanku), kerana sesungguhnya kedudukanku di sisi Allah sangat agung."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ تَمَسَّكَ بِسُنَّتِي عِنْدَ فَسَادِ أُمَّتِي فَلَهُ أَجْرُ مِائَةِ شَهِيدٍ",
+        "terjemahan": "Sesiapa yang berpegang teguh dengan sunnahku ketika rosaknya umatku, maka baginya pahala seratus orang yang mati syahid."
+      },
+      {
+        "id": 7,
+        "matan": "نَوْمُ الصَّائِمِ عِبَادَةٌ وَصُمْتُهُ تَسْبِيحٌ وَعَمَلُهُ مُضَاعَفٌ وَدُعَاؤُهُ مُسْتَجَابٌ",
+        "terjemahan": "Tidurnya orang yang berpuasa adalah ibadat, diamnya adalah tasbih, amalannya digandakan, dan doanya dimakbulkan."
+      },
+      {
+        "id": 8,
+        "matan": "صُومُوا تَصِحُّوا",
+        "terjemahan": "Berpuasalah kamu, nescaya kamu akan sihat."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ صَلَّى بَعْدَ الْمَغْرِبِ سِتَّ رَكَعَاتٍ لَمْ يَتَكَلَّمْ فِيمَا بَيْنَهُنَّ بِسُوءٍ عُدِلْنَ لَهُ بِعِبَادَةِ ثِنْتَيْ عَشْرَةَ سَنَةً",
+        "terjemahan": "Sesiapa yang solat enam rakaat selepas Maghrib tanpa bercakap perkara buruk di antaranya, maka ia menyamai ibadat selama dua belas tahun."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ أَحْيَا لَيْلَتَيِ الْعِيدَيْنِ لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ",
+        "terjemahan": "Sesiapa yang menghidupkan dua malam hari raya (Aidilfitri dan Aidiladha), tidak akan mati hatinya pada hari matinya hati-hati manusia."
+      }
+    ],
+    "daif_jiddan": [
+      {
+        "id": 1,
+        "matan": "لَوْ أَحْسَنَ أَحَدُكُمْ ظَنَّهُ بِحَجَرٍ لَنَفَعَهُ اللَّهُ بِهِ",
+        "terjemahan": "Sekiranya seseorang daripada kamu bersangka baik terhadap seketul batu, nescaya Allah akan memberi manfaat kepadanya dengannya."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَضَى لِأَخِيهِ الْمُسْلِمِ حَاجَةً كَانَ لَهُ مِنَ الْأَجْرِ كَمَنْ حَجَّ وَاعْتَمَرَ",
+        "terjemahan": "Sesiapa yang menunaikan hajat saudaranya yang Muslim, baginya pahala seperti orang yang menunaikan haji dan umrah."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ مَشَى فِي حَاجَةِ أَخِيهِ الْمُسْلِمِ كَتَبَ اللَّهُ لَهُ بِكُلِّ خُطْوَةٍ سَبْعِينَ حَسَنَةً وَمَحَا عَنْهُ سَبْعِينَ سَيِّئَةً",
+        "terjemahan": "Sesiapa yang berjalan untuk menunaikan hajat saudaranya yang Muslim, Allah mencatatkan baginya pada setiap langkah tujuh puluh kebaikan dan menghapuskan daripadanya tujuh puluh kejahatan."
+      },
+      {
+        "id": 4,
+        "matan": "الْمَسْجِدُ بَيْتُ كُلِّ تَقِيٍّ",
+        "terjemahan": "Masjid adalah rumah bagi setiap orang yang bertakwa."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ زَارَنِي بَعْدَ مَوْتِي فَكَأَنَّمَا زَارَنِي فِي حَيَاتِي",
+        "terjemahan": "Sesiapa yang menziarahiku selepas kewafatanku, maka seolah-olah dia menziarahiku semasa hidupku."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ حَجَّ الْبَيْتَ وَلَمْ يَزُرْنِي فَقَدْ جَفَانِي",
+        "terjemahan": "Sesiapa yang menunaikan haji ke Baitullah tetapi tidak menziarahiku, maka sesungguhnya dia telah bersikap kasar (menjauhkan diri) terhadapku."
+      },
+      {
+        "id": 7,
+        "matan": "حُبُّ الْوَطَنِ مِنَ الْإِيمَانِ",
+        "terjemahan": "Cintakan tanah air adalah sebahagian daripada iman."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ أَخْلَصَ لِلَّهِ أَرْبَعِينَ يَوْمًا ظَهَرَتْ يَنَابِيعُ الْحِكْمَةِ مِنْ قَلْبِهِ عَلَى لِسَانِهِ",
+        "terjemahan": "Sesiapa yang mengikhlaskan diri kerana Allah selama empat puluh hari, akan terpancar mata air hikmah dari hatinya ke lidahnya."
+      },
+      {
+        "id": 9,
+        "matan": "أَفْضَلُ الْعِبَادَةِ انْتِظَارُ الْفَرَجِ",
+        "terjemahan": "Sebaik-baik ibadat adalah menunggu jalan keluar (kelapangan daripada kesusahan)."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ عَرَفَ نَفْسَهُ فَقَدْ عَرَفَ رَبَّهُ",
+        "terjemahan": "Sesiapa yang mengenal dirinya, maka sesungguhnya dia telah mengenal Tuhannya."
+      }
+    ],
+    "maudu": [
+      {
+        "id": 1,
+        "matan": "رَجَبٌ شَهْرُ اللَّهِ وَشَعْبَانُ شَهْرِي وَرَمَضَانُ شَهْرُ أُمَّتِي",
+        "terjemahan": "Rejab adalah bulan Allah, Syaaban adalah bulanku, dan Ramadan adalah bulan umatku."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ صَامَ ثَلَاثَةَ أَيَّامٍ مِنْ رَجَبٍ كَتَبَ اللَّهُ لَهُ صِيَامَ شَهْرٍ",
+        "terjemahan": "Sesiapa yang berpuasa tiga hari pada bulan Rejab, Allah mencatatkan baginya pahala puasa sebulan."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ صَلَّى لَيْلَةَ النِّصْفِ مِنْ شَعْبَانَ مِائَةَ رَكْعَةٍ يَقْرَأُ فِي كُلِّ رَكْعَةٍ بِفَاتِحَةِ الْكِتَابِ وَقُلْ هُوَ اللَّهُ أَحَدٌ عَشْرَ مَرَّاتٍ قَضَى اللَّهُ لَهُ كُلَّ حَاجَةٍ",
+        "terjemahan": "Sesiapa yang solat pada malam Nisfu Syaaban sebanyak seratus rakaat, membaca pada setiap rakaat al-Fatihah dan Qul Huwallahu Ahad sepuluh kali, Allah akan menunaikan segala hajatnya."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ اكْتَحَلَ يَوْمَ عَاشُورَاءَ لَمْ يَرْمَدْ أَبَدًا",
+        "terjemahan": "Sesiapa yang bercelak pada hari Asyura, dia tidak akan sakit mata selama-lamanya."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ وَسَّعَ عَلَى عِيَالِهِ يَوْمَ عَاشُورَاءَ وَسَّعَ اللَّهُ عَلَيْهِ سَائِرَ سَنَتِهِ",
+        "terjemahan": "Sesiapa yang meluaskan perbelanjaan ke atas keluarganya pada hari Asyura, Allah akan meluaskan rezekinya sepanjang tahun tersebut."
+      },
+      {
+        "id": 6,
+        "matan": "الْبَاذِنْجَانُ شِفَاءٌ مِنْ كُلِّ دَاءٍ",
+        "terjemahan": "Buah terung adalah penawar bagi segala penyakit."
+      },
+      {
+        "id": 7,
+        "matan": "النَّظَرُ إِلَى الْوَجْهِ الْحَسَنِ عِبَادَةٌ",
+        "terjemahan": "Memandang wajah yang cantik/kacak adalah satu ibadat."
+      },
+      {
+        "id": 8,
+        "matan": "لَوْلَاكَ لَمَا خَلَقْتُ الْأَفْلَاكَ",
+        "terjemahan": "Kalaulah bukan kerana engkau (wahai Muhammad), tidaklah Aku ciptakan cakerawala ini."
+      },
+      {
+        "id": 9,
+        "matan": "اعْمَلْ لِدُنْيَاكَ كَأَنَّكَ تَعِيشُ أَبَدًا وَاعْمَلْ لِآخِرَتِكَ كَأَنَّكَ تَمُوتُ غَدًا",
+        "terjemahan": "Bekerjalah untuk duniamu seolah-olah kamu akan hidup selamanya, dan beramallah untuk akhiratmu seolah-olah kamu akan mati esok."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ صَلَّى صَلَاةَ الرَّغَائِبِ فِي أَوَّلِ لَيْلَةِ جُمُعَةٍ مِنْ رَجَبٍ غُفِرَتْ لَهُ ذُنُوبُهُ وَلَوْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ",
+        "terjemahan": "Sesiapa yang menunaikan solat Raghaib pada malam Jumaat pertama bulan Rejab, diampunkan dosa-dosanya walaupun sebanyak buih di lautan."
+      }
+    ],
+    "munkar": [
+      {
+        "id": 1,
+        "matan": "مَنْ تَوَضَّأَ فَمَسَحَ عُنُقَهُ وُقِيَ الْغُلَّ يَوْمَ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang berwuduk lalu menyapu lehernya, dia akan dipelihara daripada belenggu pada hari kiamat."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ صَلَّى عَلَيَّ فِي يَوْمٍ أَلْفَ مَرَّةٍ لَمْ يَمُتْ حَتَّى يَرَى مَقْعَدَهُ مِنَ الْجَنَّةِ",
+        "terjemahan": "Sesiapa yang berselawat ke atasku dalam sehari sebanyak seribu kali, dia tidak akan mati sehingga dia melihat tempat duduknya di dalam syurga."
+      },
+      {
+        "id": 3,
+        "matan": "إِذَا تَحَيَّرْتُمْ فِي الْأُمُورِ فَاسْتَعِينُوا بِأَهْلِ الْقُبُورِ",
+        "terjemahan": "Apabila kamu kebingungan dalam sesuatu urusan, maka mintalah pertolongan daripada ahli kubur."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ حَفِظَ عَلَى أُمَّتِي أَرْبَعِينَ حَدِيثًا بَعَثَهُ اللَّهُ يَوْمَ الْقِيَامَةِ فَقِيهًا عَالِمًا",
+        "terjemahan": "Sesiapa yang menghafaz untuk umatku empat puluh hadis, Allah akan membangkitkannya pada hari kiamat sebagai seorang yang faqih lagi alim."
+      },
+      {
+        "id": 5,
+        "matan": "صَلَاةٌ بِسِوَاكٍ خَيْرٌ مِنْ سَبْعِينَ صَلَاةً بِغَيْرِ سِوَاكٍ",
+        "terjemahan": "Satu solat dengan bersugi lebih baik daripada tujuh puluh solat tanpa bersugi."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ تَعَلَّمَ الْقُرْآنَ ثُمَّ نَسِيَهُ لَقِيَ اللَّهَ يَوْمَ الْقِيَامَةِ أَجْذَمَ",
+        "terjemahan": "Sesiapa yang mempelajari al-Quran kemudian melupakannya, dia akan bertemu Allah pada hari kiamat dalam keadaan kudung (atau berpenyakit kusta)."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَبَّلَ بَيْنَ عَيْنَيْ أُمِّهِ كَانَ لَهُ سِتْرًا مِنَ النَّارِ",
+        "terjemahan": "Sesiapa yang mencium di antara dua mata ibunya, ia menjadi penghalang baginya daripada api neraka."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ زَارَ أَخَاهُ الْمُسْلِمَ فِي اللَّهِ نَادَاهُ مُنَادٍ مِنَ السَّمَاءِ أَنْ طِبْتَ وَطَابَ مَمْشَاكَ",
+        "terjemahan": "Sesiapa yang menziarahi saudaranya yang Muslim kerana Allah, penyeru dari langit akan menyerunya: Berbahagialah kamu dan eloklah perjalananmu."
+      },
+      {
+        "id": 9,
+        "matan": "لَا صَلَاةَ لِجَارِ الْمَسْجِدِ إِلَّا فِي الْمَسْجِدِ",
+        "terjemahan": "Tidak ada solat (yang sempurna) bagi jiran masjid melainkan di dalam masjid."
+      },
+      {
+        "id": 10,
+        "matan": "الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ (بِزِيَادَةِ: مَنْ أَكَلَ كَذَا كُتِبَ لَهُ كَذَا)",
+        "terjemahan": "Sesiapa yang makan bersama orang yang diampunkan dosanya, maka dia juga akan diampunkan dosanya."
+      }
+    ]
+  },
+  "wirid": {
+    "daif": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَالَ حِينَ يُصْبِحُ وَحِينَ يُمْسِي: اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ عَلَيْكَ تَوَكَّلْتُ وَأَنْتَ رَبُّ الْعَرْشِ الْعَظِيمِ... لَمْ يُصِبْهُ فِي نَفْسِهِ وَلَا أَهْلِهِ وَلَا مَالِهِ شَيْءٌ يَكْرَهُهُ",
+        "terjemahan": "Sesiapa yang membaca pada waktu pagi dan petang: 'Ya Allah, Engkaulah Tuhanku, tiada Tuhan melainkan Engkau, kepada-Mu aku bertawakal dan Engkau Tuhan Arasy yang agung...' tidak akan menimpa dirinya, keluarganya, dan hartanya sesuatu yang tidak disukainya."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَالَ فِي دُبُرِ صَلَاةِ الْفَجْرِ وَهُوَ ثَانٍ رِجْلَيْهِ قَبْلَ أَنْ يَتَكَلَّمَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ... عَشْرَ مَرَّاتٍ كُتِبَ لَهُ عَشْرُ حَسَنَاتٍ",
+        "terjemahan": "Sesiapa yang membaca selepas solat Subuh dalam keadaan masih melipat kakinya sebelum bercakap: 'La ilaha illallah wahdahu la syarika lah...' sepuluh kali, dicatatkan baginya sepuluh kebaikan."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَالَ حِينَ يَأْوِي إِلَى فِرَاشِهِ: أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ ثَلَاثَ مَرَّاتٍ غَفَرَ اللَّهُ لَهُ ذُنُوبَهُ وَلَوْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ",
+        "terjemahan": "Sesiapa yang membaca ketika hendak tidur: 'Astaghfirullahallazi la ilaha illa huwal hayyul qayyumu wa atubu ilaih' tiga kali, Allah mengampunkan dosanya walaupun sebanyak buih di lautan."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَالَ إِذَا أَصْبَحَ: اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ فَقَدْ أَدَّى شُكْرَ يَوْمِهِ",
+        "terjemahan": "Sesiapa yang membaca pada waktu pagi: 'Ya Allah, nikmat apa pun yang ada padaku atau pada seseorang daripada makhluk-Mu pada pagi ini, maka ia daripada-Mu semata-mata...' maka dia telah menunaikan syukur pada hari itu."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَالَ: سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ",
+        "terjemahan": "Sesiapa yang membaca: 'Subhanallahil azimi wa bihamdih', ditanamkan baginya sepohon kurma di dalam syurga."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَالَ: جَزَى اللَّهُ عَنَّا مُحَمَّدًا بِمَا هُوَ أَهْلُهُ أَتْعَبَ سَبْعِينَ كَاتِبًا أَلْفَ صَبَاحٍ",
+        "terjemahan": "Sesiapa yang membaca: 'Jazallahu anna Muhammadan bima huwa ahluh', dia telah memenatkan tujuh puluh malaikat pencatat selama seribu pagi."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَالَ كُلَّ يَوْمٍ مِائَةَ مَرَّةٍ: لَا إِلَهَ إِلَّا اللَّهُ الْمَلِكُ الْحَقُّ الْمُبِينُ كَانَ لَهُ أَمَانًا مِنَ الْفَقْرِ وَأُنْسًا مِنْ وَحْشَةِ الْقَبْرِ",
+        "terjemahan": "Sesiapa yang membaca setiap hari seratus kali: 'La ilaha illallahul malikul haqqul mubin', ia menjadi keamanan baginya daripada kefakiran dan peneman daripada kesunyian kubur."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَالَ حِينَ يَدْخُلُ السُّوقَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ... كَتَبَ اللَّهُ لَهُ أَلْفَ أَلْفِ حَسَنَةٍ",
+        "terjemahan": "Sesiapa yang membaca ketika masuk ke pasar: 'La ilaha illallah wahdahu la syarika lah...' Allah mencatatkan baginya sejuta kebaikan."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَالَ بَعْدَ صَلَاةِ الْجُمُعَةِ قَبْلَ أَنْ يَتَكَلَّمَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ مِائَةَ مَرَّةٍ غُفِرَ لَهُ مِائَةُ أَلْفِ ذَنْبٍ",
+        "terjemahan": "Sesiapa yang membaca selepas solat Jumaat sebelum bercakap: 'Subhanallahi wa bihamdihi subhanallahil azim' seratus kali, diampunkan baginya seratus ribu dosa."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ لَزِمَ الِاسْتِغْفَارَ جَعَلَ اللَّهُ لَهُ مِنْ كُلِّ هَمٍّ فَرَجًا وَمِنْ كُلِّ ضِيقٍ مَخْرَجًا وَرَزَقَهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+        "terjemahan": "Sesiapa yang melazimi istighfar, Allah akan menjadikan baginya jalan keluar daripada setiap kesempitan, kelapangan daripada setiap kebimbangan, dan memberinya rezeki dari arah yang tidak disangka-sangka."
+      }
+    ],
+    "daif_jiddan": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَالَ فِي كُلِّ يَوْمٍ: أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ... سَبْعِينَ مَرَّةً غُفِرَتْ لَهُ سَبْعُمِائَةِ ذَنْبٍ",
+        "terjemahan": "Sesiapa yang membaca pada setiap hari: 'Astaghfirullahallazi la ilaha illa huwal hayyul qayyum...' tujuh puluh kali, diampunkan baginya tujuh ratus dosa."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَالَ: يَا حَيُّ يَا قَيُّومُ أَرْبَعِينَ مَرَّةً كُلَّ يَوْمٍ أَحْيَا اللَّهُ قَلْبَهُ",
+        "terjemahan": "Sesiapa yang membaca: 'Ya Hayyu Ya Qayyum' empat puluh kali setiap hari, Allah akan menghidupkan hatinya."
+      },
+      {
+        "id": 3,
+        "matan": "أَكْثِرُوا مِنْ ذِكْرِ اللَّهِ حَتَّى يَقُولُوا مَجْنُونٌ",
+        "terjemahan": "Perbanyakkanlah berzikir kepada Allah sehingga orang ramai mengatakan kamu gila."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَالَ: اللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ كُلَّ يَوْمٍ سَبْعًا وَعِشْرِينَ مَرَّةً كَانَ مِنَ الَّذِينَ يُسْتَجَابُ لَهُمْ",
+        "terjemahan": "Sesiapa yang membaca: 'Allahummaghfir lil mu'minina wal mu'minat' setiap hari dua puluh tujuh kali, dia termasuk dalam golongan yang dimakbulkan doanya."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَالَ عِنْدَ الْمَسَاءِ: بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ... ثَلَاثَ مَرَّاتٍ لَمْ يَضُرَّهُ عَقْرَبٌ وَلَا حَيَّةٌ",
+        "terjemahan": "Sesiapa yang membaca pada waktu petang: 'Bismillahillazi la yadurru ma'asmihi syai'un...' tiga kali, tidak akan memudaratkannya kala jengking mahupun ular."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَالَ: سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ تَسَاقَطَتْ ذُنُوبُهُ كَمَا يَتَسَاقَطُ وَرَقُ الشَّجَرِ",
+        "terjemahan": "Sesiapa yang membaca: 'Subhanallah walhamdulillah wa la ilaha illallah wallahu akbar', berguguranlah dosa-dosanya sebagaimana bergugurannya daun-daun pokok."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ ذَكَرَ اللَّهَ فِي السُّوقِ مُخْلِصًا عِنْدَ غَفْلَةِ النَّاسِ كَتَبَ اللَّهُ لَهُ أَلْفَ أَلْفِ حَسَنَةٍ",
+        "terjemahan": "Sesiapa yang berzikir kepada Allah di pasar dengan ikhlas ketika manusia sedang lalai, Allah mencatatkan baginya sejuta kebaikan."
+      },
+      {
+        "id": 8,
+        "matan": "لِكُلِّ شَيْءٍ صِقَالَةٌ وَصِقَالَةُ الْقُلُوبِ ذِكْرُ اللَّهِ",
+        "terjemahan": "Bagi setiap sesuatu ada penggilapnya, dan penggilap hati adalah berzikir kepada Allah."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَالَ: اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَأَنْزِلْهُ الْمَقْعَدَ الْمُقَرَّبَ عِنْدَكَ يَوْمَ الْقِيَامَةِ وَجَبَتْ لَهُ شَفَاعَتِي",
+        "terjemahan": "Sesiapa yang membaca: 'Ya Allah, selawatlah ke atas Muhammad dan tempatkanlah baginda di tempat yang dekat di sisi-Mu pada hari kiamat', wajib baginya mendapat syafaatku."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَالَ: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ مِائَةَ مَرَّةٍ فِي كُلِّ يَوْمٍ لَمْ يُصِبْهُ فَقْرٌ أَبَدًا",
+        "terjemahan": "Sesiapa yang membaca: 'La haula wa la quwwata illa billah' seratus kali pada setiap hari, dia tidak akan ditimpa kefakiran selama-lamanya."
+      }
+    ],
+    "maudu": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَالَ فِي رَجَبٍ: أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ تَوْبَةَ عَبْدٍ ظَالِمٍ... مَحَا اللَّهُ صَحِيفَتَهُ",
+        "terjemahan": "Sesiapa yang membaca pada bulan Rejab: 'Aku memohon ampun kepada Allah Yang Maha Agung...' Allah akan memadamkan lembaran catatan dosanya."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ سَبَّحَ اللَّهَ تَسْبِيحَةً وَاحِدَةً فِي رَجَبٍ خَلَقَ اللَّهُ لَهُ أَلْفَ مَلَكٍ يُسَبِّحُونَ اللَّهَ لَهُ إِلَى يَوْمِ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang bertasbih kepada Allah dengan satu tasbih pada bulan Rejab, Allah menciptakan baginya seribu malaikat yang bertasbih untuknya hingga hari kiamat."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَالَ: يَا اللَّهُ يَا رَحْمَنُ يَا رَحِيمُ يَا حَيُّ يَا قَيُّومُ أَلْفَ مَرَّةٍ نَظَرَ اللَّهُ إِلَيْهِ بِعَيْنِ الرَّحْمَةِ",
+        "terjemahan": "Sesiapa yang membaca: 'Ya Allah, Ya Rahman, Ya Rahim, Ya Hayyu, Ya Qayyum' seribu kali, Allah akan memandangnya dengan pandangan rahmat."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ كَتَبَ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ فَجَوَّدَهَا تَعْظِيمًا لِلَّهِ غُفِرَ لَهُ",
+        "terjemahan": "Sesiapa yang menulis 'Bismillahirrahmanirrahim' lalu memperelokkan tulisannya kerana mengagungkan Allah, diampunkan dosanya."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَالَ بَعْدَ كُلِّ صَلَاةٍ: آيَةَ الْكُرْسِيِّ وَسُبْحَانَ اللَّهِ ثَلَاثًا وَثَلَاثِينَ... لَمْ يَدْخُلِ النَّارَ وَلَوْ عَمِلَ عَمَلَ فِرْعَوْنَ",
+        "terjemahan": "Sesiapa yang membaca selepas setiap solat ayat Kursi dan tasbih tiga puluh tiga kali, dia tidak akan masuk neraka walaupun dia melakukan amalan Firaun."
+      },
+      {
+        "id": 6,
+        "matan": "الْأَذَانُ وَالْإِقَامَةُ فِي أُذُنِ الْمَوْلُودِ تَدْفَعُ عَنْهُ أُمَّ الصِّبْيَانِ",
+        "terjemahan": "Azan dan iqamah pada telinga bayi yang baru lahir menolak daripadanya gangguan jin Ummu Sibyan."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَالَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ... فِي يَوْمِ عَاشُورَاءَ كُتِبَ لَهُ أَجْرُ أَلْفِ حَجَّةٍ",
+        "terjemahan": "Sesiapa yang membaca: 'Subhanallahi wa bihamdihi adada khalqihi...' pada hari Asyura, dicatatkan baginya pahala seribu kali haji."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ ذَكَرَ اللَّهَ عِنْدَ الصَّبَاحِ بِهَذَا الدُّعَاءِ: اللَّهُمَّ إِنِّي أَسْأَلُكَ بِحَقِّ السَّائِلِينَ عَلَيْكَ... أَعْطَاهُ اللَّهُ سَبْعِينَ قَصْرًا",
+        "terjemahan": "Sesiapa yang berzikir pada waktu pagi dengan doa: 'Ya Allah, aku memohon kepada-Mu dengan hak orang-orang yang meminta...' Allah memberinya tujuh puluh mahligai."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَالَ: لَا إِلَهَ إِلَّا اللَّهُ خَالِصًا مُخْلِصًا مَدَّ اللَّهُ لَهُ صَوْتَهُ حَتَّى يَبْلُغَ الْعَرْشَ",
+        "terjemahan": "Sesiapa yang mengucapkan 'La ilaha illallah' dengan tulus ikhlas, Allah memanjangkan suaranya sehingga sampai ke Arasy."
+      },
+      {
+        "id": 10,
+        "matan": "دُعَاءُ الْقَدَحِ مَنْ قَرَأَهُ أَوْ حَمَلَهُ كَانَ آمِنًا مِنَ السِّحْرِ وَالْعَيْنِ وَالْغَرَقِ وَالْحَرَقِ",
+        "terjemahan": "Doa al-Qadah, sesiapa yang membacanya atau membawanya akan selamat daripada sihir, penyakit ain, mati lemas, dan kebakaran."
+      }
+    ],
+    "munkar": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَالَ حِينَ يُمْسِي: اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ... أَرْبَعَ مَرَّاتٍ أَعْتَقَهُ اللَّهُ مِنَ النَّارِ",
+        "terjemahan": "Sesiapa yang membaca pada waktu petang: 'Ya Allah, sesungguhnya aku berada pada waktu petang dengan mempersaksikan-Mu dan mempersaksikan para malaikat pemikul Arasy-Mu...' empat kali, Allah membebaskannya daripada api neraka."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَالَ فِي دُبُرِ صَلَاةِ الْمَغْرِبِ: اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ سَبْعَ مَرَّاتٍ ثُمَّ مَاتَ مِنْ لَيْلَتِهِ كُتِبَ لَهُ جِوَارٌ مِنَ النَّارِ",
+        "terjemahan": "Sesiapa yang membaca selepas solat Maghrib: 'Allahumma ajirni minan nar' tujuh kali kemudian dia meninggal dunia pada malam itu, dicatatkan baginya perlindungan daripada api neraka."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَالَ بَعْدَ الْوُضُوءِ: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ... طُبِعَ عَلَيْهَا بِطَابَعٍ فَلَمْ تُكْسَرْ إِلَى يَوْمِ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang membaca selepas berwuduk: 'Subhanakallahumma wa bihamdika asyhadu an la ilaha illa anta...' ia akan dimeterai dengan satu cop mohor yang tidak akan pecah hingga hari kiamat."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَالَ إِذَا خَرَجَ مِنْ بَيْتِهِ: بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ يُقَالُ لَهُ هُدِيتَ وَكُفِيتَ وَوُقِيتَ (بِزِيَادَةِ: فَيَلْقَى الشَّيْطَانُ شَيْطَانًا آخَرَ)",
+        "terjemahan": "Sesiapa yang keluar dari rumahnya lalu membaca zikir keluar rumah, syaitan akan bertemu syaitan lain lalu berkata: Bagaimana kamu mampu mengganggunya sedangkan dia telah diberi petunjuk, dicukupkan dan dipelihara."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَالَ حِينَ يَسْمَعُ الْمُؤَذِّنَ: مَرْحَبًا بِالْقَائِلِينَ عَدْلًا وَمَرْحَبًا بِالصَّلَاةِ وَأَهْلًا كَتَبَ اللَّهُ لَهُ أَلْفَ أَلْفِ حَسَنَةٍ",
+        "terjemahan": "Sesiapa yang membaca ketika mendengar muazin: 'Selamat datang kepada orang-orang yang berkata benar...' Allah mencatatkan baginya sejuta kebaikan."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَالَ: اللَّهُمَّ بَارِكْ لِي فِي الْمَوْتِ وَفِيمَا بَعْدَ الْمَوْتِ خَمْسًا وَعِشْرِينَ مَرَّةً فِي كُلِّ يَوْمٍ ثُمَّ مَاتَ عَلَى فِرَاشِهِ أَعْطَاهُ اللَّهُ أَجْرَ شَهِيدٍ",
+        "terjemahan": "Sesiapa yang membaca: 'Ya Allah, berkatilah aku pada kematian dan apa yang selepas kematian' dua puluh lima kali setiap hari, kemudian mati di atas katilnya, Allah memberinya pahala orang yang mati syahid."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَالَ: سُبْحَانَ اللَّهِ عَدَدَ مَا خَلَقَ فِي السَّمَاءِ... كَانَ لَهُ مِنَ الْأَجْرِ كَذَا وَكَذَا",
+        "terjemahan": "Sesiapa yang membaca: 'Subhanallah sebanyak bilangan apa yang diciptakan di langit...' baginya pahala sekian dan sekian."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَالَ عِنْدَ دُخُولِ الْخَلَاءِ: بِسْمِ اللَّهِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ سَتَرَ اللَّهُ عَوْرَتَهُ عَنْ أَعْيُنِ الْجِنِّ",
+        "terjemahan": "Sesiapa yang membaca ketika masuk tandas: 'Bismillah, Ya Allah aku berlindung dengan-Mu daripada syaitan jantan dan betina', Allah menutup auratnya daripada pandangan jin."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَالَ: رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا حِينَ يُصْبِحُ كَانَ حَقًّا عَلَى اللَّهِ أَنْ يُرْضِيَهُ",
+        "terjemahan": "Sesiapa yang membaca: 'Aku reda Allah sebagai Tuhan, Islam sebagai agama, dan Muhammad sebagai nabi' pada waktu pagi, menjadi hak ke atas Allah untuk meredainya pada hari kiamat."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَالَ فِي السُّجُودِ: يَا رَبِّ اغْفِرْ لِي ثَلَاثًا لَمْ يَرْفَعْ رَأْسَهُ حَتَّى يُغْفَرَ لَهُ",
+        "terjemahan": "Sesiapa yang membaca di dalam sujud: 'Wahai Tuhanku, ampunkanlah aku' tiga kali, tidaklah dia mengangkat kepalanya sehingga diampunkan dosanya."
+      }
+    ]
+  },
+  "membaca_ayat_surah_balasan_tertentu": {
+    "daif": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْوَاقِعَةِ فِي كُلِّ لَيْلَةٍ لَمْ تُصِبْهُ فَاقَةٌ أَبَدًا",
+        "terjemahan": "Sesiapa yang membaca surah al-Waqiah pada setiap malam, dia tidak akan ditimpa kepapaan (kemiskinan) selama-lamanya."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَرَأَ سُورَةَ الدُّخَانِ فِي لَيْلَةٍ أَصْبَحَ يَسْتَغْفِرُ لَهُ سَبْعُونَ أَلْفَ مَلَكٍ",
+        "terjemahan": "Sesiapa yang membaca surah ad-Dukhan pada suatu malam, pada waktu paginya tujuh puluh ribu malaikat akan memohon keampunan untuknya."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَرَأَ سُورَةَ الدُّخَانِ فِي لَيْلَةِ الْجُمُعَةِ غُفِرَ لَهُ",
+        "terjemahan": "Sesiapa yang membaca surah ad-Dukhan pada malam Jumaat, diampunkan dosanya."
+      },
+      {
+        "id": 4,
+        "matan": "إِنَّ لِكُلِّ شَيْءٍ قَلْبًا وَقَلْبُ الْقُرْآنِ يس وَمَنْ قَرَأَ يس كَتَبَ اللَّهُ لَهُ بِقِرَاءَتِهَا قِرَاءَةَ الْقُرْآنِ عَشْرَ مَرَّاتٍ",
+        "terjemahan": "Sesungguhnya bagi setiap sesuatu ada jantungnya, dan jantung al-Quran adalah Yasin. Sesiapa yang membaca Yasin, Allah mencatatkan baginya dengan bacaannya itu pahala membaca al-Quran sepuluh kali."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ وَخَوَاتِيمَ سُورَةِ الْبَقَرَةِ عِنْدَ الْكَرْبِ أَغَاثَهُ اللَّهُ تَعَالَى",
+        "terjemahan": "Sesiapa yang membaca ayat Kursi dan penutup surah al-Baqarah ketika ditimpa kesusahan, Allah Taala akan membantunya."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ مِائَتَيْ مَرَّةٍ كُلَّ يَوْمٍ مُحِيَ عَنْهُ ذُنُوبُ خَمْسِينَ سَنَةً إِلَّا أَنْ يَكُونَ عَلَيْهِ دَيْنٌ",
+        "terjemahan": "Sesiapa yang membaca 'Qul Huwallahu Ahad' dua ratus kali setiap hari, dihapuskan daripadanya dosa lima puluh tahun melainkan jika dia mempunyai hutang."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْكَهْفِ يَوْمَ الْجُمُعَةِ أَضَاءَ لَهُ مِنَ النُّورِ مَا بَيْنَ الْجُمُعَتَيْنِ (مَرْفُوعًا)",
+        "terjemahan": "Sesiapa yang membaca surah al-Kahfi pada hari Jumaat, akan memancar cahaya untuknya di antara dua Jumaat."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَرَأَ الْعَشْرَ الْأَوَاخِرَ مِنْ سُورَةِ آلِ عِمْرَانَ فِي لَيْلَةٍ كُتِبَ لَهُ قِيَامُ لَيْلَةٍ",
+        "terjemahan": "Sesiapa yang membaca sepuluh ayat terakhir daripada surah Ali Imran pada suatu malam, dicatatkan baginya pahala bangun beribadat sepanjang malam."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَرَأَ حَم الْمُؤْمِنَ إِلَى إِلَيْهِ الْمَصِيرُ وَآيَةَ الْكُرْسِيِّ حِينَ يُصْبِحُ حُفِظَ بِهِمَا حَتَّى يُمْسِيَ",
+        "terjemahan": "Sesiapa yang membaca surah Ghafir (dari awal hingga 'ilaihil masir') dan ayat Kursi pada waktu pagi, dia akan dipelihara dengan kedua-duanya hingga waktu petang."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَرَأَ إِذَا زُلْزِلَتْ عُدِلَتْ لَهُ بِنِصْفِ الْقُرْآنِ",
+        "terjemahan": "Sesiapa yang membaca surah az-Zalzalah, ia menyamai baginya separuh daripada al-Quran."
+      }
+    ],
+    "daif_jiddan": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْوَاقِعَةِ وَعَلَّمَهَا نِسَاءَهُ لَمْ يُكْتَبْ مِنَ الْغَافِلِينَ وَلَمْ يَفْتَقِرْ هُوَ وَلَا أَهْلُ بَيْتِهِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Waqiah dan mengajarkannya kepada kaum wanitanya, dia tidak akan ditulis dalam kalangan orang yang lalai dan tidak akan fakir dirinya mahupun ahli keluarganya."
+      },
+      {
+        "id": 2,
+        "matan": "فَاتِحَةُ الْكِتَابِ شِفَاءٌ مِنْ كُلِّ دَاءٍ إِلَّا السَّامَ",
+        "terjemahan": "Surah al-Fatihah adalah penawar bagi segala penyakit melainkan maut."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ فِي دُبُرِ كُلِّ صَلَاةٍ مَكْتُوبَةٍ تَوَلَّى اللَّهُ قَبْضَ رُوحِهِ",
+        "terjemahan": "Sesiapa yang membaca ayat Kursi pada setiap penghujung solat fardu, Allah sendiri yang akan mengambil nyawanya."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْحَشْرِ فَمَاتَ مِنْ يَوْمِهِ أَوْ لَيْلَتِهِ طُبِعَ بِطَابَعِ الشُّهَدَاءِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Hasyr lalu meninggal dunia pada hari atau malam tersebut, dia akan dicop dengan cop mohor para syuhada."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ حِينَ يَدْخُلُ مَنْزِلَهُ نَفَتِ الْفَقْرَ عَنْ أَهْلِ ذَلِكَ الْمَنْزِلِ وَعَنِ الْجِيرَانِ",
+        "terjemahan": "Sesiapa yang membaca 'Qul Huwallahu Ahad' ketika masuk ke rumahnya, ia akan menolak kefakiran daripada penghuni rumah tersebut dan jiran-jirannya."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَرَأَ سُورَةَ يَس فِي صَدْرِ النَّهَارِ قُضِيَتْ حَوَائِجُهُ",
+        "terjemahan": "Sesiapa yang membaca surah Yasin pada awal siang, akan ditunaikan segala hajatnya."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَرَأَ سُورَةَ التَّكَاثُرِ عِنْدَ النَّوْمِ وُقِيَ فِتْنَةَ الْقَبْرِ",
+        "terjemahan": "Sesiapa yang membaca surah at-Takathur ketika hendak tidur, dia akan dipelihara daripada fitnah kubur."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَرَأَ سُورَةَ قُرَيْشٍ أَمَّنَهُ اللَّهُ مِنْ كُلِّ شَيْءٍ",
+        "terjemahan": "Sesiapa yang membaca surah Quraisy, Allah akan mengamankannya daripada segala sesuatu (kejahatan/keburukan)."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْمُلْكِ وَالم تَنْزِيلُ السَّجْدَةَ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ فَكَأَنَّمَا قَامَ لَيْلَةَ الْقَدْرِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Mulk dan as-Sajdah di antara Maghrib dan Isyak, maka seolah-olah dia telah menghidupkan malam Lailatulqadar."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَرَأَ ثَلَاثَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْأَنْعَامِ إِذَا أَصْبَحَ وَكَّلَ اللَّهُ بِهِ سَبْعِينَ أَلْفَ مَلَكٍ يَحْفَظُونَهُ",
+        "terjemahan": "Sesiapa yang membaca tiga ayat dari awal surah al-An'am apabila berada pada waktu pagi, Allah mewakilkan kepadanya tujuh puluh ribu malaikat yang menjaganya."
+      }
+    ],
+    "maudu": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَرَأَ سُورَةَ يس وَلَهُ حَاجَةٌ قُضِيَتْ لَهُ حَاجَتُهُ وَمَنْ قَرَأَهَا وَلَهُ خَوْفٌ أَمَّنَهُ اللَّهُ",
+        "terjemahan": "Sesiapa yang membaca surah Yasin sedangkan dia mempunyai hajat, akan ditunaikan hajatnya; dan sesiapa yang membacanya dalam ketakutan, Allah akan mengamankannya."
+      },
+      {
+        "id": 2,
+        "matan": "سُورَةُ يس لِمَا قُرِئَتْ لَهُ",
+        "terjemahan": "Surah Yasin adalah mengikut apa yang diniatkan ketika membacanya."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَرَأَ الْفَاتِحَةَ مِائَةَ مَرَّةٍ عَلَى أَيِّ مَرَضٍ كَانَ بَرِئَ بِإِذْنِ اللَّهِ",
+        "terjemahan": "Sesiapa yang membaca al-Fatihah seratus kali ke atas apa jua penyakit, nescaya akan sembuh dengan izin Allah."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَرَأَ سُورَةَ يُوسُفَ وَعَلَّمَهَا أَهْلَهُ هَوَّنَ اللَّهُ عَلَيْهِ سَكَرَاتِ الْمَوْتِ",
+        "terjemahan": "Sesiapa yang membaca surah Yusuf dan mengajarkannya kepada keluarganya, Allah akan mempermudahkan ke atasnya sakaratulmaut."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْقَدْرِ إِثْرَ وُضُوئِهِ كَانَ مِنَ الصِّدِّيقِينَ",
+        "terjemahan": "Sesiapa yang membaca surah al-Qadr selepas wuduknya, dia termasuk dalam golongan Siddiqin."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَرَأَ سُورَةَ إِذَا السَّمَاءُ انْشَقَّتْ عِنْدَ الْوِلَادَةِ تَيَسَّرَتْ وِلَادَتُهَا",
+        "terjemahan": "Sesiapa yang membaca surah al-Insyiqaq ketika hendak bersalin, akan dipermudahkan proses kelahirannya."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَرَأَ سُورَةَ نُوحٍ كَانَ مِنَ الْمُؤْمِنِينَ الَّذِينَ تُدْرِكُهُمْ دَعْوَةُ نُوحٍ",
+        "terjemahan": "Sesiapa yang membaca surah Nuh, dia termasuk dalam kalangan orang beriman yang mendapat bahagian daripada doa Nabi Nuh."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْمُزَّمِّلِ رُفِعَ عَنْهُ الْعُسْرُ فِي الدُّنْيَا وَالْآخِرَةِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Muzzammil, diangkat daripadanya kesusahan di dunia dan di akhirat."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْكَافِرُونَ فَكَأَنَّمَا قَرَأَ رُبُعَ الْقُرْآنِ وَتَبَاعَدَتْ عَنْهُ مَرَدَةُ الشَّيَاطِينِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Kafirun, maka seolah-olah dia membaca seperempat al-Quran dan syaitan-syaitan yang derhaka akan menjauhinya."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ وَبَعَثَ ثَوَابَهَا لِأَهْلِ الْقُبُورِ أَدْخَلَ اللَّهُ فِي كُلِّ قَبْرٍ أَرْبَعِينَ نُورًا",
+        "terjemahan": "Sesiapa yang membaca ayat Kursi dan menghadiahkan pahalanya kepada ahli kubur, Allah memasukkan ke dalam setiap kubur empat puluh cahaya."
+      }
+    ],
+    "munkar": [
+      {
+        "id": 1,
+        "matan": "مَنْ قَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ عَشْرَ مَرَّاتٍ بَنَى اللَّهُ لَهُ قَصْرًا فِي الْجَنَّةِ (مِنْ طَرِيقِ مُعَاذِ بْنِ أَنَسٍ)",
+        "terjemahan": "Sesiapa yang membaca 'Qul Huwallahu Ahad' sepuluh kali, Allah membina baginya sebuah mahligai di dalam syurga."
+      },
+      {
+        "id": 2,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْكَهْفِ كُلَّهَا فِي لَيْلَةِ الْجُمُعَةِ غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الْأُخْرَى وَزِيَادَةُ ثَلَاثَةِ أَيَّامٍ",
+        "terjemahan": "Sesiapa yang membaca keseluruhan surah al-Kahfi pada malam Jumaat, diampunkan dosanya di antara Jumaat itu dengan Jumaat berikutnya berserta tambahan tiga hari."
+      },
+      {
+        "id": 3,
+        "matan": "مَنْ قَرَأَ أَلْهَاكُمُ التَّكَاثُرُ عَدَلَتْ أَلْفَ آيَةٍ",
+        "terjemahan": "Sesiapa yang membaca surah at-Takathur, ia menyamai pahala membaca seribu ayat."
+      },
+      {
+        "id": 4,
+        "matan": "مَنْ قَرَأَ سُورَةَ التِّينِ أَعْطَاهُ اللَّهُ خَصْلَتَيْنِ: الْعَافِيَةَ وَالْيَقِينَ مَا دَامَ فِي دَارِ الدُّنْيَا",
+        "terjemahan": "Sesiapa yang membaca surah at-Tin, Allah mengurniakan kepadanya dua perkara: kesihatan (afiat) dan keyakinan selama dia berada di dunia."
+      },
+      {
+        "id": 5,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْعَادِيَاتِ أُعْطِيَ مِنَ الْأَجْرِ عَشْرَ حَسَنَاتٍ بِعَدَدِ مَنْ بَاتَ بِالْمُزْدَلِفَةِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Adiyat, diberikan pahala sepuluh kebaikan sebanyak bilangan orang yang bermalam di Muzdalifah."
+      },
+      {
+        "id": 6,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْقَارِعَةِ ثَقَّلَ اللَّهُ بِهَا مِيزَانَهُ يَوْمَ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Qariah, Allah akan memberatkan dengannya timbangan amalannya pada hari kiamat."
+      },
+      {
+        "id": 7,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْفِيلِ أَعْفَاهُ اللَّهُ أَيَّامَ حَيَاتِهِ فِي الدُّنْيَا مِنَ الْقَذْفِ وَالْمَسْخِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Fil, Allah menyelamatkannya sepanjang hidupnya di dunia daripada tuduhan zina dan diubah rupa bentuk."
+      },
+      {
+        "id": 8,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْهُمَزَةِ أُعْطِيَ مِنَ الْأَجْرِ عَشْرَ حَسَنَاتٍ بِعَدَدِ مَنِ اسْتَهْزَأَ بِمُحَمَّدٍ وَأَصْحَابِهِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Humazah, diberikan pahala sepuluh kebaikan sebanyak bilangan orang yang mengejek Nabi Muhammad dan para sahabatnya."
+      },
+      {
+        "id": 9,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْعَصْرِ خَتَمَ اللَّهُ لَهُ بِالصَّبْرِ وَكَانَ مَعَ أَصْحَابِ الْحَقِّ يَوْمَ الْقِيَامَةِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Asr, Allah menyudahinya dengan kesabaran dan dia akan bersama golongan kebenaran pada hari kiamat."
+      },
+      {
+        "id": 10,
+        "matan": "مَنْ قَرَأَ سُورَةَ الْكَوْثَرِ سَقَاهُ اللَّهُ مِنْ أَنْهَارِ الْجَنَّةِ",
+        "terjemahan": "Sesiapa yang membaca surah al-Kauthar, Allah akan memberinya minum daripada sungai-sungai syurga."
+      }
+    ]
+  }
+}
