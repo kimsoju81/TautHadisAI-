@@ -1,8 +1,269 @@
 {
-  "name": "TautHadis 1.0",
-  "description": "Perpustakaan Al-Quran dan Al-Hadis interaktif Imam muktabar bertema pastel hijau lembut bersama direktori Rijal Al-Hadith, rantaian sanad, fatwa, Tauhid, Sirah, carian pintar, indeks topik, dan perbandingan kitab.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  "id": "/",
+  "name": "Intipati — Metafizik, Primbon & Pati Rahsia",
+  "short_name": "Intipati",
+  "description": "Kalkulator dan sistem analisis potensi diri, kewangan, kerjaya, rumah, kenderaan, telefon, Kitab Pati Rahsia, Primbon Nusantara, Matrix Destiny dan Zodiak secara 100% luar talian dalam Bahasa Melayu.",
+  "lang": "ms",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "tabbed",
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "tab_strip": {
+    "home_tab": {
+      "scope_patterns": [
+        {
+          "pathname": "/"
+        }
+      ]
+    },
+    "new_tab_button": {
+      "url": "/?tab=baharu"
+    }
+  },
+  "orientation": "any",
+  "theme_color": "#0B172A",
+  "background_color": "#FAF9F6",
+  "categories": [
+    "lifestyle",
+    "books",
+    "education",
+    "utilities"
+  ],
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4f43b7",
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "scope_extensions": [
+    {
+      "origin": "https://ais-pre-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app"
+    },
+    {
+      "origin": "https://ais-dev-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://ais-pre-4aryu5pv5nhpsgxfiunhwm-771945971971.asia-east1.run.app/manifest.json",
+      "id": "/"
+    },
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=my.intipati.app",
+      "id": "my.intipati.app"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/?action=open-file",
+      "name": "Fail Profil & Sandaran Intipati",
+      "accept": {
+        "application/json": [
+          ".json",
+          ".intipati"
+        ]
+      },
+      "icons": [
+        {
+          "src": "/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+intipati",
+      "url": "/?protocol=%s"
+    }
+  ],
+  "share_target": {
+    "action": "/?action=share",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "note_taking": {
+    "new_note_url": "/?action=new-note"
+  },
+  "icons": [
+    {
+      "src": "/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/intipati-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Paparan mudah alih Intipati — Semakan Profil Luar Talian"
+    },
+    {
+      "src": "/screenshots/intipati-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Paparan desktop Intipati — Analisis Potensi & Warisan Nusantara"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Semakan Seorang",
+      "short_name": "Seorang",
+      "description": "Buka analisis profil individu luar talian",
+      "url": "/?mode=seorang",
+      "icons": [
+        {
+          "src": "/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Keserasian Pasangan",
+      "short_name": "Pasangan",
+      "description": "Semak keserasian Primbon, Metafizik & Matrix Destiny",
+      "url": "/?mode=pasangan",
+      "icons": [
+        {
+          "src": "/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Semakan Peristiwa",
+      "short_name": "Peristiwa",
+      "description": "Semak tarikh Hijri, Weton & arah Rijalul Ghaib",
+      "url": "/?mode=peristiwa",
+      "icons": [
+        {
+          "src": "/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Nota Baharu",
+      "short_name": "Nota",
+      "description": "Catat refleksi atau nota profil secara luar talian",
+      "url": "/?action=new-note",
+      "icons": [
+        {
+          "src": "/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Perpustakaan",
+      "short_name": "Pustaka",
+      "description": "Baca 5 rak buku rujukan dalam Bahasa Melayu",
+      "url": "/?view=perpustakaan",
+      "icons": [
+        {
+          "src": "/icons/icon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "name": "Intipati Ringkasan Harian",
+      "short_name": "Intipati",
+      "description": "Kad ringkasan luar talian untuk semakan profil, Weton, Metafizik & Matrix Destiny.",
+      "tag": "intipati-daily-card",
+      "template": "intipati-card",
+      "ms_ac_template": "/widgets/intipati-card.json",
+      "data": "/widgets/intipati-data.json",
+      "type": "application/json",
+      "screenshots": [
+        {
+          "src": "/screenshots/widget-preview.png",
+          "sizes": "400x300",
+          "label": "Pratonton Widget Intipati"
+        }
+      ],
+      "icons": [
+        {
+          "src": "/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "auth": false,
+      "update": 86400
+    }
   ]
 }
