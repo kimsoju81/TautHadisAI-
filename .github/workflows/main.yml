@@ -1,4 +1,4 @@
-name: Bina Derap TWA APK
+name: Bina Taut Hadis TWA APK
 
 on:
   workflow_dispatch:
@@ -154,7 +154,7 @@ jobs:
 
           cat << 'EOF' > app/src/main/res/values/strings.xml
           <resources>
-              <string name="app_name">Derap</string>
+              <string name="app_name">Taut Hadis</string>
           </resources>
           EOF
 
@@ -316,7 +316,7 @@ jobs:
 
           public class MainActivity extends Activity {
               private WebView webView;
-              private static final String TARGET_URL = "https://derap-studio.ai.studio/";
+              private static final String TARGET_URL = "https://tauthadis.ai.studio/";
 
               @Override
               protected void onCreate(Bundle savedInstanceState) {
@@ -385,5 +385,5 @@ jobs:
       - name: Muat Naik Fail APK sebagai Artifact
         uses: actions/upload-artifact@v5
         with:
-          name: Derap-Android-APK
+          name: TautHadis-Android-APK
           path: twa-project/**/*.apk
